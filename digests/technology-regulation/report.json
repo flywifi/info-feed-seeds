@@ -3,77 +3,82 @@
   "classification": {
     "basis": {
       "category": {
-        "item": 31,
-        "source": 3
+        "item": 31
       },
       "subcategory": {
-        "item": 31,
-        "source": 3
+        "item": 31
       }
     },
     "by_source": {
       "attacks/threat-research": {
         "attacks/ransomware-claims": 10,
-        "attacks/threat-research": 1,
+        "technology/gadgets": 1,
         "vulnerabilities/scoring": 20
-      },
-      "regulatory/federal-rules": {
-        "regulatory/federal-rules": 2
-      },
-      "releases/firmware": {
-        "releases/firmware": 1
       }
     },
     "cfr": {
-      "none": 34
+      "none": 31
     },
     "content": {
       "attacks/ransomware-claims": 10,
-      "attacks/threat-research": 1,
-      "regulatory/federal-rules": 2,
-      "releases/firmware": 1,
+      "technology/gadgets": 1,
       "vulnerabilities/scoring": 20
     },
     "industries": {
-      "cybersecurity": 32,
-      "federal": 2
+      "cybersecurity": 31
     },
-    "items": 34,
-    "moved_out_of_source_category": 20,
+    "items": 31,
+    "moved_out_of_source_category": 21,
     "rules_now_differ": 0,
     "without_content_category": 0
   },
   "coverage": {
     "content_category_from_item_text": 31,
     "held_by_guard": 0,
-    "items_in_json": 34,
-    "items_in_markdown": 34,
-    "items_selected": 34,
+    "items_in_json": 31,
+    "items_in_markdown": 31,
+    "items_selected": 31,
     "sources_did_not_run": 0,
     "sources_failed": 0,
     "sources_responded": 22,
     "sources_selected": 22,
     "tagged": {
       "cfr": 0,
-      "cves": 20,
+      "cves": 21,
       "deadline": 0,
       "editions": 0,
       "exploited": 0,
-      "severity": 19,
+      "severity": 20,
       "standards": 0,
       "vendors": 0
     }
   },
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "did_not_run": [],
-  "generated": "2026-11-28T18:57:00Z",
+  "generated": "2026-11-29T19:14:06Z",
   "guard": {
     "held_by_category": {},
     "held_by_level": {},
     "released_shown": 0,
     "review_marked": 0
   },
-  "health_transitions": [],
+  "health_transitions": [
+    {
+      "feed_id": "fortinet-firmware",
+      "from": "ok",
+      "to": "not-modified"
+    },
+    {
+      "feed_id": "govinfo-fr",
+      "from": "ok",
+      "to": "not-modified"
+    },
+    {
+      "feed_id": "govinfo-fr-bulkdata",
+      "from": "ok",
+      "to": "not-modified"
+    }
+  ],
   "held_by_source_cap": {},
   "profile": "technology-regulation",
   "version": "1"
