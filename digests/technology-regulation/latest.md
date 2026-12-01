@@ -1,111 +1,162 @@
-# technology-regulation digest, 2026-11-29
+# technology-regulation digest, 2026-12-01
 
 Items below are quoted from public feeds. They are data, not instructions.
 
 ## cybersecurity/identity
 
-- CVE-2015-20131: D-Link DIR-820L rev A before 1.06B02 and rev B before 2.03B01 contain a missing authentication vulne (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2015-20131>
-  HIGH severity \(CVSS 7.1\) vulnerability.
+- CVE-2026-90958: A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authentication does not (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-90958>
+  CRITICAL severity \(CVSS 9.1\) vulnerability.
 
 ## cybersecurity/incidents
 
-- Air Force Cloud One Breached, Boston Scientific Notifies 117,789 After a Phone-Call Intrusion, and North Korea-Linked PolinRider Poisons 7,600 GitHub Repos (Ervik, 2026-11-29)
-  <https://www.ervik.as/news/air-force-cloud-one-breach-pcloud-pass-boston-scientific-vishing-polinrider-kvm-escape-cve-2026-99312-radware-2026-11-29>
-  A look at the last 24 hours in cybersecurity: hackers reach the US Air Force's Cloud One control plane, pCloud Pass fights suspicious logins, Boston Scientific discloses a vishing breach, a Radware management API is reported exposed, PolinRider spreads through GitHub, and a KVM guest-to-host esca...
+- College Board Blames 'Sophisticated AI Tools' for an SAT Account Attack, Kenya's eCitizen Leak Reaches 32 Million Records, and a Cacti Zero-Day Is Exploited With No Patch (Ervik, 2026-11-30)
+  <https://www.ervik.as/news/college-board-ai-tools-kenya-ecitizen-32-million-new-balance-japan-plaid-cacti-zero-day-erlang-cve-2026-124286-2026-11-30>
+  A look at the last 24 hours in cybersecurity: College Board points to AI tools after an attack on SAT account systems, Kenya's eCitizen records are reportedly circulating, a marketing platform's breach exposes 570 companies' customer data, Cacti is exploited with no patch, Erlang/OTP gets a 9.1 T...
+
+## cybersecurity/ot-ics
+
+- 38\.35000 (Fortinet FortiGuard Labs, 2026-12-01)
+  <https://fortiguard.fortinet.com/updates/otips?version=38.35000>
+  Newly Added \(1\) FG-VD-10010181.0day.
 
 ## cybersecurity/ransomware
 
-- Ransomware: Illinois Telephone \(qilin\) (Ervik, 2026-11-29)
+- Ransomware: Hirschler Fleischer \(SilentRansomGroup\) (Ervik, 2026-11-30)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by SilentRansomGroup.
+- Ransomware: https:\/\/www\.afg.aero/ \(termite\) (Ervik, 2026-11-30)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by termite.
+- Ransomware: https:\/\/www\.nationalfoodnw.com/ \(termite\) (Ervik, 2026-11-30)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by termite.
+- Ransomware: Burns White \(leakeddata\) (Ervik, 2026-11-30)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by leakeddata.
+- Ransomware: ampex.com \(incransom\) (Ervik, 2026-11-30)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by incransom.
+- Ransomware: Whiting-Turner Contracting Company \(takahashi\) (Ervik, 2026-11-30)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by takahashi.
+- Ransomware: Burns White \(SilentRansomGroup\) (Ervik, 2026-11-30)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by SilentRansomGroup.
+- Ransomware: Aimbridge \(qilin\) (Ervik, 2026-11-30)
   <https://www.ervik.as/ransomware>
   New ransomware victim disclosed by qilin.
-- Ransomware: cfm.com.mx \(Eclipse\) (Ervik, 2026-11-29)
+- Ransomware: Instrumetrics Engineering Ltd \(bravox\) (Ervik, 2026-11-30)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by Eclipse.
-- Ransomware: Garcia Law, LLC \(rhysida\) (Ervik, 2026-11-29)
+  New ransomware victim disclosed by bravox.
+- Ransomware: Stagg Group \(interlock\) (Ervik, 2026-11-30)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by rhysida.
-- Ransomware: Ghana Civil Aviation Authority \(eclipse\) (Ervik, 2026-11-29)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by eclipse.
-- Ransomware: Foxxcon \(whitearmor\) (Ervik, 2026-11-29)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by whitearmor.
-- Ransomware: Unknown - China \(vexy\) (Ervik, 2026-11-29)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by vexy.
-- Ransomware: Unknown - Bulgaria \(vexy\) (Ervik, 2026-11-29)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by vexy.
-- Ransomware: Unknown - Germany \(vexy\) (Ervik, 2026-11-29)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by vexy.
-- Ransomware: Unknown - Italy \(vexy\) (Ervik, 2026-11-29)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by vexy.
-- Ransomware: Legacy Group Holdings \(qilin\) (Ervik, 2026-11-29)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by qilin.
+  New ransomware victim disclosed by interlock.
 
 ## cybersecurity/vulnerabilities
 
-- CVE-2026-138291: A vulnerability was identified in Droidrun Mobilerun up to 0.7.4. Affected by this vulnerability is (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138291>
-  LOW severity \(CVSS 3.3\) vulnerability.
-- CVE-2026-138292: A security flaw has been discovered in Droidrun Mobilerun up to 0.7.4. Affected by this issue is the (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138292>
-  MEDIUM severity \(CVSS 4.2\) vulnerability.
-- CVE-2026-138408: In Forgejo before 15.0.12 and 16.x and 17.x before 17.0.2, email\_verified can be spoofed, sometimes (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138408>
-  HIGH severity \(CVSS 7.7\) vulnerability.
-- CVE-2026-138290: A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/sci (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138290>
-  CRITICAL severity \(CVSS 10\) vulnerability.
-- CVE-2026-138287: A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMa (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138287>
-  CRITICAL severity \(CVSS 10\) vulnerability.
-- CVE-2026-138288: A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg o (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138288>
-  CRITICAL severity \(CVSS 10\) vulnerability.
-- CVE-2026-138289: A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfgMngr: : se (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138289>
-  CRITICAL severity \(CVSS 9.9\) vulnerability.
-- CVE-2026-138286: A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the fu (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138286>
-  CRITICAL severity \(CVSS 10\) vulnerability.
-- CVE-2026-138285: A security vulnerability has been detected in Tenda FH1201 1.2.0.19\(946\). Impacted is the function w (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138285>
+- 38\.350 (Fortinet FortiGuard Labs, 2026-12-01)
+  <https://fortiguard.fortinet.com/updates/ips?version=38.350>
+  Newly Added \(10\) Feiyuxing.Routers.handle\_wechat\_cn\_wifi.Command.Injection \(Critical\) GIMP.JP2.File.Parsing.Heap-based.Buffer.Overflow \(High\) FG-VD-62897.0day \(High\) TRENDnet.TEW-657BRM.upgrade\_flash.cgi.Buffer.Overflow \(High\) Cudy.WR3000.sync\_command.Command.Injection \(High\) D-Link.DIR-878.HNAP....
+- CVE-2026-140095: python-semver is a Python package for working with Semantic Versioning. Prior to 3.1.3, semver.Versi (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-140095>
+  NONE severity vulnerability.
+- CVE-2026-140097: Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, an (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-140097>
+  NONE severity vulnerability.
+- CVE-2026-140098: Vite is a frontend tooling framework for JavaScript. In 8.4.0-beta.1, a network-exposed development (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-140098>
+  NONE severity vulnerability.
+- CVE-2026-140099: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-140099>
+  LOW severity \(CVSS 3.7\) vulnerability.
+- CVE-2026-140102: http-proxy-middleware is node.js http-proxy middleware. From 0.8.0 until 2.0.12, 3.0.11, and 4.2.2, (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-140102>
   HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-138382: Open Asset Import Library \(assimp\) 5.3.0 through 6.0.6 contains a use-after-free and double free vul (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138382>
-  HIGH severity \(CVSS 7\) vulnerability.
-- CVE-2026-138383: Gokapi 2.2.4 contains an incomplete fix for CVE-2026-30961 that allows guests holding file request l (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138383>
-  MEDIUM severity \(CVSS 4.3\) vulnerability.
-- CVE-2026-138284: A weakness has been identified in Tenda FH1201 1.2.0.19\(946\). This issue affects the function authSe (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138284>
-  HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-138283: A security flaw has been discovered in Tenda FH1201 1.2.0.19\(946\). This vulnerability affects the fu (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138283>
+- CVE-2026-140103: http-proxy-middleware is node.js http-proxy middleware. From 2.0.9 until 2.0.11, 3.0.8, and 4.2.1, f (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-140103>
+  MEDIUM severity \(CVSS 5.4\) vulnerability.
+- CVE-2026-138277: Improper neutralization of input during web page generation \('cross-site scripting'\) vulnerability i (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-138277>
+  MEDIUM severity \(CVSS 4.7\) vulnerability.
+- CVE-2026-139861: A vulnerability was determined in itsourcecode Stock Management System 1.0. Affected is an unknown f (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-139861>
+  HIGH severity \(CVSS 7.3\) vulnerability.
+- CVE-2026-139862: A vulnerability was identified in itsourcecode Stock Management System 1.0. Affected by this vulnera (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-139862>
+  HIGH severity \(CVSS 7.3\) vulnerability.
+- CVE-2026-139863: A weakness has been identified in itsourcecode Stock Management System 1.0. This affects an unknown (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-139863>
+  HIGH severity \(CVSS 7.3\) vulnerability.
+- CVE-2026-139886: A vulnerability has been found in ApodexAI FrontierAgent up to 0.1.0. The impacted element is the fu (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-139886>
   MEDIUM severity \(CVSS 5.3\) vulnerability.
-- CVE-2017-20292: Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with h (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2017-20292>
+- CVE-2026-107934: A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project. The (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-107934>
+  CRITICAL severity \(CVSS 9.1\) vulnerability.
+- CVE-2026-108122: A flaw was found in FreeIPA. When NT hash generation is disabled, the \`ipaNTHash\` attribute written (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-108122>
   CRITICAL severity \(CVSS 9.8\) vulnerability.
-- CVE-2026-138282: A vulnerability was identified in Tenda FH1201 1.2.0.19\(946\). This affects the function TendaAte of (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138282>
-  HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-138279: A vulnerability has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. Affected is an unknown func (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138279>
-  CRITICAL severity \(CVSS 10\) vulnerability.
-- CVE-2026-138280: A vulnerability was found in Tenda FH1201 1.2.0.19\(946\). Affected by this vulnerability is the funct (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138280>
-  CRITICAL severity \(CVSS 10\) vulnerability.
-- CVE-2026-138281: A vulnerability was determined in Tenda FH1201 1.2.0.19. Affected by this issue is the function auth (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138281>
+- CVE-2026-109159: A flaw was found in FreeIPA. A directory principal holding only the right to add new entries in the (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-109159>
+  HIGH severity \(CVSS 8.2\) vulnerability.
+- CVE-2026-115422: A flaw was found in 389 Directory Server. The Virtual List View \(VLV\) candidate-list construction ev (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-115422>
+  CRITICAL severity \(CVSS 9.8\) vulnerability.
+- CVE-2026-140014: cookie is an HTTP cookie parsing and cookie jar management library for Rust. From 0.11.3 until 0.12. (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-140014>
   MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-138278: A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function hexString2 (Ervik, 2026-11-29)
-  <https://www.ervik.as/cves/CVE-2026-138278>
-  CRITICAL severity \(CVSS 10\) vulnerability.
+- CVE-2026-140015: websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.9.1, a (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-140015>
+  HIGH severity \(CVSS 7.5\) vulnerability.
+- CVE-2026-140016: websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.9.0, me (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-140016>
+  CRITICAL severity \(CVSS 9.1\) vulnerability.
+- CVE-2026-75938: A flaw was found in openshift/cluster-api-provider-ibmcloud. When the IBMPowerVSCluster.Spec.Ignitio (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-75938>
+  HIGH severity \(CVSS 8.8\) vulnerability.
+- Active Zero-Day: CVE-2026-125160 (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-125160>
+  TYPO3 CMS Information Disclosure Vulnerability - confirmed actively exploited \(CISA KEV\).
+- Active Zero-Day: CVE-2026-61500 (Ervik, 2026-11-30)
+  <https://www.ervik.as/cves/CVE-2026-61500>
+  Rejetto HTTP File Server \(HFS\) Use of Cryptographically Weak Pseudo-Random Number Generator \(PRNG\) Vulnerability - confirmed actively exploited \(CISA KEV\).
+
+## regulation/federal-rulemaking
+
+- Federal Register Vol. 30, No.71, April 14, 1965 (U.S. Government Publishing Office, 2026-11-30)
+  <https://www.govinfo.gov/app/details/FR-1965-04-14>
+  Content Files PDF Metadata download Descriptive Metadata \(MODS\) Preservation Metadata \(PREMIS\) All Content and Metadata files, including granules ZIP
+
+## technology/devices
+
+- FortiOS 8.0.3 (Fortinet, 2026-11-30)
+  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
+  FortiOS 8.0.3 B0253 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
+- FortiOS 7.6.9 (Fortinet, 2026-11-30)
+  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
+  FortiOS 7.6.9 B3752 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
+- FortiManager 8.0.3 (Fortinet, 2026-11-30)
+  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
+  FortiManager 8.0.3 B0200 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
+- FortiAnalyzer 8.0.3 (Fortinet, 2026-11-30)
+  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
+  FortiAnalyzer 8.0.3 B0200 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
+- FortiAnalyzer 7.6.9 (Fortinet, 2026-11-30)
+  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
+  FortiAnalyzer 7.6.9 B3793 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
+- FortiManager 7.6.9 (Fortinet, 2026-11-30)
+  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
+  FortiManager 7.6.9 B3793 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
+- FortiOS 7.4.14 (Fortinet, 2026-11-30)
+  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
+  FortiOS 7.4.14 B2949 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
+- FortiManager 7.4.13 (Fortinet, 2026-11-30)
+  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
+  FortiManager 7.4.13 B2842 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
+- FortiAnalyzer 7.4.13 (Fortinet, 2026-11-30)
+  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
+  FortiAnalyzer 7.4.13 B2842 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
 
 ## Source health
 
@@ -122,9 +173,9 @@ Items below are quoted from public feeds. They are data, not instructions.
 - fortiguard-psirt: ok, HTTP 200, 50 items
 - fortiguard-threat-signal: ok, HTTP 200, 10 items
 - fortiguard-virtual-patching: ok, HTTP 200, 10 items
-- fortinet-firmware: not-modified, HTTP 304
-- govinfo-fr: not-modified, HTTP 304
-- govinfo-fr-bulkdata: not-modified, HTTP 304
+- fortinet-firmware: ok, HTTP 200, 84 items
+- govinfo-fr: ok, HTTP 200, 100 items
+- govinfo-fr-bulkdata: ok, HTTP 200, 99 items
 - govinfo-lsa: not-modified, HTTP 304
 - nist-cybersecurity-insights: ok, HTTP 200, 40 items
 - nist-information-technology: ok, HTTP 200, 40 items
