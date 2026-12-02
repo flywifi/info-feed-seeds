@@ -1,169 +1,168 @@
-# technology-regulation digest, 2026-12-01
+# technology-regulation digest, 2026-12-02
 
 Items below are quoted from public feeds. They are data, not instructions.
 
+## cybersecurity
+
+- 38\.351 (Fortinet FortiGuard Labs, 2026-12-02)
+  <https://fortiguard.fortinet.com/updates/app?version=38.351>
+  Newly Added \(4\) Zoom.ZoomMate Atlassian.Rovo IBM.Video.Streaming Salesforce.Agentforce Modified \(1\) X-VPN. Removed \(8\) Ustream Ooyala iMeet PhoneMyPc WiMP Stitcher Freedome biubiuVPN
+
 ## cybersecurity/identity
 
-- CVE-2026-90958: A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authentication does not (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-90958>
-  CRITICAL severity \(CVSS 9.1\) vulnerability.
+- CVE-2026-120569: The Immersive Shopping and Videos plugin for WordPress is vulnerable to Authentication Bypass in ver (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-120569>
+  HIGH severity \(CVSS 7.4\) vulnerability.
+- ARTEX AI-Driven Supply Chain Attacks (Fortinet FortiGuard Labs, 2026-12-02)
+  <https://fortiguard.fortinet.com/threat-signal-report/6688>
+  What is the Attack? FortiGuard Labs is monitoring an emerging campaign in which threat actors are leveraging ARTEX, an open-source agentic AI penetration-testing framework, to automate reconnaissance, credential attacks, identity exploitation, and supply chain compromises against organizations wo...
+- 38\.351 (Fortinet FortiGuard Labs, 2026-12-02)
+  <https://fortiguard.fortinet.com/updates/ips?version=38.351>
+  Newly Added \(27\) FlowiseAI.Flowise.executions.Endpoint.Privilege.Escalation \(High\) Zimbra.Collaboration.EWS.FindItem.Authorization.Bypass \(High\) JetBrains.TeamCity.Cloud.Profiles.Stored.XSS \(Medium\) Craft.CMS.Search.Attribute.SQL.Injection \(Critical\) OpenEMR.Bronchitis.Form.Stored.XSS \(High\) TREN...
+- React2Shell Remote Code Execution (Fortinet FortiGuard Labs, 2026-12-01)
+  <https://fortiguard.fortinet.com/outbreak-alert/react2shell-rce>
+  React2Shell is a critical unauthenticated remote code execution \(RCE\) vulnerability affecting React Server Components \(RSC\) and frameworks that implement the Flight protocol, including specific vulnerable versions of Next.js. A remote attacker can craft a malicious RSC request that triggers serve...
 
 ## cybersecurity/incidents
 
-- College Board Blames 'Sophisticated AI Tools' for an SAT Account Attack, Kenya's eCitizen Leak Reaches 32 Million Records, and a Cacti Zero-Day Is Exploited With No Patch (Ervik, 2026-11-30)
-  <https://www.ervik.as/news/college-board-ai-tools-kenya-ecitizen-32-million-new-balance-japan-plaid-cacti-zero-day-erlang-cve-2026-124286-2026-11-30>
-  A look at the last 24 hours in cybersecurity: College Board points to AI tools after an attack on SAT account systems, Kenya's eCitizen records are reportedly circulating, a marketing platform's breach exposes 570 companies' customer data, Cacti is exploited with no patch, Erlang/OTP gets a 9.1 T...
+- Canada Says AI-Enabled Actors Breached Its Networks, Incident Responders Are Turning Victims Away, and React2Keys Steals 50,000 AI and Cloud Keys (Ervik, 2026-12-01)
+  <https://www.ervik.as/news/canada-ai-enabled-intrusion-nexcol-reuters-ir-surge-react2keys-50000-keys-jagex-rhysida-danfoss-cve-2026-129713-2026-12-01>
+  A look at the last 24 hours in cybersecurity: Canada confirms a Global Affairs breach it ties to AI-enabled tools, a Reuters survey finds incident-response firms overwhelmed, CloudSEK documents a campaign that stole 50,000 AI and cloud keys, Jagex resets every authenticator token, and ransomware...
 
 ## cybersecurity/ot-ics
 
-- 38\.35000 (Fortinet FortiGuard Labs, 2026-12-01)
-  <https://fortiguard.fortinet.com/updates/otips?version=38.35000>
-  Newly Added \(1\) FG-VD-10010181.0day.
+- 38\.35100 (Fortinet FortiGuard Labs, 2026-12-02)
+  <https://fortiguard.fortinet.com/updates/otips?version=38.35100>
+  Newly Added \(1\) D-Link.R95.DHMAPI.NTPServer.Command.Injection. Modified \(1\) Generic.Directory.Traversal
+- 38\.351 (Fortinet FortiGuard Labs, 2026-12-02)
+  <https://fortiguard.fortinet.com/updates/ots?version=38.351>
+  Newly Added \(1\) NTCIP\_DMS.SET.fontHeight.Validation Modified \(2\) NTCIP\_DMS.SET.fontName.Validation NTCIP\_DMS.SET.fontNumber.Validation
 
 ## cybersecurity/ransomware
 
-- Ransomware: Hirschler Fleischer \(SilentRansomGroup\) (Ervik, 2026-11-30)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by SilentRansomGroup.
-- Ransomware: https:\/\/www\.afg.aero/ \(termite\) (Ervik, 2026-11-30)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by termite.
-- Ransomware: https:\/\/www\.nationalfoodnw.com/ \(termite\) (Ervik, 2026-11-30)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by termite.
-- Ransomware: Burns White \(leakeddata\) (Ervik, 2026-11-30)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by leakeddata.
-- Ransomware: ampex.com \(incransom\) (Ervik, 2026-11-30)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by incransom.
-- Ransomware: Whiting-Turner Contracting Company \(takahashi\) (Ervik, 2026-11-30)
+- Ransomware: iBUYPOWER \(takahashi\) (Ervik, 2026-12-02)
   <https://www.ervik.as/ransomware>
   New ransomware victim disclosed by takahashi.
-- Ransomware: Burns White \(SilentRansomGroup\) (Ervik, 2026-11-30)
+- Ransomware: HEB Construction \(takahashi\) (Ervik, 2026-12-02)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by SilentRansomGroup.
-- Ransomware: Aimbridge \(qilin\) (Ervik, 2026-11-30)
+  New ransomware victim disclosed by takahashi.
+- Ransomware: Jordan India Fertilizer Company \(netrunner\) (Ervik, 2026-12-02)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by qilin.
-- Ransomware: Instrumetrics Engineering Ltd \(bravox\) (Ervik, 2026-11-30)
+  New ransomware victim disclosed by netrunner.
+- Ransomware: Harman Fitness \(netrunner\) (Ervik, 2026-12-02)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by bravox.
-- Ransomware: Stagg Group \(interlock\) (Ervik, 2026-11-30)
+  New ransomware victim disclosed by netrunner.
+- Ransomware: Nippon Medical School Musashi Kosugi Hospital \(netrunner\) (Ervik, 2026-12-02)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by interlock.
+  New ransomware victim disclosed by netrunner.
+- Ransomware: Shiraume Hospital \(netrunner\) (Ervik, 2026-12-02)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by netrunner.
+- Ransomware: GEG Telecomunicazioni \(netrunner\) (Ervik, 2026-12-02)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by netrunner.
+- Ransomware: Sci-Bono Discovery Centre NPC \(the gentlemen\) (Ervik, 2026-12-02)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by the gentlemen.
+- Ransomware: Starwood Furniture Indonesia \(the gentlemen\) (Ervik, 2026-12-02)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by the gentlemen.
+- Ransomware: JKS Architects Engineers \(the gentlemen\) (Ervik, 2026-12-02)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by the gentlemen.
 
 ## cybersecurity/vulnerabilities
 
-- 38\.350 (Fortinet FortiGuard Labs, 2026-12-01)
-  <https://fortiguard.fortinet.com/updates/ips?version=38.350>
-  Newly Added \(10\) Feiyuxing.Routers.handle\_wechat\_cn\_wifi.Command.Injection \(Critical\) GIMP.JP2.File.Parsing.Heap-based.Buffer.Overflow \(High\) FG-VD-62897.0day \(High\) TRENDnet.TEW-657BRM.upgrade\_flash.cgi.Buffer.Overflow \(High\) Cudy.WR3000.sync\_command.Command.Injection \(High\) D-Link.DIR-878.HNAP....
-- CVE-2026-140095: python-semver is a Python package for working with Semantic Versioning. Prior to 3.1.3, semver.Versi (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-140095>
-  NONE severity vulnerability.
-- CVE-2026-140097: Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, an (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-140097>
-  NONE severity vulnerability.
-- CVE-2026-140098: Vite is a frontend tooling framework for JavaScript. In 8.4.0-beta.1, a network-exposed development (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-140098>
-  NONE severity vulnerability.
-- CVE-2026-140099: Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-140099>
-  LOW severity \(CVSS 3.7\) vulnerability.
-- CVE-2026-140102: http-proxy-middleware is node.js http-proxy middleware. From 0.8.0 until 2.0.12, 3.0.11, and 4.2.2, (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-140102>
+- CVE-2026-135643: The Video Gallery - Vimeo and YouTube Gallery plugin for WordPress is vulnerable to time-based SQL I (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-135643>
   HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-140103: http-proxy-middleware is node.js http-proxy middleware. From 2.0.9 until 2.0.11, 3.0.8, and 4.2.1, f (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-140103>
-  MEDIUM severity \(CVSS 5.4\) vulnerability.
-- CVE-2026-138277: Improper neutralization of input during web page generation \('cross-site scripting'\) vulnerability i (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-138277>
-  MEDIUM severity \(CVSS 4.7\) vulnerability.
-- CVE-2026-139861: A vulnerability was determined in itsourcecode Stock Management System 1.0. Affected is an unknown f (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-139861>
-  HIGH severity \(CVSS 7.3\) vulnerability.
-- CVE-2026-139862: A vulnerability was identified in itsourcecode Stock Management System 1.0. Affected by this vulnera (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-139862>
-  HIGH severity \(CVSS 7.3\) vulnerability.
-- CVE-2026-139863: A weakness has been identified in itsourcecode Stock Management System 1.0. This affects an unknown (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-139863>
-  HIGH severity \(CVSS 7.3\) vulnerability.
-- CVE-2026-139886: A vulnerability has been found in ApodexAI FrontierAgent up to 0.1.0. The impacted element is the fu (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-139886>
-  MEDIUM severity \(CVSS 5.3\) vulnerability.
-- CVE-2026-107934: A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project. The (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-107934>
-  CRITICAL severity \(CVSS 9.1\) vulnerability.
-- CVE-2026-108122: A flaw was found in FreeIPA. When NT hash generation is disabled, the \`ipaNTHash\` attribute written (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-108122>
-  CRITICAL severity \(CVSS 9.8\) vulnerability.
-- CVE-2026-109159: A flaw was found in FreeIPA. A directory principal holding only the right to add new entries in the (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-109159>
-  HIGH severity \(CVSS 8.2\) vulnerability.
-- CVE-2026-115422: A flaw was found in 389 Directory Server. The Virtual List View \(VLV\) candidate-list construction ev (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-115422>
-  CRITICAL severity \(CVSS 9.8\) vulnerability.
-- CVE-2026-140014: cookie is an HTTP cookie parsing and cookie jar management library for Rust. From 0.11.3 until 0.12. (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-140014>
+- CVE-2026-136486: The Widgetize Pages Light plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-136486>
+  HIGH severity \(CVSS 7.2\) vulnerability.
+- CVE-2026-123449: Velociraptor uses a DOM sanitizer to protect against XSS attacks. Vulnerable versions of Velocirapto (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-123449>
   MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-140015: websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.9.1, a (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-140015>
-  HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-140016: websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.9.0, me (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-140016>
-  CRITICAL severity \(CVSS 9.1\) vulnerability.
-- CVE-2026-75938: A flaw was found in openshift/cluster-api-provider-ibmcloud. When the IBMPowerVSCluster.Spec.Ignitio (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-75938>
+- CVE-2026-130319: Velociraptor users usually need various permissions to call VQL plugins on the server from VQL noteb (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-130319>
   HIGH severity \(CVSS 8.8\) vulnerability.
-- Active Zero-Day: CVE-2026-125160 (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-125160>
-  TYPO3 CMS Information Disclosure Vulnerability - confirmed actively exploited \(CISA KEV\).
-- Active Zero-Day: CVE-2026-61500 (Ervik, 2026-11-30)
-  <https://www.ervik.as/cves/CVE-2026-61500>
-  Rejetto HTTP File Server \(HFS\) Use of Cryptographically Weak Pseudo-Random Number Generator \(PRNG\) Vulnerability - confirmed actively exploited \(CISA KEV\).
+- CVE-2026-131841: The Blog Floating Button plugin for WordPress is vulnerable to time-based SQL Injection via the 'dat (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-131841>
+  HIGH severity \(CVSS 7.5\) vulnerability.
+- CVE-2026-132201: The Tooltips for WordPress plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-132201>
+  MEDIUM severity \(CVSS 5.4\) vulnerability.
+- CVE-2026-132797: Velociraptor uses managed secrets to allow VQL queries to share credentials without revealing those (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-132797>
+  MEDIUM severity \(CVSS 4.9\) vulnerability.
+- CVE-2026-110709: The Contact Form 7 Connector plugin for WordPress is vulnerable to Stored Cross-Site Scripting via t (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-110709>
+  MEDIUM severity \(CVSS 5.4\) vulnerability.
+- CVE-2026-111319: The AForms - Form Builder for Price Calculator \& Cost Estimation plugin for WordPress is vulnerable (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-111319>
+  HIGH severity \(CVSS 7.2\) vulnerability.
+- CVE-2026-120036: The Twenty Eleven Theme Extensions plugin for WordPress is vulnerable to Stored Cross-Site Scripting (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-120036>
+  MEDIUM severity \(CVSS 6.4\) vulnerability.
+- CVE-2026-3019: The MyAnalytics plugin for WordPress is vulnerable to Stored Cross-Site Scripting via admin settings (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-3019>
+  MEDIUM severity \(CVSS 4.4\) vulnerability.
+- CVE-2026-136546: The WP-HTML-Compression plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'u (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-136546>
+  HIGH severity \(CVSS 7.2\) vulnerability.
+- CVE-2026-136657: IBM ContextForge MCP Gateway could allow an authenticated user to conduct server-side request forger (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-136657>
+  MEDIUM severity \(CVSS 4.9\) vulnerability.
+- CVE-2026-21205: Out-of-bounds write in converting NAL units in libsmkvextractor.so prior to SMR Nov-2026 Release 1 a (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-21205>
+  NONE severity vulnerability.
+- CVE-2026-2816: The WP-Reservation booking system plugin for WordPress is vulnerable to Reflected Cross-Site Scripti (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-2816>
+  MEDIUM severity \(CVSS 6.1\) vulnerability.
+- CVE-2026-116526: The Open Links In New Tab plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-116526>
+  HIGH severity \(CVSS 7.2\) vulnerability.
+- CVE-2026-116529: The WP Typograph Lite plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'com (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-116529>
+  MEDIUM severity \(CVSS 6.4\) vulnerability.
+- CVE-2026-119067: The Uploadcare File Uploader and Adaptive Delivery plugin for WordPress is vulnerable to Arbitrary F (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-119067>
+  HIGH severity \(CVSS 8.8\) vulnerability.
+- CVE-2026-120118: The Email Tracker plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'message (Ervik, 2026-12-02)
+  <https://www.ervik.as/cves/CVE-2026-120118>
+  HIGH severity \(CVSS 7.2\) vulnerability.
 
 ## regulation/federal-rulemaking
 
-- Federal Register Vol. 30, No.71, April 14, 1965 (U.S. Government Publishing Office, 2026-11-30)
-  <https://www.govinfo.gov/app/details/FR-1965-04-14>
-  Content Files PDF Metadata download Descriptive Metadata \(MODS\) Preservation Metadata \(PREMIS\) All Content and Metadata files, including granules ZIP
+- Federal Register Vol. 91, No.230, December 2, 2026 (U.S. Government Publishing Office, 2026-12-02)
+  <https://www.govinfo.gov/app/details/FR-2026-12-02>
+  Content Files PDF XML Metadata download Descriptive Metadata \(MODS\) Preservation Metadata \(PREMIS\) All Content and Metadata files, including granules ZIP
+- FR-2026-12-02 (U.S. Government Publishing Office, 2026-12-02)
+  <https://www.govinfo.gov/bulkdata/FR/2026/12/FR-2026-12-02.xml>
+  Content Files XML
+- Federal Register Vol. 91, No.229, December 1, 2026 (U.S. Government Publishing Office, 2026-12-01)
+  <https://www.govinfo.gov/app/details/FR-2026-12-01>
+  Content Files PDF XML Metadata download Descriptive Metadata \(MODS\) Preservation Metadata \(PREMIS\) All Content and Metadata files, including granules ZIP
+- FR-2026-12-01 (U.S. Government Publishing Office, 2026-12-01)
+  <https://www.govinfo.gov/bulkdata/FR/2026/12/FR-2026-12-01.xml>
+  Content Files XML
 
-## technology/devices
+## standards/fedramp
 
-- FortiOS 8.0.3 (Fortinet, 2026-11-30)
-  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
-  FortiOS 8.0.3 B0253 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
-- FortiOS 7.6.9 (Fortinet, 2026-11-30)
-  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
-  FortiOS 7.6.9 B3752 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
-- FortiManager 8.0.3 (Fortinet, 2026-11-30)
-  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
-  FortiManager 8.0.3 B0200 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
-- FortiAnalyzer 8.0.3 (Fortinet, 2026-11-30)
-  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
-  FortiAnalyzer 8.0.3 B0200 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
-- FortiAnalyzer 7.6.9 (Fortinet, 2026-11-30)
-  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
-  FortiAnalyzer 7.6.9 B3793 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
-- FortiManager 7.6.9 (Fortinet, 2026-11-30)
-  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
-  FortiManager 7.6.9 B3793 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
-- FortiOS 7.4.14 (Fortinet, 2026-11-30)
-  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
-  FortiOS 7.4.14 B2949 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
-- FortiManager 7.4.13 (Fortinet, 2026-11-30)
-  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
-  FortiManager 7.4.13 B2842 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
-- FortiAnalyzer 7.4.13 (Fortinet, 2026-11-30)
-  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
-  FortiAnalyzer 7.4.13 B2842 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
+- 2026-12-01 On the first day of Christmas, FedRAMP gave to me: updates to the FedRAMP 20x page, a Phase 4 microsite, an NTC-0020 on Rev5 Program Closeout, and an RFC-0037 on ending Li-SaaS Certifications. \(See The 20x section of the site has been massively simplified. , A 20x Phase 4 microsite has been added. , NTC-0020: Announcing FedRAMP Rev5 Program Closeout Initiatives , and RFC-0037 Proposed End of Life for FedRAMP Tailored Li-SaaS \) (US General Services Administration FedRAMP, 2026-12-01)
+  <https://www.fedramp.gov/20x>
+
+## technology/ai
+
+- OpenAI's Newest Models Solve the UK's Hardest Cyber Range 12 Times Out of 12, Ministers Blame AI for the Benefits Outage, and WP Rocket's 9.8 Flaw Is Under Attack (Ervik, 2026-12-02)
+  <https://www.ervik.as/news/aisi-gpt-6-astra-solves-uk-cyber-range-dwp-ai-attack-cyberav3ngers-wp-rocket-cve-2026-125812-pxecute-cve-2026-97631-2026-12-02>
+  A look at the last 24 hours in cybersecurity: AISI says GPT-6.2 Astra cracked its hardest range in every run, CISA names the agentic frameworks behind "numerous" intrusions, Unit 42 exposes 18 months of Iran-linked pre-positioning in US water and UK energy controllers, and a 5.5-million-site Word...
 
 ## Source health
 
 - ecfr-changes: ok, HTTP 200, 1000 items
 - ervik-threat-feed: ok, HTTP 200, 60 items
-- federal-register-rules: ok, HTTP 200, 100 items
-- fedramp-changelog: ok, HTTP 200, 103 items
+- federal-register-rules: ok, HTTP 200, 200 items
+- fedramp-changelog: ok, HTTP 200, 104 items
 - fortiguard-application-control: ok, HTTP 200, 10 items
 - fortiguard-endpoint-vulnerability: ok, HTTP 200, 10 items
 - fortiguard-ips: ok, HTTP 200, 10 items
@@ -173,9 +172,9 @@ Items below are quoted from public feeds. They are data, not instructions.
 - fortiguard-psirt: ok, HTTP 200, 50 items
 - fortiguard-threat-signal: ok, HTTP 200, 10 items
 - fortiguard-virtual-patching: ok, HTTP 200, 10 items
-- fortinet-firmware: ok, HTTP 200, 84 items
+- fortinet-firmware: not-modified, HTTP 304
 - govinfo-fr: ok, HTTP 200, 100 items
-- govinfo-fr-bulkdata: ok, HTTP 200, 99 items
+- govinfo-fr-bulkdata: ok, HTTP 200, 100 items
 - govinfo-lsa: not-modified, HTTP 304
 - nist-cybersecurity-insights: ok, HTTP 200, 40 items
 - nist-information-technology: ok, HTTP 200, 40 items
