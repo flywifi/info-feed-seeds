@@ -3,81 +3,109 @@
   "classification": {
     "basis": {
       "category": {
-        "item": 36,
-        "source": 2
+        "item": 69,
+        "source": 7
       },
       "subcategory": {
-        "item": 33,
-        "source": 5
+        "item": 66,
+        "source": 10
       }
     },
     "by_source": {
       "attacks/threat-research": {
         "attacks/exploited-now": 1,
-        "attacks/ransomware-claims": 10,
+        "attacks/ransomware-claims": 20,
         "attacks/threat-research": 1,
         "vulnerabilities/disclosures": 1,
-        "vulnerabilities/scoring": 20
+        "vulnerabilities/scoring": 41
+      },
+      "regulatory/federal-rules": {
+        "regulatory/federal-rules": 1
+      },
+      "releases/firmware": {
+        "releases/firmware": 3
+      },
+      "standards/compliance": {
+        "standards/compliance": 1
       },
       "standards/security": {
+        "standards/security": 1,
         "technology/chips": 1
+      },
+      "technology/science": {
+        "regulatory/privacy": 1
       },
       "vulnerabilities/detections": {
         "vulnerabilities/detections": 4
       }
     },
     "cfr": {
-      "none": 38
+      "none": 76
     },
     "content": {
       "attacks/exploited-now": 1,
-      "attacks/ransomware-claims": 10,
+      "attacks/ransomware-claims": 20,
       "attacks/threat-research": 1,
+      "regulatory/federal-rules": 1,
+      "regulatory/privacy": 1,
+      "releases/firmware": 3,
+      "standards/compliance": 1,
+      "standards/security": 1,
       "technology/chips": 1,
       "vulnerabilities/detections": 4,
       "vulnerabilities/disclosures": 1,
-      "vulnerabilities/scoring": 20
+      "vulnerabilities/scoring": 41
     },
     "industries": {
-      "cybersecurity": 38,
-      "technology": 1
+      "cloud": 1,
+      "cybersecurity": 72,
+      "federal": 2,
+      "payments": 1,
+      "retail": 1,
+      "technology": 2
     },
-    "items": 38,
-    "moved_out_of_source_category": 22,
+    "items": 76,
+    "moved_out_of_source_category": 44,
     "rules_now_differ": 0,
     "without_content_category": 0
   },
   "coverage": {
-    "content_category_from_item_text": 36,
+    "content_category_from_item_text": 69,
     "held_by_guard": 0,
-    "items_in_json": 38,
-    "items_in_markdown": 38,
-    "items_selected": 38,
+    "items_in_json": 76,
+    "items_in_markdown": 76,
+    "items_selected": 76,
     "sources_did_not_run": 0,
     "sources_failed": 0,
     "sources_responded": 22,
     "sources_selected": 22,
     "tagged": {
       "cfr": 0,
-      "cves": 24,
+      "cves": 44,
       "deadline": 0,
       "editions": 0,
       "exploited": 1,
-      "severity": 13,
-      "standards": 0,
-      "vendors": 4
+      "severity": 26,
+      "standards": 1,
+      "vendors": 5
     }
   },
   "date": "2026-12-08",
   "did_not_run": [],
-  "generated": "2026-12-08T00:31:10Z",
+  "generated": "2026-12-08T22:23:44Z",
   "guard": {
     "held_by_category": {},
     "held_by_level": {},
     "released_shown": 0,
     "review_marked": 0
   },
-  "health_transitions": [],
+  "health_transitions": [
+    {
+      "feed_id": "fortinet-firmware",
+      "from": "not-modified",
+      "to": "ok"
+    }
+  ],
   "held_by_source_cap": {},
   "profile": "technology-regulation",
   "version": "1"
