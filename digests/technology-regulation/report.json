@@ -3,96 +3,107 @@
   "classification": {
     "basis": {
       "category": {
-        "item": 69,
-        "source": 7
+        "item": 49,
+        "source": 22
       },
       "subcategory": {
-        "item": 66,
-        "source": 10
+        "item": 45,
+        "source": 26
       }
     },
     "by_source": {
+      "attacks/exploited-now": {
+        "attacks/exploited-now": 1
+      },
       "attacks/threat-research": {
-        "attacks/exploited-now": 1,
-        "attacks/ransomware-claims": 20,
+        "attacks/exploited-now": 6,
+        "attacks/ransomware-claims": 10,
         "attacks/threat-research": 1,
-        "vulnerabilities/disclosures": 1,
-        "vulnerabilities/scoring": 41
+        "vulnerabilities/detections": 1,
+        "vulnerabilities/scoring": 20
+      },
+      "guidance/security-guidance": {
+        "regulatory/privacy": 1
       },
       "regulatory/federal-rules": {
-        "regulatory/federal-rules": 1
-      },
-      "releases/firmware": {
-        "releases/firmware": 3
+        "regulatory/federal-rules": 4
       },
       "standards/compliance": {
         "standards/compliance": 1
       },
-      "standards/security": {
-        "standards/security": 1,
-        "technology/chips": 1
+      "standards/measurement": {
+        "standards/measurement": 1
       },
-      "technology/science": {
-        "regulatory/privacy": 1
+      "standards/security": {
+        "standards/drafts": 1,
+        "technology/chips": 1,
+        "technology/science": 1
       },
       "vulnerabilities/detections": {
-        "vulnerabilities/detections": 4
+        "vulnerabilities/detections": 6
+      },
+      "vulnerabilities/vendor-advisories": {
+        "attacks/exploited-now": 1,
+        "releases/operating-systems": 1,
+        "vulnerabilities/vendor-advisories": 14
       }
     },
     "cfr": {
-      "none": 76
+      "none": 71
     },
     "content": {
-      "attacks/exploited-now": 1,
-      "attacks/ransomware-claims": 20,
+      "attacks/exploited-now": 8,
+      "attacks/ransomware-claims": 10,
       "attacks/threat-research": 1,
-      "regulatory/federal-rules": 1,
+      "regulatory/federal-rules": 4,
       "regulatory/privacy": 1,
-      "releases/firmware": 3,
+      "releases/operating-systems": 1,
       "standards/compliance": 1,
-      "standards/security": 1,
+      "standards/drafts": 1,
+      "standards/measurement": 1,
       "technology/chips": 1,
-      "vulnerabilities/detections": 4,
-      "vulnerabilities/disclosures": 1,
-      "vulnerabilities/scoring": 41
+      "technology/science": 1,
+      "vulnerabilities/detections": 7,
+      "vulnerabilities/scoring": 20,
+      "vulnerabilities/vendor-advisories": 14
     },
     "industries": {
       "cloud": 1,
-      "cybersecurity": 72,
-      "federal": 2,
+      "cybersecurity": 64,
+      "federal": 5,
       "payments": 1,
       "retail": 1,
-      "technology": 2
+      "technology": 3
     },
-    "items": 76,
-    "moved_out_of_source_category": 44,
+    "items": 71,
+    "moved_out_of_source_category": 26,
     "rules_now_differ": 0,
     "without_content_category": 0
   },
   "coverage": {
-    "content_category_from_item_text": 69,
+    "content_category_from_item_text": 49,
     "held_by_guard": 0,
-    "items_in_json": 76,
-    "items_in_markdown": 76,
-    "items_selected": 76,
+    "items_in_json": 71,
+    "items_in_markdown": 71,
+    "items_selected": 71,
     "sources_did_not_run": 0,
     "sources_failed": 0,
     "sources_responded": 22,
     "sources_selected": 22,
     "tagged": {
       "cfr": 0,
-      "cves": 44,
+      "cves": 32,
       "deadline": 0,
-      "editions": 0,
-      "exploited": 1,
-      "severity": 26,
-      "standards": 1,
-      "vendors": 5
+      "editions": 1,
+      "exploited": 9,
+      "severity": 39,
+      "standards": 2,
+      "vendors": 36
     }
   },
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "did_not_run": [],
-  "generated": "2026-12-08T22:23:44Z",
+  "generated": "2026-12-10T01:30:07Z",
   "guard": {
     "held_by_category": {},
     "held_by_level": {},
@@ -102,8 +113,8 @@
   "health_transitions": [
     {
       "feed_id": "fortinet-firmware",
-      "from": "not-modified",
-      "to": "ok"
+      "from": "ok",
+      "to": "not-modified"
     }
   ],
   "held_by_source_cap": {},

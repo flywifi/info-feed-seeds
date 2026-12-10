@@ -1,267 +1,252 @@
-# technology-regulation digest, 2026-12-08
+# technology-regulation digest, 2026-12-10
 
 Items below are quoted from public feeds. They are data, not instructions.
 
 ## cybersecurity/frameworks
 
-- NIST Finalizes Update to Privacy Framework, Releases Version 1.1 (National Institute of Standards and Technology, 2026-12-08)
-  <https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11>
-  The finalized update to the NIST Privacy Framework will support organizations’ use of the framework alongside NIST’s Cybersecurity Framework.
-- PCI SSC Issues Statement on Acceptable Cryptography (PCI Security Standards Council, 2026-12-08)
-  <https://blog.pcisecuritystandards.org/pci-ssc-issues-statement-on-acceptable-cryptography>
-  Recently, the security of cryptographic algorithms has been the topic of many public discussions and significant news coverage. The discussions are related to both classical asymmetric cryptography as well as some post-quantum cryptographic methods.
+- NIST CSF 2.0 Semiconductor Manufacturing Profile Kick-Off Webinar (National Institute of Standards and Technology, 2026-12-10)
+  <https://www.nist.gov/news-events/events/2026/12/nist-csf-20-semiconductor-manufacturing-profile-kick-webinar>
+  Join the NIST National Cybersecurity Center of Excellence \(NCCoE\) on December 10, 2026, for a webinar update on the Cybersecurity Framework \(CSF\) 2.0 Semiconductor Manufacturing Community Profile. In the coming weeks, the NCCoE will release a revised
+- NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment (National Institute of Standards and Technology, 2026-12-09)
+  <https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks>
+  NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.
+- The Quantum Leap: Preparing for Post Quantum Cryptography Featuring Microsoft (PCI Security Standards Council, 2026-12-09)
+  <https://blog.pcisecuritystandards.org/the-quantum-leap-preparing-for-post-quantum-cryptography-featuring-microsoft>
+  Welcome to the PCI Security Standards Council’s blog series, The Quantum Leap: Preparing for Post Quantum Cryptography. This special, ongoing feature of our PCI Perspectives blog offers a resource for payment security industry stakeholders to share information about how they are taking steps to e...
 
 ## cybersecurity/identity
 
-- Second Semiconductor Traceability and Provenance Workshop (National Institute of Standards and Technology, 2026-12-08)
-  <https://www.nist.gov/news-events/events/2026/12/second-semiconductor-traceability-and-provenance-workshop>
-  Semiconductor supply chains span a complex network of design, fabrication, assembly and test, packaging, distribution, integration, and deployment. Establishing confidence in the origin, identity, history, and movement of semiconductor products
-- 38\.35400 (Fortinet FortiGuard Labs, 2026-12-07)
-  <https://fortiguard.fortinet.com/updates/otips?version=38.35400>
-  Newly Added \(1\) TP-Link.AX50.conn-indicator.Buffer.Overflow. Modified \(1140\) D-Link.DI-7300G.httpd\_debug.asp.time.Command.Injection. D-Link.DI-7300G.proxy\_client.asp.Command.Injection. D-Link.DI-7300G.wget\_test.asp.Command.Injection. ABB.ASPECT.Index.Default.Credentials. ABB.Cylon.ASPECT.Caldav.A...
-- 38\.354 (Fortinet FortiGuard Labs, 2026-12-07)
-  <https://fortiguard.fortinet.com/updates/ips?version=38.354>
-  Newly Added \(10\) Cisco.Catalyst.SD-WAN.Manager.Encoding.Authentication.Bypass \(Critical\) NI.G.Web.Development.Software.Insecure.Deserialization \(High\) D-Link.R95.inner\_xml.Command.Injection \(High\) Progress.WhatsUp.Gold.WriteDataFile.Path.Traversal \(Critical\) n8n.MCP.OAuth.Client.Revocation.Toast....
-
-## cybersecurity/incidents
-
-- Nestlé Gets an $80 Million Demand and a 20-Day Countdown, NHN PAYCO Loses Data on 5.7 Million Users, and TeamViewer Patches a CVSS 10.0 Chain (Ervik, 2026-12-08)
-  <https://www.ervik.as/news/nestle-emperador-80m-ransom-nhn-payco-5-7m-teamviewer-cvss-10-greece-cook-county-2026-12-08>
-  A look at the last 24 hours in cybersecurity: the Emperador group demands $80 million from Nestlé, South Korea's NHN PAYCO confirms a malware breach affecting 5.7 million users, TeamViewer fixes a CVSS 10.0 chain, CISA sets a Thursday deadline for the Exchange zero-day, Greece suffers a third sta...
-- LG Energy Solution Halts Every Plant After a Cyberattack, Transnet Declares Force Majeure at Five Terminals, and an AI Agent Works a Decoy in 13 Minutes (Ervik, 2026-12-07)
-  <https://www.ervik.as/news/lg-energy-solution-global-shutdown-transnet-force-majeure-whi-ipo-mixpanel-aws-ai-agent-2026-12-07>
-  A look at the last 24 hours in cybersecurity: LG Energy Solution switches off global production, Norway's salon booking platform Fixit goes offline after a second attack in a week, Transnet's terminal systems go down, a $2.3 billion Tokyo IPO is pulled after a breach, Mixpanel is hit again, and A...
+- NemesIIS \& iis2bleed- Critical IIS / ASP.NET RCE Chain in Microsoft Windows (Fortinet FortiGuard Labs, 2026-12-10)
+  <https://fortiguard.fortinet.com/threat-signal-report/6691>
+  What is the Vulnerability? FortiGuard Labs is monitoring two recently disclosed vulnerabilities affecting Microsoft IIS infrastructure: CVE-2026-142748 \(NemesIIS\), a critical remote code execution vulnerability in classic ASP.NET , and CVE-2026-145705 \(IIS2Bleed\), an information disclosure vulner...
+- 38\.360 (Fortinet FortiGuard Labs, 2026-12-10)
+  <https://fortiguard.fortinet.com/updates/ips?version=38.360>
+  Newly Added \(6\) FlowiseAI.Flowise.register.Endpoint.Authentication.Bypass \(Critical\) OpenCTI.CVE-2026-27960.Authentication.Bypass \(Critical\) D-Link.R18.GetDeviceSettings\_put.Buffer.Overflow \(Critical\) Ollama.Windows.Auto-Update.Etag.Path.Traversal \(High\) D-Link.R18.is\_session\_valid.Buffer.Overflo...
+- NemesIIS (Fortinet FortiGuard Labs, 2026-12-10)
+  <https://fortiguard.fortinet.com/outbreak-alert/nemesiis>
+  FortiGuard Labs is monitoring active exploitation of NemesIIS \(CVE-2026-142748\), a critical pre-authentication remote code execution \(RCE\) vulnerability affecting Microsoft Internet Information Services \(IIS\) servers running classic ASP.NET on the .NET Framework. The vulnerability resides in ASP....
+- 38\.358 (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/updates/ips?version=38.358>
+  Newly Added \(2\) Laravel.Framework.TokenGuard.Authentication.Bypass \(Critical\) FG-VD-63028.0day \(High\) Modified \(31\) PHP.longjmp.Remote.Code.Execution \(Critical\) Darkside.Botnet \(High\) IcedID.Botnet \(High\) LooCipher.Botnet \(High\) Maze.Botnet \(High\) n8n.Improper.Expression.Evaluation.Remote.Code.Ex...
+- CVE-2026-149136: An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 throug (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-149136>
+  CRITICAL severity \(CVSS 9.1\) vulnerability.
+- CVE-2026-147577: An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyze (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-147577>
+  CRITICAL severity \(CVSS 9.8\) vulnerability.
+- Authentication bypass in administrative interface (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-290>
+  CVSSv3 Score: 9.6 An improper authentication \[CWE-287\] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with th...
+- Improper authentication in OFTP (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-294>
+  CVSSv3 Score: 8.3 An improper authentication vulnerability \[CWE-287\] in FortiManager, FortiAnalyzer may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests. Revised on 2026-12-09 00:00:00
+- Path confusion vulnerability in GUI (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-280>
+  CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory \('Path Traversal'\) \[CWE-22\] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-09 00:00:00
+- 38\.357 (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/updates/ips?version=38.357>
+  Newly Added \(69\) GitLab.CE.EE.double.free.Remote.Code.Execution \(Critical\) GitLab.CE.EE.GraphQL.serializer.Insecure.Deserialization \(Critical\) IBM.Langflow.data.type.Code.Injection \(Critical\) n8n.Prototype.Pollution.CVE-2026-44791.Remote.Code.Execution \(Critical\) n8n.TimescaleDB.Postgres.CVE-2026...
+- 38\.356 (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/updates/ips?version=38.356>
+  Newly Added \(30\) FlowiseAI.Flowise.OAuth2.Token.Refresh.Endpoint.SSRF \(High\) MS.Windows.CVE-2026-127936.Privilege.Elevation \(High\) MS.Windows.CVE-2026-128000.Privilege.Elevation \(High\) MS.Exchange.Server.CVE-2026-130134.Remote.Code.Execution \(Critical\) MS.Windows.CVE-2026-122904.Information.Discl...
 
 ## cybersecurity/ot-ics
 
-- 38\.355 (Fortinet FortiGuard Labs, 2026-12-08)
-  <https://fortiguard.fortinet.com/updates/ots?version=38.355>
-  Newly Added \(11\) CODESYS.Control.CmpChannelMgr.Buffer.Overflow NTCIP\_DMS.SET.characterBitmap.Validation NTCIP\_DMS.SET.characterBitmap NTCIP\_DMS.SET.characterWidth.Validation NTCIP\_DMS.SET.characterWidth NTCIP\_DMS.SET.fontCharSpacing NTCIP\_DMS.SET.fontHeight NTCIP\_DMS.SET.fontLineSpacing NTCIP\_DMS...
-- 38\.354 (Fortinet FortiGuard Labs, 2026-12-07)
-  <https://fortiguard.fortinet.com/updates/ots?version=38.354>
-  Modified \(7\) NTCIP\_DMS.SET.fontCharSpacing.Validation NTCIP\_DMS.SET.fontLineSpacing.Validation NTCIP\_DMS.SET.fontStatus.Validation NTCIP\_SET.Integer.Validation NTCIP\_DMS.SET.fontCharSpacing.Validation NTCIP\_DMS.SET.fontLineSpacing.Validation NTCIP\_DMS.SET.fontStatus.Validation
+- 38\.35600 (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/updates/otips?version=38.35600>
+  Newly Added \(1\) Schneider.Quantum.Module.Backdoor.Access. Removed \(1\) Schneider.Electric.EVlink.Charging.Stations.Auth.Bypass.
 
 ## cybersecurity/ransomware
 
-- Ransomware: BLS Enterprises \(play\) (Ervik, 2026-12-08)
+- Ransomware: PT. Royal Sutan Agung \(orova\) (Ervik, 2026-12-10)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by play.
-- Ransomware: Sck Contractors \(play\) (Ervik, 2026-12-08)
+  New ransomware victim disclosed by orova.
+- Ransomware: Bio Security \(genesis\) (Ervik, 2026-12-10)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by play.
-- Ransomware: AAMIL Group \(play\) (Ervik, 2026-12-08)
+  New ransomware victim disclosed by genesis.
+- Ransomware: Trillium PC \(genesis\) (Ervik, 2026-12-10)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by play.
-- Ransomware: Tolmar Pharmaceuticals \(vortex\) (Ervik, 2026-12-08)
+  New ransomware victim disclosed by genesis.
+- Ransomware: formularios.intec.edu.do \(lockbit5\) (Ervik, 2026-12-10)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by vortex.
-- Ransomware: Arcomurray \(vortex\) (Ervik, 2026-12-08)
+  New ransomware victim disclosed by lockbit5.
+- Ransomware: eforms.ucsd.edu \(lockbit5\) (Ervik, 2026-12-10)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by vortex.
-- Ransomware: Freudenberg Medical \(vortex\) (Ervik, 2026-12-08)
+  New ransomware victim disclosed by lockbit5.
+- Ransomware: tools.bard.edu \(lockbit5\) (Ervik, 2026-12-10)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by vortex.
-- Ransomware: everymind.ca \(brain cipher\) (Ervik, 2026-12-08)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by brain cipher.
-- Ransomware: kidsability.ca \(brain cipher\) (Ervik, 2026-12-08)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by brain cipher.
-- Ransomware: allenandallen.com \(brain cipher\) (Ervik, 2026-12-08)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by brain cipher.
-- Ransomware: wcb.ns.ca \(brain cipher\) (Ervik, 2026-12-08)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by brain cipher.
-- Ransomware: Meridian Bioscience \(vortex\) (Ervik, 2026-12-08)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by vortex.
-- Ransomware: Nestle - Partial \(the cabal\) (Ervik, 2026-12-08)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the cabal.
-- Ransomware: U\*\*\*\*t \(payoutsking\) (Ervik, 2026-12-08)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by payoutsking.
-- Ransomware: Mandom \(Malaysia\) Sdn. Bhd \(deadlock\) (Ervik, 2026-12-08)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by deadlock.
-- Ransomware: Certara, Inc. \(vortex\) (Ervik, 2026-12-07)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by vortex.
-- Ransomware: CompuGroup Medical \(vortex\) (Ervik, 2026-12-07)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by vortex.
-- Ransomware: Halozyme \(vortex\) (Ervik, 2026-12-07)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by vortex.
-- Ransomware: Climate Pros \(vortex\) (Ervik, 2026-12-07)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by vortex.
-- Ransomware: Cabrini Health Australia \(2027 Dataleaks\) (Ervik, 2026-12-07)
+  New ransomware victim disclosed by lockbit5.
+- Ransomware: Monash IVF \(2027 Dataleaks\) (Ervik, 2026-12-09)
   <https://www.ervik.as/ransomware>
   New ransomware victim disclosed by 2027 Dataleaks.
-- Ransomware: Mind Australia \(2027 Dataleaks\) (Ervik, 2026-12-07)
+- Ransomware: Zentria \(qilin\) (Ervik, 2026-12-09)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by 2027 Dataleaks.
+  New ransomware victim disclosed by qilin.
+- Ransomware: Parolapara Elektronik Para ve Ödeme Hizmetleri A.Ş \(black nevas\) (Ervik, 2026-12-09)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by black nevas.
+- Ransomware: W... W... H... \(SilentRansomGroup\) (Ervik, 2026-12-09)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by SilentRansomGroup.
 
 ## cybersecurity/vulnerabilities
 
-- CVE-2026-95801: A vulnerability in the Atmos Security Client and Agent for Windows could allow an unauthenticated at (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-95801>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-77613: OpenSearch Dashboards is an open-source data visualization tool designed to work with OpenSearch. Fr (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-77613>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-77625: auth-fetch-mcp is an MCP server that lets AI assistants fetch content from authenticated web pages. (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-77625>
+- CVE-2026-95855: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the l (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-95855>
   NONE severity vulnerability.
-- CVE-2026-79765: Termix is a web-based server management platform with SSH, RDP, and VNC connectivity. From 1.7.0 unt (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-79765>
-  CRITICAL severity \(CVSS 9.9\) vulnerability.
-- CVE-2026-81173: matrix-hookshot is a Matrix bot for connecting to external services like GitHub, GitLab, JIRA, and m (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-81173>
+- CVE-2026-95856: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.16.1, the r (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-95856>
   NONE severity vulnerability.
-- CVE-2026-59824: DBeaver is a free universal database tool and SQL client. Prior to 26.1.0, DBeaver's XMLPanelEditor (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-59824>
-  LOW severity \(CVSS 3.1\) vulnerability.
-- CVE-2026-77595: ElyraSQL is a robust, MySQL-compatible SQL server written in Rust. Prior to 1.1.3, ElyraSQL can abor (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-77595>
-  HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-147702: When the adaptive junk mail filter was in use, a crafted email with a very long word of punctuation (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-147702>
-  NONE severity vulnerability.
-- CVE-2026-147703: Thunderbird treated a bare carriage return \(CR\) inside an email header as a line break. A sender cou (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-147703>
-  NONE severity vulnerability.
-- CVE-2026-147704: Thunderbird treated e-mail addresses in parts of an S/MIME certificate that name constraints do not (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-147704>
-  NONE severity vulnerability.
-- CVE-2026-147705: When Thunderbird wrote a message with LF line endings to a local mbox folder, for example during fol (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-147705>
-  NONE severity vulnerability.
-- CVE-2026-147706: When the user responded to a calendar invitation received in an OpenPGP or S/MIME encrypted email, T (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-147706>
-  MEDIUM severity \(CVSS 4.3\) vulnerability.
-- CVE-2026-147707: A calendar invitation could use a quoted VALUE parameter to inject iCalendar content lines, which we (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-147707>
-  NONE severity vulnerability.
-- CVE-2026-147717: Processing a malformed S/MIME message whose multipart/signed body contained no child parts caused a (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-147717>
-  NONE severity vulnerability.
-- CVE-2026-147354: A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. Affected by this vulnerability is (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-147354>
-  HIGH severity \(CVSS 7.3\) vulnerability.
-- CVE-2026-146623: Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning component i (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-146623>
-  HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-141501: Adobe Experience Manager is affected by an Improper Control of Generation of Code \('Code Injection'\) (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-141501>
-  CRITICAL severity \(CVSS 9.9\) vulnerability.
-- CVE-2026-141503: Adobe Commerce is affected by a Server-Side Request Forgery \(SSRF\) vulnerability that could result i (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-141503>
+- CVE-2026-95854: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.18.0, the r (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-95854>
   MEDIUM severity \(CVSS 4.4\) vulnerability.
-- CVE-2026-141504: Adobe Commerce is affected by an Incorrect Authorization vulnerability that could result in a securi (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-141504>
-  MEDIUM severity \(CVSS 5.5\) vulnerability.
-- CVE-2026-141505: Adobe Commerce is affected by a Cross-Site Request Forgery \(CSRF\) vulnerability that could result in (Ervik, 2026-12-08)
-  <https://www.ervik.as/cves/CVE-2026-141505>
-  MEDIUM severity \(CVSS 6.4\) vulnerability.
-- CVE-2026-97379: Dragonfly is a highly customizable Ruby gem for handling images and other attachments. Prior to 1.4. (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-97379>
-  NONE severity vulnerability.
-- CVE-2026-84362: Gogs is an open source self-hosted Git service. Prior to 0.14.4-rc.1, an authenticated user with rea (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-84362>
-  MEDIUM severity \(CVSS 4.3\) vulnerability.
-- CVE-2026-86006: Apollo is a reliable configuration management system suitable for microservice configuration managem (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-86006>
-  NONE severity vulnerability.
-- CVE-2026-95408: In multiple files, there is a possible failure to wipe eSE credentials during factory reset due to a (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-95408>
-  NONE severity vulnerability.
-- CVE-2026-62375: OpenDJ is an LDAPv3 compliant directory service. Prior to 5.1.2, VLVRequestControl.decode accepts un (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-62375>
-  HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-62970: Nextcloud MCP Server is a production-ready MCP server that connects AI assistants to a Nextcloud ins (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-62970>
-  HIGH severity \(CVSS 8.6\) vulnerability.
-- CVE-2026-82401: Gogs is an open source self-hosted Git service. Prior to 0.14.4-rc.1, an authenticated user with rep (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-82401>
-  CRITICAL severity \(CVSS 9.6\) vulnerability.
-- CVE-2026-62373: OpenDJ is an LDAPv3 compliant directory service. Prior to 5.1.2, the JMX connection handler unmarsha (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-62373>
-  MEDIUM severity \(CVSS 6.6\) vulnerability.
-- CVE-2026-146815: MISP's administrative 'Contact users' email feature is implemented in UsersController: : admin\_email (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-146815>
-  NONE severity vulnerability.
-- CVE-2026-146818: MISP's Galaxy model \(app/Model/Galaxy.php\) contains an update mechanism that synchronizes bundled ga (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-146818>
-  NONE severity vulnerability.
-- CVE-2026-18731: Exposed dangerous method or function vulnerability in XONA CSG. This issue affects CSG: from 5.1.0 b (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-18731>
-  NONE severity vulnerability.
-- CVE-2026-142597: Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. Prior to (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-142597>
+- CVE-2026-1006: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 12.8 before 19.4.12, 19.5 (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-1006>
   MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-146685: A flaw has been found in Edimax BR-6288ACL 1.12. This affects the function formUrlb of the file fw\_u (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-146685>
-  LOW severity \(CVSS 3.5\) vulnerability.
-- CVE-2026-146813: MISP's web application exposed several state-changing controller actions to HTTP GET requests. In ap (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-146813>
-  NONE severity vulnerability.
-- CVE-2026-141399: css-what is a CSS selector parser. From 3.0.0 until 8.1.0, applications that use stringify to serial (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-141399>
+- CVE-2026-149134: A concurrent execution using shared resource with improper synchronization \('race condition'\) vulner (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-149134>
+  HIGH severity \(CVSS 7.5\) vulnerability.
+- CVE-2026-149135: A incorrect comparison vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7. (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-149135>
+  HIGH severity \(CVSS 8.2\) vulnerability.
+- CVE-2026-149137: An improper limitation of a pathname to a restricted directory \('path traversal'\) vulnerability in F (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-149137>
+  CRITICAL severity \(CVSS 9.8\) vulnerability.
+- CVE-2026-149138: A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticat (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-149138>
+  CRITICAL severity \(CVSS 9.1\) vulnerability.
+- CVE-2026-149018: In several places the driver writes values from the application or its users into SQL text or a conn (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-149018>
+  HIGH severity \(CVSS 8.1\) vulnerability.
+- CVE-2026-149132: OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokeni (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-149132>
+  CRITICAL severity \(CVSS 9.8\) vulnerability.
+- CVE-2026-149133: A missing release of memory after effective lifetime vulnerability in Fortinet FortiOS 8.0.0 through (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-149133>
+  HIGH severity \(CVSS 7.5\) vulnerability.
+- CVE-2026-142390: A improper input validation vulnerability in Fortinet FortiSIEM 7.6.0, FortiSIEM 7.5.0 may allow an (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-142390>
+  LOW severity \(CVSS 2.3\) vulnerability.
+- CVE-2026-142391: An improperly implemented security check for standard vulnerability in Fortinet FortiOS 8.0.0, Forti (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-142391>
+  MEDIUM severity \(CVSS 5.4\) vulnerability.
+- CVE-2026-142392: An excessive iteration vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-142392>
+  MEDIUM severity \(CVSS 6.5\) vulnerability.
+- CVE-2026-144390: A out-of-bounds write vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.8, FortiOS (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-144390>
   MEDIUM severity \(CVSS 5.3\) vulnerability.
-- CVE-2026-141400: css-what is a CSS selector parser. From 2.0.0 until 8.1.0, applications that pass untrusted selector (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-141400>
+- CVE-2026-142387: An improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an unauthenticated at (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-142387>
   MEDIUM severity \(CVSS 5.3\) vulnerability.
-- CVE-2026-141401: css-what is a CSS selector parser. From 3.0.0 until 8.1.0, applications that parse untrusted selecto (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-141401>
-  MEDIUM severity \(CVSS 5.3\) vulnerability.
-- CVE-2026-126195: Ray is an AI compute engine. Prior to 2.57.0, the NumpyDatasource used by the public ray.data.read\_n (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-126195>
-  HIGH severity \(CVSS 8\) vulnerability.
-- CVE-2026-129298: mcp-searxng is a Model Context Protocol server that gives AI assistants web search and URL-reading c (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-129298>
-  MEDIUM severity \(CVSS 5.5\) vulnerability.
-- CVE-2026-123984: HP has identified and remediated multiple externally reported vulnerabilities within HPLIP. The find (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-123984>
-  NONE severity vulnerability.
-- Exchange OWA Zero-Day CVE-2026-145693 Is Exploited and Has No Patch: What Is Known and What to Check Today (Ervik, 2026-12-07)
-  <https://www.ervik.as/news/microsoft-exchange-owa-zero-day-cve-2026-145693-exploited-no-patch-mitigation-2026-12-07>
-  Microsoft says attackers are exploiting a new cross-site scripting flaw in Outlook Web Access on on-premises Exchange, and there is no patch for any version. The only defence is a mitigation first shipped in May. Here is what is confirmed, what is not, and what to verify on your servers.
-- Active Zero-Day: CVE-2026-145693 (Ervik, 2026-12-07)
-  <https://www.ervik.as/cves/CVE-2026-145693>
-  Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation \(Cross-site Scripting\) Vulnerability - confirmed actively exploited \(CISA KEV\).
+- CVE-2026-142388: An Improper Neutralization of Special Elements used in an OS Command \('OS Command Injection'\) vulner (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-142388>
+  HIGH severity \(CVSS 8.8\) vulnerability.
+- CVE-2026-142389: An improper neutralization of script-related html tags in a web page vulnerability in Fortinet Forti (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-142389>
+  MEDIUM severity \(CVSS 4.8\) vulnerability.
+- Concurrent execution using shared resource with improper synchronization in httpd (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-292>
+  CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization \('Race Condition'\) vulnerability \[CWE-362\] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker memory, causing den...
+- Denial of service in the SSLVPN (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-288>
+  CVSSv3 Score: 5.9 An excessive iteration vulnerability \[CWE-834\] in the FortiOS SSL VPN FTP proxy response parsing may allow a remote unauthenticated attacker to cause a Denial of Service via a malicious FTP response. This requires the victim to visit a malicious attacker owned FTP server. Revise...
+- Improper input validation in Windows Agent Templates (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-286>
+  CVSSv3 Score: 2.2 An improper input validation vulnerability \[CWE-20\] in FortiSIEM Windows Agent templates may allow an authenticated attacker to submit invalid parameters via proxied requests. Revised on 2026-12-09 00:00:00
+- Incorrect comparison in clusterd (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-293>
+  CVSSv3 Score: 8.2 An Incorrect Comparison vulnerability \[CWE-697\] in FortiManager,FortiAnalyzer,FortiManager Cloud,FortiAnalyzer Cloud may allow an unauthenticated remote attacker to perform a denial of service attack via http requests. Revised on 2026-12-09 00:00:00
+- Missing release of memory after effective lifetime in iked (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-291>
+  CVSSv3 Score: 7.5 A Missing Release of Memory after Effective Lifetime\[CWE-401\] vulnerability in FortiOS may allow an unauthenticated attacker to cause a denial-of-service \(DoS\) via tcp requests. Revised on 2026-12-09 00:00:00
+- Multiple Improper Access Control vulnerabilities inside API endpoints (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-283>
+  CVSSv3 Score: 7.5 Improper Access Control vulnerabilities \[CWE-284\] in FortiSIEM may allow an attacker to disclose confidential information via crafted requests. Revised on 2026-12-09 00:00:00
+- OS command injection in SNMP Trap (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-284>
+  CVSSv3 Score: 8.2 An Improper Neutralization of Special Elements used in an OS Command \('OS Command Injection'\) vulnerability \[CWE-78\] in FortiSIEM may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests. Revised on 2026-12-09 00:00:00
+- Out of Bound Write in capwap (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-289>
+  CVSSv3 Score: 5.0 Multiple Out-of-Bound Write vulnerabilities \[CWE-787\] in FortiOS may allow an unauthenticated attacker to crash the CAPWAP daemon via crafted UDP packets. Revised on 2026-12-09 00:00:00
+- Session Hijacking via Global Scope Override in SSLVPN Portal JavaScript (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-287>
+  CVSSv3 Score: 4.9 Improperly Implemented Security Check for Standard vulnerability \[CWE-358\] in FortiOS Web-Mode SSLVPN may allow a remote unauthenticated attacker to hijack a user session via a Global Scope Override in the SSL VPN Portal JavaScript. This requires the victim to visit an attacker...
+- Stored XSS in administrative interface (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-285>
+  CVSSv3 Score: 4.2 An improper neutralization of script-related HTML tags in a web page vulnerability \[CWE-80\] in FortiSIEM may allow a privileged attacker to perform an XSS attack via crafted HTTP or HTTPS requests. Revised on 2026-12-09 00:00:00
+- Unauthenticated resource exhaustion in GUI (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-282>
+  CVSSv3 Score: 7.3 An Excessive Platform Resource Consumption within a Loop vulnerability \[CWE-1050\] in FortiMail, FortiVoice, FortiRecorder and FortiNDR may allow an unauthenticated attacker to perform a DoS attack via crafted HTTP requests. Revised on 2026-12-09 00:00:00
+- Weak password recovery mechanism for forgotten password (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-296>
+  CVSSv3 Score: 9.1 A Weak Password Recovery Mechanism for Forgotten Password \[CWE-640\] vulnerability may allow an unauthenticated attacker to gain unauthorized access to user accounts. Revised on 2026-12-09 00:00:00
+- Woolworths Goes Dark Online, Australia Post Admits 5 Million Customers Hit, and Fortra Revokes Every Cobalt Strike Key After an AI-Driven Incident (Ervik, 2026-12-09)
+  <https://www.ervik.as/news/woolworths-australia-post-5m-fortra-cobalt-strike-ai-cas-attack-transnet-munich-re-2026-12-09>
+  A look at the last 24 hours in cybersecurity: Woolworths shuts its online shops after a second wave of criminal activity, Australia Post confirms 5 million customers and 335,000 staff exposed, Fortra revokes all Cobalt Strike licences, CrowdStrike details an AI-assisted raid on SSO servers, Micro...
+- Active Zero-Day: CVE-2026-131530 (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-131530>
+  Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability - confirmed actively exploited \(CISA KEV\).
+- Active Zero-Day: CVE-2026-142748 (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-142748>
+  Microsoft.NET Framework Code Injection Vulnerability - confirmed actively exploited \(CISA KEV\).
+- Active Zero-Day: CVE-2026-144435 (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-144435>
+  F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability - confirmed actively exploited \(CISA KEV\).
+- Active Zero-Day: CVE-2026-145717 (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-145717>
+  F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code \('Eval Injection'\) Vulnerability - confirmed actively exploited \(CISA KEV\).
+- Active Zero-Day: CVE-2026-23871 (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-23871>
+  Meta Platforms WhatsApp Improper Input Validation Vulnerability - confirmed actively exploited \(CISA KEV\).
+- Active Zero-Day: CVE-2026-52910 (Ervik, 2026-12-09)
+  <https://www.ervik.as/cves/CVE-2026-52910>
+  Linux Kernel BPF Reuseport Race Condition Vulnerability - confirmed actively exploited \(CISA KEV\).
 
 ## regulation/federal-rulemaking
 
-- Federal Register Vol. 91, No.234, December 8, 2026 (U.S. Government Publishing Office, 2026-12-08)
-  <https://www.govinfo.gov/app/details/FR-2026-12-08>
+- Federal Register Vol. 91, No.235, December 9, 2026 (U.S. Government Publishing Office, 2026-12-09)
+  <https://www.govinfo.gov/app/details/FR-2026-12-09>
   Content Files PDF XML Metadata download Descriptive Metadata \(MODS\) Preservation Metadata \(PREMIS\) All Content and Metadata files, including granules ZIP
+- FR-2026-12-09 (U.S. Government Publishing Office, 2026-12-09)
+  <https://www.govinfo.gov/bulkdata/FR/2026/12/FR-2026-12-09.xml>
+  Content Files XML
+- Federal Register Vol. 60, No.75, April 19, 1995 (U.S. Government Publishing Office, 2026-12-09)
+  <https://www.govinfo.gov/app/details/FR-1995-04-19>
+  Content Files PDF Metadata download Descriptive Metadata \(MODS\) Preservation Metadata \(PREMIS\) All Content and Metadata files, including granules ZIP
+- FR-2026-12-08 (U.S. Government Publishing Office, 2026-12-08)
+  <https://www.govinfo.gov/bulkdata/FR/2026/12/FR-2026-12-08.xml>
+  Content Files XML
 
 ## standards/fedramp
 
-- 2026-12-08 On the eighth day of Christmas, FedRAMP gave to me: NTC-0023 announcing the FedRAMP 20x Class D Pilot\! \(See NTC-0023: Announcing the FedRAMP 20x Class D Pilot \) (US General Services Administration FedRAMP, 2026-12-08)
-  <https://www.fedramp.gov/notices/0023>
+- 2026-12-09 FedRAMP 15 year anniversary\! \(See FedRAMP at 15: Same Mission, and Brighter Path \) (US General Services Administration FedRAMP, 2026-12-09)
+  <https://www.fedramp.gov/2026-12-09-fedramp-at-15>
 
-## technology/devices
+## standards/nist
 
-- FortiSOAR 7.6.8 (Fortinet, 2026-12-08)
-  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
-  FortiSOAR 7.6.8 B5731 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
-- FortiAuthenticator 8.0.5 (Fortinet, 2026-12-08)
-  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
-  FortiAuthenticator 8.0.5 B0235 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
-- FortiAuthenticator 6.6.12 (Fortinet, 2026-12-08)
-  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
-  FortiAuthenticator 6.6.12 B1987 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
+- The Future of Space Nuclear Power Symposium (National Institute of Standards and Technology, 2026-12-09)
+  <https://www.nist.gov/news-events/events/2026/12/future-space-nuclear-power-symposium>
+  Event Recording The event recordings will be posted on this webpage soon. Co-hosted by the American Nuclear Society, the Department of Commerce National Institute of Standards and Technology \(NIST\), and the Office of Space Commerce, the inaugural
+- NIST’s International Cybersecurity and Privacy Engagement Update - Looking Back on International Engagement on NIST Frameworks and Guidelines in 2026 (National Institute of Standards and Technology, 2026-12-09)
+  <https://www.nist.gov/blogs/cybersecurity-insights/nists-international-cybersecurity-and-privacy-engagement-update-looking>
+  Over the past year, NIST has continued to engage with our international stakeholders to strengthen the implementation of NIST cybersecurity and privacy resources and frameworks to help them improve cybersecurity risk management. We look forward to more opportunities in the next year to increase t...
+
+## technology/cloud
+
+- Improper limitation of a pathname to a restricted directory in clusterd (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/psirt/FG-IR-26-295>
+  CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory \[CWE-22\] in FortiManager, FortiAnalyzer, FortiManager Cloud and FortiAnalyzer Cloud may allow an unauthenticated attacker to execute arbitrary code or commands via specially crafted packets. Revised on 2026-12-09 00:...
+- 38\.356 (Fortinet FortiGuard Labs, 2026-12-09)
+  <https://fortiguard.fortinet.com/updates/app?version=38.356>
+  Modified \(65\) X-VPN. Google.Drive\_File.Upload. Camfrog DC.Universe.Online Adobe.Firefly Airtable\_MCP WatchDox Evernote HoboWars IMVU Insync Knight.Online ooVoo PPTV KHelpDesk School.Communicator Second.Life Kuaishou LeTV Level.RMM Sendspace Steam Tibia Tonghuashun TVB.myTV Twitter Wikipedia XM.Ra...
 
 ## Source health
 
 - ecfr-changes: ok, HTTP 200, 1000 items
 - ervik-threat-feed: ok, HTTP 200, 60 items
 - federal-register-rules: ok, HTTP 200, 200 items
-- fedramp-changelog: ok, HTTP 200, 106 items
+- fedramp-changelog: ok, HTTP 200, 107 items
 - fortiguard-application-control: ok, HTTP 200, 10 items
 - fortiguard-endpoint-vulnerability: ok, HTTP 200, 10 items
 - fortiguard-ips: ok, HTTP 200, 10 items
@@ -271,9 +256,9 @@ Items below are quoted from public feeds. They are data, not instructions.
 - fortiguard-psirt: ok, HTTP 200, 50 items
 - fortiguard-threat-signal: ok, HTTP 200, 10 items
 - fortiguard-virtual-patching: ok, HTTP 200, 10 items
-- fortinet-firmware: ok, HTTP 200, 90 items
+- fortinet-firmware: not-modified, HTTP 304
 - govinfo-fr: ok, HTTP 200, 99 items
-- govinfo-fr-bulkdata: ok, HTTP 200, 100 items
+- govinfo-fr-bulkdata: ok, HTTP 200, 99 items
 - govinfo-lsa: ok, HTTP 200, 100 items
 - nist-cybersecurity-insights: ok, HTTP 200, 40 items
 - nist-information-technology: ok, HTTP 200, 40 items
