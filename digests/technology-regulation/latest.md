@@ -1,123 +1,111 @@
-# technology-regulation digest, 2026-12-13
+# technology-regulation digest, 2026-12-14
 
 Items below are quoted from public feeds. They are data, not instructions.
 
 ## cybersecurity/ransomware
 
-- Ransomware: marchofdimes.org \(scarlettgroup\) (Ervik, 2026-12-13)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by scarlettgroup.
-- Ransomware: Arthrex \(inception\) (Ervik, 2026-12-13)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by inception.
-- Ransomware: Carvana Co. \(inception\) (Ervik, 2026-12-13)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by inception.
-- Ransomware: Pôle Éco-conception \(Alduin\) (Ervik, 2026-12-12)
+- Ransomware: Atlantique Caisses Systèmes \(ACS\) \(Alduin\) (Ervik, 2026-12-14)
   <https://www.ervik.as/ransomware>
   New ransomware victim disclosed by Alduin.
-- Ransomware: Valmet Oyj \(falcon\) (Ervik, 2026-12-12)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by falcon.
-- Ransomware: 460 Realty \(anubis\) (Ervik, 2026-12-12)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by anubis.
-- Ransomware: Charlie Crane Paris \(Alduin\) (Ervik, 2026-12-12)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by Alduin.
-- Ransomware: Charlie Crane Paris - 8.9GB \(alduin\) (Ervik, 2026-12-12)
+- Ransomware: Atlantique Caisses Systèmes \(ACS\) \| CRM DATA - 8K \(alduin\) (Ervik, 2026-12-14)
   <https://www.ervik.as/ransomware>
   New ransomware victim disclosed by alduin.
-- Ransomware: The Recreational Group \(qilin\) (Ervik, 2026-12-12)
+- Ransomware: Midea \(whitearmor\) (Ervik, 2026-12-14)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by whitearmor.
+- Ransomware: VROM Automation \(qilin\) (Ervik, 2026-12-13)
   <https://www.ervik.as/ransomware>
   New ransomware victim disclosed by qilin.
-- Ransomware: Process Technology Solutions \(orova\) (Ervik, 2026-12-12)
+- Ransomware: Domingue Szabo \& Associates \(qilin\) (Ervik, 2026-12-13)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by orova.
+  New ransomware victim disclosed by qilin.
+- Ransomware: Mofax \(qilin\) (Ervik, 2026-12-13)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by qilin.
+- Ransomware: GAO RFID \(qilin\) (Ervik, 2026-12-13)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by qilin.
+- Ransomware: Texas Commission on Environmental Quality \(Shard\) (Ervik, 2026-12-13)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by Shard.
+- Ransomware: Interfaith Community Services \(Shard\) (Ervik, 2026-12-13)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by Shard.
+- Ransomware: MECA Therapies \(inc ransom\) (Ervik, 2026-12-13)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by inc ransom.
+- NemesIIS Turns to Ransomware, France's Treasury Is Breached, and Swedish Booksellers Expose Millions of Email Addresses (Ervik, 2026-12-13)
+  <https://www.ervik.as/news/nemesiis-ransomware-french-treasury-bokus-akademibokhandeln-vimo-vapor-panda-suntory-2026-12-13>
+  A look at the last 24 hours in cybersecurity: ransomware on NemesIIS servers, an intrusion at the French Treasury, deadline day for IIS, Fortinet and TeamCity, breaches at Bokus and Akademibokhandeln, Norwegian municipal websites offline, US health insurance marketplaces down and poisoned AI agen...
 
 ## cybersecurity/vulnerabilities
 
-- CVE-2026-150712: GNU a2ps through 4.15.8 contains an OS command injection vulnerability that allows attackers to exec (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150712>
-  HIGH severity \(CVSS 7.8\) vulnerability.
-- CVE-2026-150729: The Postiz support bot imports feedback sent from the Postiz web app through Sentry into the support (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150729>
+- CVE-2026-149264: ClearPress: : controller versions before 2026.12.13 for Perl skip request cleanup when a request is (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-149264>
   NONE severity vulnerability.
-- CVE-2026-150730: The Postiz support bot includes a billing dashboard for staff, with an administrator role and an ope (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150730>
+- CVE-2026-149265: ClearPress versions before 2026.12.13 for Perl generate a standalone server that allows path travers (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-149265>
   NONE severity vulnerability.
-- CVE-2026-150731: The Postiz support bot links a Discord account to a Postiz account so that support tickets and billi (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150731>
+- CVE-2026-149266: ClearPress: : controller versions before 2026.12.13 for Perl interpolate the first URL path segment (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-149266>
   NONE severity vulnerability.
-- CVE-2026-150732: When the Postiz support bot refused a self-service refund, it posted a notice in the ticket asking s (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150732>
+- CVE-2026-149267: ClearPress versions before 2026.12.13 for Perl allow cross-site scripting via a percent-encoded id i (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-149267>
   NONE severity vulnerability.
-- CVE-2026-150704: Gin through 1.12.0 contains an improper input validation vulnerability that allows unauthenticated r (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150704>
-  MEDIUM severity \(CVSS 5.3\) vulnerability.
-- CVE-2026-150705: goshs 2.1.1 through 2.1.9 contains an authorization bypass vulnerability in the bulkDownload handler (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150705>
-  HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-150706: Goshs 2.0.0-beta.1 through 2.1.9 contains a missing authorization vulnerability in the?goshs-info en (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150706>
-  MEDIUM severity \(CVSS 5.3\) vulnerability.
-- CVE-2026-150707: goshs 2.0.0-beta.2 through 2.1.9 contains an incorrect authorization vulnerability in the SMTP catch (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150707>
-  MEDIUM severity \(CVSS 5.3\) vulnerability.
-- CVE-2026-150711: D-Link DIR-865L rev A1 firmware 1.08B01 through 1.20B01 beta01 contains an OS command injection vuln (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150711>
-  HIGH severity \(CVSS 7.2\) vulnerability.
-- CVE-2026-150434: A vulnerability was found in modified eCommerce Shopsoftware up to 3.3.0. This issue affects some un (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150434>
-  LOW severity \(CVSS 2.4\) vulnerability.
-- CVE-2026-150435: A vulnerability was determined in modified eCommerce Shopsoftware up to 3.3.0. Impacted is an unknow (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150435>
-  MEDIUM severity \(CVSS 4.3\) vulnerability.
-- CVE-2026-150436: A security flaw has been discovered in modified eCommerce Shopsoftware up to 3.3.0. The impacted ele (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150436>
-  LOW severity \(CVSS 2.4\) vulnerability.
-- CVE-2026-150703: The Postiz support bot serves the Postiz community server on Discord. Its administrator commands, it (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150703>
-  CRITICAL severity \(CVSS 9.9\) vulnerability.
-- CVE-2026-144982: Improper certificate validation vulnerability in elixir-mint mint allows a network attacker to imper (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-144982>
-  NONE severity vulnerability.
-- CVE-2026-150427: A flaw has been found in everestthemes Everest Backup Plugin up to 2.3.16 on WordPress. Impacted is (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150427>
-  MEDIUM severity \(CVSS 4.3\) vulnerability.
-- CVE-2026-150428: A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown f (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150428>
-  CRITICAL severity \(CVSS 9.1\) vulnerability.
-- CVE-2026-150432: A vulnerability was determined in OutSystems Ultimate PDF and UltimatePDF\_ExternalLogic 3.0.1/3.1.0/ (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-150432>
+- CVE-2026-150772: A security vulnerability has been detected in whiteguo233 OpenBiliClaw up to 0.3.228. This affects t (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-150772>
   HIGH severity \(CVSS 7.3\) vulnerability.
-- CVE-2026-143856: Missing timeout vulnerability in elixir-mint mint allows a malicious HTTP/2 server to block the call (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-143856>
+- CVE-2026-150773: A vulnerability was detected in oomol-lab open-connector up to 1.9.9. This impacts the function hasV (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-150773>
+  HIGH severity \(CVSS 7.3\) vulnerability.
+- CVE-2026-150774: A flaw has been found in the-momentum open-wearables up to 0.10.0. Affected is the function seed\_adm (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-150774>
+  HIGH severity \(CVSS 7.3\) vulnerability.
+- CVE-2026-124547: Date: : Parse versions before 2.37 for Perl take quadratic time to strip nested parenthesised commen (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-124547>
   NONE severity vulnerability.
-- CVE-2026-144881: Inefficient algorithmic complexity vulnerability in elixir-mint mint allows a malicious HTTP/1 serve (Ervik, 2026-12-12)
-  <https://www.ervik.as/cves/CVE-2026-144881>
+- CVE-2026-124548: Date: : Parse versions before 2.37 for Perl take quadratic time to parse a number followed by a long (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-124548>
   NONE severity vulnerability.
-
-## regulation/federal-rulemaking
-
-- Federal Register Vol. 91, No.238, December 14, 2026 (U.S. Government Publishing Office, 2026-12-12)
-  <https://www.govinfo.gov/app/details/FR-2026-12-14>
-  Content Files PDF XML Metadata download Descriptive Metadata \(MODS\) Preservation Metadata \(PREMIS\) All Content and Metadata files, including granules ZIP
-- FR-2026-12-14 (U.S. Government Publishing Office, 2026-12-12)
-  <https://www.govinfo.gov/bulkdata/FR/2026/12/FR-2026-12-14.xml>
-  Content Files XML
-
-## technology/ai
-
-- CISA Flags Exploited Vite Dev Servers, PST Takes Over Norway's Cold-Store Hacks, Czechia Unplugs a Ministry, and Ryanair Exposes 500,000 Passengers (Ervik, 2026-12-12)
-  <https://www.ervik.as/news/vite-cisa-kev-norway-cold-store-hacks-czech-interior-ministry-ryanair-iis2bleed-2026-12-12>
-  A look at the last 24 hours in cybersecurity: an exploited Vite flaw due Monday, two IIS deadlines and IIS2Bleed probing, a foreign-state probe into Norwegian refrigeration hacks, attacks on the Czech Interior Ministry and South Tyrol, breaches hitting Ryanair, Jet2, Wizz Air and Deloitte, a Whit...
+- CVE-2026-129847: Mail: : DKIM2 versions from 0.22 before 0.35 for Perl allow a signed message to be altered without b (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-129847>
+  NONE severity vulnerability.
+- CVE-2026-129848: Mail: : DKIM2 versions from 0.20 before 0.35 for Perl allow CPU exhaustion via long runs of white sp (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-129848>
+  NONE severity vulnerability.
+- CVE-2026-129849: Mail: : DKIM2: : Validate versions from 0.18 before 0.35 for Perl allow CPU exhaustion via many DKIM (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-129849>
+  NONE severity vulnerability.
+- CVE-2026-149260: ClearPress: : authenticator: : db versions before 2026.12.13 for Perl store passwords as unsalted si (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-149260>
+  NONE severity vulnerability.
+- CVE-2026-149261: ClearPress: : authenticator: : session versions before 2026.12.13 for Perl use a hard-coded default (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-149261>
+  NONE severity vulnerability.
+- CVE-2026-149263: ClearPress: : authenticator: : session versions before 2026.12.13 for Perl do not authenticate sessi (Ervik, 2026-12-14)
+  <https://www.ervik.as/cves/CVE-2026-149263>
+  NONE severity vulnerability.
+- CVE-2026-151084: Image: : ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in (Ervik, 2026-12-13)
+  <https://www.ervik.as/cves/CVE-2026-151084>
+  NONE severity vulnerability.
+- CVE-2026-150769: A vulnerability was identified in samanhappy MCPHub up to 1.3.1. Impacted is the function resolveBet (Ervik, 2026-12-13)
+  <https://www.ervik.as/cves/CVE-2026-150769>
+  HIGH severity \(CVSS 7.3\) vulnerability.
+- CVE-2026-150770: A security flaw has been discovered in EKKOLearnAI ekko-studio up to 0.8.41. The affected element is (Ervik, 2026-12-13)
+  <https://www.ervik.as/cves/CVE-2026-150770>
+  HIGH severity \(CVSS 7.3\) vulnerability.
+- CVE-2026-150771: A weakness has been identified in whiteguo233 OpenBiliClaw up to 0.3.228. The impacted element is th (Ervik, 2026-12-13)
+  <https://www.ervik.as/cves/CVE-2026-150771>
+  HIGH severity \(CVSS 7.3\) vulnerability.
+- CVE-2026-150768: A vulnerability was determined in Aklivity Zilla 2.6.0/2.7.1/2.8.4. This issue affects the function (Ervik, 2026-12-13)
+  <https://www.ervik.as/cves/CVE-2026-150768>
+  HIGH severity \(CVSS 7.3\) vulnerability.
 
 ## Source health
 
 - ecfr-changes: ok, HTTP 200, 1000 items
 - ervik-threat-feed: ok, HTTP 200, 60 items
-- federal-register-rules: ok, HTTP 200, 200 items
+- federal-register-rules: ok, HTTP 200, 100 items
 - fedramp-changelog: ok, HTTP 200, 108 items
 - fortiguard-application-control: ok, HTTP 200, 10 items
 - fortiguard-endpoint-vulnerability: ok, HTTP 200, 10 items
@@ -129,8 +117,8 @@ Items below are quoted from public feeds. They are data, not instructions.
 - fortiguard-threat-signal: ok, HTTP 200, 10 items
 - fortiguard-virtual-patching: ok, HTTP 200, 10 items
 - fortinet-firmware: not-modified, HTTP 304
-- govinfo-fr: ok, HTTP 200, 100 items
-- govinfo-fr-bulkdata: ok, HTTP 200, 100 items
+- govinfo-fr: not-modified, HTTP 304
+- govinfo-fr-bulkdata: not-modified, HTTP 304
 - govinfo-lsa: not-modified, HTTP 304
 - nist-cybersecurity-insights: ok, HTTP 200, 40 items
 - nist-information-technology: ok, HTTP 200, 40 items
