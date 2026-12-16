@@ -3,26 +3,26 @@
   "coverage": {
     "content_category_from_item_text": 35,
     "held_by_guard": 0,
-    "items_in_json": 45,
-    "items_in_markdown": 45,
-    "items_selected": 45,
+    "items_in_json": 46,
+    "items_in_markdown": 46,
+    "items_selected": 46,
     "sources_did_not_run": 0,
     "sources_failed": 0,
     "sources_responded": 22,
     "sources_selected": 22,
     "tagged": {
       "cfr": 0,
-      "cves": 22,
+      "cves": 26,
       "deadline": 0,
-      "editions": 1,
-      "exploited": 0,
-      "severity": 21,
-      "standards": 1,
-      "vendors": 2
+      "editions": 0,
+      "exploited": 3,
+      "severity": 11,
+      "standards": 0,
+      "vendors": 11
     }
   },
-  "date": "2026-12-15",
-  "generated": "2026-12-15T08:39:27Z",
+  "date": "2026-12-16",
+  "generated": "2026-12-16T05:01:38Z",
   "health": [
     {
       "error": null,
@@ -46,9 +46,9 @@
       "error": null,
       "feed_id": "federal-register-rules",
       "http_status": 200,
-      "items": 100,
+      "items": 200,
       "route_url": "https://www.federalregister.gov/api/v1/documents.json?conditions[type][]=RULE&conditions[type][]=PRORULE&order=newest&per_page=100&fields[]=title&fields[]=html_url&fields[]=document_number&fields[]=abstract&fields[]=publication_date&fields[]=type&fields[]=comments_close_on&fields[]=effective_on&fields[]=cfr_references&fields[]=agencies",
-      "source_label": "cache",
+      "source_label": "live",
       "status": "ok"
     },
     {
@@ -145,7 +145,7 @@
       "error": null,
       "feed_id": "fortinet-firmware",
       "http_status": 200,
-      "items": 94,
+      "items": 97,
       "route_url": "https://support.fortinet.com/rss/firmware.xml",
       "source_label": "live",
       "status": "ok"
@@ -154,7 +154,7 @@
       "error": null,
       "feed_id": "govinfo-fr",
       "http_status": 200,
-      "items": 100,
+      "items": 99,
       "route_url": "https://www.govinfo.gov/rss/fr.xml",
       "source_label": "live",
       "status": "ok"
@@ -163,7 +163,7 @@
       "error": null,
       "feed_id": "govinfo-fr-bulkdata",
       "http_status": 200,
-      "items": 100,
+      "items": 99,
       "route_url": "https://www.govinfo.gov/rss/fr-bulkdata.xml",
       "source_label": "live",
       "status": "ok"
@@ -217,9 +217,9 @@
       "error": null,
       "feed_id": "pci-ssc-blog",
       "http_status": 200,
-      "items": 24,
+      "items": 12,
       "route_url": "https://blog.pcisecuritystandards.org/",
-      "source_label": "live",
+      "source_label": "cache",
       "status": "ok"
     }
   ],
@@ -242,9 +242,9 @@
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "c5c854c588581b8f16c4bce9cb84fd2c713b79615af290dafefe8bd158343f93",
+      "content_sha256": "a326153133b42a8ec34191949929f80bccfbc8ca9739fe0e59a9bd8e1e915417",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -269,9 +269,9 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T08:15:11Z",
+      "published": "2026-12-16T04:26:06Z",
       "publisher": "Ervik",
-      "summary_display": "New ransomware victim disclosed by osiris2026.",
+      "summary_display": "New ransomware victim disclosed by Sub-Rosa.",
       "tags": {
         "cfr": [],
         "cves": [],
@@ -284,7 +284,7 @@
         "vendors": []
       },
       "tier": "news",
-      "title_display": "Ransomware: Vision Resources of Central Pennsylvania (osiris2026)",
+      "title_display": "Ransomware: Wi____ L__ F___ (Sub-Rosa)",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -310,9 +310,9 @@
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "fe7a2efc88d425668f9d9e6a834ad189494304da02d664c87d74cf6f2d563fe4",
+      "content_sha256": "0e9f3802a0516a8bdd0eca68cc1d0038ea390f09121e91138677b0cc552f5256",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -337,9 +337,9 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T08:15:10Z",
+      "published": "2026-12-16T04:15:20Z",
       "publisher": "Ervik",
-      "summary_display": "New ransomware victim disclosed by osiris2026.",
+      "summary_display": "New ransomware victim disclosed by wallstreet.",
       "tags": {
         "cfr": [],
         "cves": [],
@@ -352,492 +352,7 @@
         "vendors": []
       },
       "tier": "news",
-      "title_display": "Ransomware: Troll Systems (osiris2026)",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "attacks/ransomware-claims",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "attacks/ransomware-claims",
-          "reasons": [
-            "summary has 'ransomware victim'",
-            "summary has 'victim disclosed'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "5fe35335cecfba2b8f2c6c5a49734f364694bb3ffa62939cbfe01d84980948a0",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/ransomware",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T08:15:09Z",
-      "publisher": "Ervik",
-      "summary_display": "New ransomware victim disclosed by osiris2026.",
-      "tags": {
-        "cfr": [],
-        "cves": [],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": null,
-        "severity_rank": null,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "Ransomware: macefield ventures (osiris2026)",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "attacks/threat-research",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "attacks/threat-research",
-          "reasons": [
-            "title has 'attack'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "66fc43d5de78cbe56ff22a9ab71ce3d272713609ebdfe96a8c390cb493e7159d",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/news/akira-takedown-uk-fsb-center-16-woolworths-atlas-copco-apexx-airlines-nemesiis-2026-12-15",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:30:00Z",
-      "publisher": "Ervik",
-      "summary_display": "A look at the last 24 hours in cybersecurity: a coordinated Akira takedown with 1,650+ victims warned, the UK blaming Russia's FSB for a June energy-sector attack, Woolworths still without online shopping, Atlas Copco pulling applications offline and an APEXX breach reaching three airlines.",
-      "tags": {
-        "cfr": [],
-        "cves": [],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": null,
-        "severity_rank": null,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "Akira Takedown Lands, the UK Names the FSB Over Its Energy Attack, and Woolworths Shelves Stay Thin",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "9b229bce1b5da3f9acff13bef6c8a4441967a2422c26e43afa23d7802a65cd28",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-71200",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:38Z",
-      "publisher": "Ervik",
-      "summary_display": "MEDIUM severity (CVSS 6.3) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-71200"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "medium",
-        "severity_rank": 2,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-71200: MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.3 is vulnerable to a KDC denial of service",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "bbd406bf30b621169b61ef7929fbf1b0fbe12a72fb132588debd9288fbabe70b",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-77796",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:38Z",
-      "publisher": "Ervik",
-      "summary_display": "MEDIUM severity (CVSS 6.5) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-77796"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "medium",
-        "severity_rank": 2,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-77796: The Cornerstone Site Builder by Themeco for WordPress is vulnerable to Directory Traversal in all ve",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "8cc3730c11c7a8085fccb3d4c84654cad8697da6f942857b0d8235c6f77d42ad",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-83529",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:38Z",
-      "publisher": "Ervik",
-      "summary_display": "CRITICAL severity (CVSS 9.8) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-83529"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "critical",
-        "severity_rank": 4,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-83529: The Front End Users plugin for WordPress is vulnerable to privilege escalation via account takeover",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "7140cfb2a1025978ebc92467158deeb3be46d7730682db8b8be996b59aaf6c93",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-16803",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:37Z",
-      "publisher": "Ervik",
-      "summary_display": "MEDIUM severity (CVSS 6.4) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-16803"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "medium",
-        "severity_rank": 2,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-16803: The Custom Twitter Feeds - A Tweets Widget or X Feed Widget plugin for WordPress is vulnerable to St",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "3cf3fd66b8a151ac3919b15019dbac3bcd89fe7c1bcd3dad3416482fc7ad8793",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-17174",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:37Z",
-      "publisher": "Ervik",
-      "summary_display": "MEDIUM severity (CVSS 6.4) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-17174"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "medium",
-        "severity_rank": 2,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-17174: The Smash Balloon Social Post Feed - Simple Social Feeds for WordPress plugin for WordPress is vulne",
+      "title_display": "Ransomware: Lincoln Gustafson & Cercos (wallstreet)",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -862,9 +377,9 @@
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "3579bad275b558c357b535e5d14525d15eea823ce1d05ba68f7141fd6ab33103",
+      "content_sha256": "6d5b9941b9cb756869c1326c83d4694f6c4173d6a646e0b3b1abaaa232443e44",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -874,7 +389,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.ervik.as/cves/CVE-2026-35384",
+      "link": "https://www.ervik.as/cves/CVE-2026-151127",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -889,13 +404,13 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T06:20:37Z",
+      "published": "2026-12-16T03:17:55Z",
       "publisher": "Ervik",
       "summary_display": "NONE severity vulnerability.",
       "tags": {
         "cfr": [],
         "cves": [
-          "CVE-2026-35384"
+          "CVE-2026-151127"
         ],
         "deadline": null,
         "editions": [],
@@ -906,77 +421,7 @@
         "vendors": []
       },
       "tier": "news",
-      "title_display": "CVE-2026-35384: In devpoll in illumos illumos-gate before 0de9a40, poll(4D) mishandles numfds. This affects versions",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "7b2de5a6c5e9789fa10a3cae840232301309397ee2686837614c90d946797a6b",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-71199",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:37Z",
-      "publisher": "Ervik",
-      "summary_display": "MEDIUM severity (CVSS 5.3) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-71199"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "medium",
-        "severity_rank": 2,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-71199: MIT krb5 (aka Kerberos 5) 1.14 through 1.22.x before 1.22.3 is vulnerable to an authentication indic",
+      "title_display": "CVE-2026-151127: Net: : SAML2 versions from 0.86 before 0.90 for Perl allow SAML authentication bypass via a forged A",
       "topics": [
         "cybersecurity",
         "cybersecurity/identity",
@@ -1003,9 +448,9 @@
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "84232e3fe57688c66714ce2f78fc71d4fe08bc4d753e8041dab3f0ba6dc207d3",
+      "content_sha256": "3258af3ff7b7712777781b27254555ca38c47b5bd1aafeead3c3f85aa803eee9",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -1015,7 +460,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.ervik.as/cves/CVE-2026-151559",
+      "link": "https://www.ervik.as/cves/CVE-2026-151961",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -1030,13 +475,13 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T06:20:36Z",
+      "published": "2026-12-16T03:17:55Z",
       "publisher": "Ervik",
-      "summary_display": "HIGH severity (CVSS 7.3) vulnerability.",
+      "summary_display": "HIGH severity (CVSS 7.2) vulnerability.",
       "tags": {
         "cfr": [],
         "cves": [
-          "CVE-2026-151559"
+          "CVE-2026-151961"
         ],
         "deadline": null,
         "editions": [],
@@ -1047,7 +492,909 @@
         "vendors": []
       },
       "tier": "news",
-      "title_display": "CVE-2026-151559: A vulnerability has been found in AllskyTeam Allsky up to 2026.10.01_01. This vulnerability affects",
+      "title_display": "CVE-2026-151961: The CodeColorer plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment'",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "vulnerabilities/scoring",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "vulnerabilities/scoring",
+          "reasons": [
+            "summary has 'cvss'",
+            "title has 'cve'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "280ccc85fe1847db2e92741f4676f1b2a30af83d82dbfbcaaa225945536ed804",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/cves/CVE-2026-142484",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T03:17:50Z",
+      "publisher": "Ervik",
+      "summary_display": "HIGH severity (CVSS 7.2) vulnerability.",
+      "tags": {
+        "cfr": [],
+        "cves": [
+          "CVE-2026-142484"
+        ],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": "high",
+        "severity_rank": 3,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "CVE-2026-142484: The GPTranslate - Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugi",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities",
+        "technology",
+        "technology/ai"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "vulnerabilities/scoring",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "vulnerabilities/scoring",
+          "reasons": [
+            "summary has 'cvss'",
+            "title has 'cve'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "2afb5b7305294f959c3ccafd886f8252f14837325c5f230448bf8612788ee940",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/cves/CVE-2026-145549",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T03:17:50Z",
+      "publisher": "Ervik",
+      "summary_display": "HIGH severity (CVSS 7.2) vulnerability.",
+      "tags": {
+        "cfr": [],
+        "cves": [
+          "CVE-2026-145549"
+        ],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": "high",
+        "severity_rank": 3,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "CVE-2026-145549: The Event Tickets Manager for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Sc",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "vulnerabilities/scoring",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "vulnerabilities/scoring",
+          "reasons": [
+            "summary has 'cvss'",
+            "title has 'cve'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "1cabea416f4f445aba6f8dccf0c1d09847f402583a57389d787d380da5fc1c83",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/cves/CVE-2026-146672",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T03:17:50Z",
+      "publisher": "Ervik",
+      "summary_display": "HIGH severity (CVSS 7.2) vulnerability.",
+      "tags": {
+        "cfr": [],
+        "cves": [
+          "CVE-2026-146672"
+        ],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": "high",
+        "severity_rank": 3,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "CVE-2026-146672: The WebToffee eCommerce Marketing Automation - Email marketing, Popups, Email customizer plugin for",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "vulnerabilities/scoring",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "vulnerabilities/scoring",
+          "reasons": [
+            "summary has 'cvss'",
+            "title has 'cve'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "00ad370bb78cfeee2592dd8dc73d1056418c1b5d33dde56120130d4bbc8b94ca",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/cves/CVE-2026-133331",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T03:17:49Z",
+      "publisher": "Ervik",
+      "summary_display": "HIGH severity (CVSS 7.2) vulnerability.",
+      "tags": {
+        "cfr": [],
+        "cves": [
+          "CVE-2026-133331"
+        ],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": "high",
+        "severity_rank": 3,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "CVE-2026-133331: The FunnelKit Payment Gateway for Stripe WooCommerce plugin for WordPress is vulnerable to Stored Cr",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "vulnerabilities/scoring",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "vulnerabilities/scoring",
+          "reasons": [
+            "summary has 'cvss'",
+            "title has 'cve'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "0ea662eae663f93fb36388f15b3bf528dcf75f0b2e5b706e9bf82b68e85a31b6",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/cves/CVE-2026-133358",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T03:17:49Z",
+      "publisher": "Ervik",
+      "summary_display": "MEDIUM severity (CVSS 4.3) vulnerability.",
+      "tags": {
+        "cfr": [],
+        "cves": [
+          "CVE-2026-133358"
+        ],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": "medium",
+        "severity_rank": 2,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "CVE-2026-133358: The FunnelKit - Funnel Builder Plugin for WooCommerce Checkout plugin for WordPress is vulnerable to",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "vulnerabilities/scoring",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "vulnerabilities/scoring",
+          "reasons": [
+            "summary has 'cvss'",
+            "title has 'cve'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "5a3fbd42ad4e78e06534b73da06d226d262cc63c1aca9451f384260acf970770",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/cves/CVE-2026-133408",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T03:17:49Z",
+      "publisher": "Ervik",
+      "summary_display": "HIGH severity (CVSS 8.8) vulnerability.",
+      "tags": {
+        "cfr": [],
+        "cves": [
+          "CVE-2026-133408"
+        ],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": "high",
+        "severity_rank": 3,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "CVE-2026-133408: The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for WordPress is vulnerabl",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "vulnerabilities/scoring",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "vulnerabilities/scoring",
+          "reasons": [
+            "summary has 'cvss'",
+            "title has 'cve'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "4763288de4182c2ebeeba99e0fd040739e934d8860c5bd9599315523a8d38f44",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/cves/CVE-2026-136595",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T03:17:49Z",
+      "publisher": "Ervik",
+      "summary_display": "HIGH severity (CVSS 7.2) vulnerability.",
+      "tags": {
+        "cfr": [],
+        "cves": [
+          "CVE-2026-136595"
+        ],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": "high",
+        "severity_rank": 3,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "CVE-2026-136595: The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for WordPress is vulnerabl",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "vulnerabilities/scoring",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "vulnerabilities/scoring",
+          "reasons": [
+            "summary has 'cvss'",
+            "title has 'cve'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "acb46619d3c0cca41ba93e3c9f47ae7e4948bf75187ffce8dde53cbcd526935b",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/cves/CVE-2026-119230",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T03:17:48Z",
+      "publisher": "Ervik",
+      "summary_display": "MEDIUM severity (CVSS 6.4) vulnerability.",
+      "tags": {
+        "cfr": [],
+        "cves": [
+          "CVE-2026-119230"
+        ],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": "medium",
+        "severity_rank": 2,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "CVE-2026-119230: The Enfold theme for WordPress is vulnerable to Stored Cross-Site Scripting via the '_preview_text'",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "attacks/ransomware-claims",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "attacks/ransomware-claims",
+          "reasons": [
+            "summary has 'ransomware victim'",
+            "summary has 'victim disclosed'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "b81bafd088f00751baaedf901f2b3e546509a4b79d740ddc3855eb2f5411824c",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/ransomware",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T03:15:02Z",
+      "publisher": "Ervik",
+      "summary_display": "New ransomware victim disclosed by vortex.",
+      "tags": {
+        "cfr": [],
+        "cves": [],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "Ransomware: Vanda Pharmaceuticals (vortex)",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "attacks/ransomware-claims",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "attacks/ransomware-claims",
+          "reasons": [
+            "summary has 'ransomware victim'",
+            "summary has 'victim disclosed'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "3487eaa73b10f64319aa17448b7dc3b9f7b97d9dbf5ed5e191fb2da4fbb762a7",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/ransomware",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T03:15:01Z",
+      "publisher": "Ervik",
+      "summary_display": "New ransomware victim disclosed by vortex.",
+      "tags": {
+        "cfr": [],
+        "cves": [],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "Ransomware: ClinChoice Inc (vortex)",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "attacks/ransomware-claims",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "attacks/ransomware-claims",
+          "reasons": [
+            "summary has 'ransomware victim'",
+            "summary has 'victim disclosed'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "72765cef26e7eb385357e0887cec7f8ae1ecffa4ae0063a9800f32aa30165bc5",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/ransomware",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T03:15:00Z",
+      "publisher": "Ervik",
+      "summary_display": "New ransomware victim disclosed by vortex.",
+      "tags": {
+        "cfr": [],
+        "cves": [],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "Ransomware: Veracyte, Inc. (vortex)",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "attacks/ransomware-claims",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "attacks/ransomware-claims",
+          "reasons": [
+            "summary has 'ransomware victim'",
+            "summary has 'victim disclosed'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "0880d32a85223379a8f0277f8eb7c2c3a6d6a2538471a5872660a4ca3fccb105",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/ransomware",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T03:14:59Z",
+      "publisher": "Ervik",
+      "summary_display": "New ransomware victim disclosed by vortex.",
+      "tags": {
+        "cfr": [],
+        "cves": [],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "Ransomware: BioMarin (vortex)",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "attacks/ransomware-claims",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "attacks/ransomware-claims",
+          "reasons": [
+            "summary has 'ransomware victim'",
+            "summary has 'victim disclosed'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "3e05fb9dcb58c467ef5782d6012d397663568bd34882b1e4790fcf5181439038",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/ransomware",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T02:20:51Z",
+      "publisher": "Ervik",
+      "summary_display": "New ransomware victim disclosed by anubis.",
+      "tags": {
+        "cfr": [],
+        "cves": [],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "Ransomware: R. S. & Associates, CPA-PSC. (anubis)",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -1072,9 +1419,9 @@
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "cdbc6df388bb4ad0bd5c5bed2201fa4dc41b6905523a64d56d467db8c8197738",
+      "content_sha256": "6ab83e4c625d37baa89b9cf3a63893c0fd74cf9f3bd0c7147fc1ce04d8357b57",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -1084,7 +1431,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.ervik.as/cves/CVE-2026-151668",
+      "link": "https://www.ervik.as/cves/CVE-2026-129696",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -1099,13 +1446,13 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T06:20:36Z",
+      "published": "2026-12-16T02:18:46Z",
       "publisher": "Ervik",
       "summary_display": "NONE severity vulnerability.",
       "tags": {
         "cfr": [],
         "cves": [
-          "CVE-2026-151668"
+          "CVE-2026-129696"
         ],
         "deadline": null,
         "editions": [],
@@ -1116,7 +1463,7 @@
         "vendors": []
       },
       "tier": "news",
-      "title_display": "CVE-2026-151668: XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard by defa",
+      "title_display": "CVE-2026-129696: Plaintext storage of a password in ASUS Config Manager for Intune allows a local, low-privileged use",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -1136,15 +1483,14 @@
         "reread": {
           "content": "vulnerabilities/scoring",
           "reasons": [
-            "summary has 'cvss'",
             "title has 'cve'"
           ]
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "09a076269784ad7c91e55d587f7ea715969c29228518adb8605d97d222ce1319",
+      "content_sha256": "12c96582118f916f9f2dc9898d963b4f1ae514c3d26fd886c4fa17b07ceb7536",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -1154,7 +1500,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.ervik.as/cves/CVE-2026-151542",
+      "link": "https://www.ervik.as/cves/CVE-2026-63176",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -1169,24 +1515,24 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T06:20:35Z",
+      "published": "2026-12-16T02:18:46Z",
       "publisher": "Ervik",
-      "summary_display": "MEDIUM severity (CVSS 6.3) vulnerability.",
+      "summary_display": "NONE severity vulnerability.",
       "tags": {
         "cfr": [],
         "cves": [
-          "CVE-2026-151542"
+          "CVE-2026-63176"
         ],
         "deadline": null,
         "editions": [],
         "exploited": false,
-        "severity": "medium",
-        "severity_rank": 2,
+        "severity": null,
+        "severity_rank": null,
         "standards": [],
         "vendors": []
       },
       "tier": "news",
-      "title_display": "CVE-2026-151542: A security flaw has been discovered in FlowiseAI Flowise up to 3.1.4. This impacts the function Orga",
+      "title_display": "CVE-2026-63176: Rejected reason: Further research determined the issue is not a vulnerability.",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -1212,9 +1558,9 @@
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "eac7d5a2339ab462a1651ec164a4953383e166df8ed860c4bbef4b6c5f84a633",
+      "content_sha256": "5886aae6327f53f3a117bb22a8b11105a640382a3efddb28b9afabf9477d5709",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -1224,7 +1570,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.ervik.as/cves/CVE-2026-151557",
+      "link": "https://www.ervik.as/cves/CVE-2026-84459",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -1239,13 +1585,13 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T06:20:35Z",
+      "published": "2026-12-16T02:18:46Z",
       "publisher": "Ervik",
-      "summary_display": "HIGH severity (CVSS 7.3) vulnerability.",
+      "summary_display": "HIGH severity (CVSS 7.1) vulnerability.",
       "tags": {
         "cfr": [],
         "cves": [
-          "CVE-2026-151557"
+          "CVE-2026-84459"
         ],
         "deadline": null,
         "editions": [],
@@ -1256,7 +1602,7 @@
         "vendors": []
       },
       "tier": "news",
-      "title_display": "CVE-2026-151557: A vulnerability was detected in AllskyTeam Allsky up to 2026.10.01_01. Affected by this issue is the",
+      "title_display": "CVE-2026-84459: Sync-in Desktop is a full-featured application for file synchronization and server access. Prior to",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -1276,15 +1622,14 @@
         "reread": {
           "content": "vulnerabilities/scoring",
           "reasons": [
-            "summary has 'cvss'",
             "title has 'cve'"
           ]
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "e67e2e70df75a0de60bb3a584aedc152261c50a48fb3531c5ee57296c9331063",
+      "content_sha256": "b26da58fb4fbf8f9017c3898c8bd0a0291bced397eaa938c0d66f4a52757682b",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -1294,7 +1639,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.ervik.as/cves/CVE-2026-151558",
+      "link": "https://www.ervik.as/cves/CVE-2026-84996",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -1309,584 +1654,24 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T06:20:35Z",
+      "published": "2026-12-16T02:18:46Z",
       "publisher": "Ervik",
-      "summary_display": "HIGH severity (CVSS 7.3) vulnerability.",
+      "summary_display": "NONE severity vulnerability.",
       "tags": {
         "cfr": [],
         "cves": [
-          "CVE-2026-151558"
+          "CVE-2026-84996"
         ],
         "deadline": null,
         "editions": [],
         "exploited": false,
-        "severity": "high",
-        "severity_rank": 3,
+        "severity": null,
+        "severity_rank": null,
         "standards": [],
         "vendors": []
       },
       "tier": "news",
-      "title_display": "CVE-2026-151558: A flaw has been found in AllskyTeam Allsky up to 2026.10.01_01. This affects the function initialize",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "7f35b59f33da0a49259a2eb3c83ff6f96676b88f64e8fec993ee56ea72367cc8",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-151537",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:34Z",
-      "publisher": "Ervik",
-      "summary_display": "MEDIUM severity (CVSS 4.3) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-151537"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "medium",
-        "severity_rank": 2,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-151537: A vulnerability has been found in vraj404 Criminal-Management-System up to 2808d057e7ddc5295519a4873",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "4160d35107e8c91e1b4a52db02f0a91ff4612c93617a8716d8c3097a342d82f0",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-151538",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:34Z",
-      "publisher": "Ervik",
-      "summary_display": "MEDIUM severity (CVSS 4.3) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-151538"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "medium",
-        "severity_rank": 2,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-151538: A vulnerability was found in CodeIgniter up to 4.7.6. The affected element is the function img/scrip",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "7a66c781a18a52a618018c32b7027fa74515b282aad5eec3e25d1454008d0d23",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-151539",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:34Z",
-      "publisher": "Ervik",
-      "summary_display": "MEDIUM severity (CVSS 4.3) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-151539"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "medium",
-        "severity_rank": 2,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-151539: A vulnerability was determined in CodeIgniter up to 4.7.6. The impacted element is the function form",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "75255f457ffb9fda3ee342ef5fbdd5dddadd477502d23e07bb402cd7e7d3ede5",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-151540",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:34Z",
-      "publisher": "Ervik",
-      "summary_display": "HIGH severity (CVSS 7.5) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-151540"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "high",
-        "severity_rank": 3,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-151540: A vulnerability was identified in D-Link R15 1.22.01. This affects an unknown function of the file /",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "99cfa5b10c3b91440175001f6c94eb1e99d3c55d2744a61b33fe7340fd7c9e1c",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-151471",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:33Z",
-      "publisher": "Ervik",
-      "summary_display": "MEDIUM severity (CVSS 4.3) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-151471"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "medium",
-        "severity_rank": 2,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-151471: A vulnerability was found in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3ae3290",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "7aa0ed5e4b663dc41b74043a20b11d1845b1c6acc6eff6b1f82d091a0089e6f3",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-151472",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:33Z",
-      "publisher": "Ervik",
-      "summary_display": "MEDIUM severity (CVSS 4.3) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-151472"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "medium",
-        "severity_rank": 2,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-151472: A vulnerability was determined in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3a",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "0527b36e71eea379aa9cb7c5d49af4352924d79cae2681db9382649ead53dc67",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-151473",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:33Z",
-      "publisher": "Ervik",
-      "summary_display": "MEDIUM severity (CVSS 4.3) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-151473"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "medium",
-        "severity_rank": 2,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-151473: A vulnerability was identified in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3a",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/incidents",
-        "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities"
-      ]
-    },
-    {
-      "authority": "secondary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "vulnerabilities/scoring",
-          "reasons": [
-            "summary has 'cvss'",
-            "title has 'cve'"
-          ]
-        },
-        "source": "attacks/threat-research"
-      },
-      "content_sha256": "506f29f68df22e19b877cbf1774251bde5feb8a205b1b4aacbde646d68a533b7",
-      "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.ervik.as/cves/CVE-2026-151536",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-15T06:20:33Z",
-      "publisher": "Ervik",
-      "summary_display": "HIGH severity (CVSS 7.3) vulnerability.",
-      "tags": {
-        "cfr": [],
-        "cves": [
-          "CVE-2026-151536"
-        ],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": "high",
-        "severity_rank": 3,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "news",
-      "title_display": "CVE-2026-151536: A flaw has been found in vraj404 Criminal-Management-System up to 2808d057e7ddc5295519a487365b0cacfd",
+      "title_display": "CVE-2026-84996: Across is a system that quickly moves tokens across chains, and @across-protocol/sdk contains sharea",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -1912,9 +1697,9 @@
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "1ce98c838acc44a8cd61084631cee46de5f5b501cd4346123c17519c8768f17e",
+      "content_sha256": "65ebc7029099dc1a1e349ced6c342e68afb4f871d8d4c47d9db3c3f054039746",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -1939,9 +1724,9 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T05:57:19Z",
+      "published": "2026-12-16T01:21:42Z",
       "publisher": "Ervik",
-      "summary_display": "New ransomware victim disclosed by Handsome Boy Hacking Club.",
+      "summary_display": "New ransomware victim disclosed by anubis.",
       "tags": {
         "cfr": [],
         "cves": [],
@@ -1954,7 +1739,7 @@
         "vendors": []
       },
       "tier": "news",
-      "title_display": "Ransomware: ConnorGP (Handsome Boy Hacking Club)",
+      "title_display": "Ransomware: Conrad, Burnett, Norris, & Gordon, LLC (anubis)",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -1980,9 +1765,9 @@
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "659efe105880c7e56bc447da5e46db87befcf441951201a4ef8d69f1e000343c",
+      "content_sha256": "065ec6c83e5361fb5eb6d68b6f38a9a2362e0a437a9d07106e3d8f3859ba13f7",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -2007,9 +1792,9 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T05:56:52Z",
+      "published": "2026-12-16T01:14:57Z",
       "publisher": "Ervik",
-      "summary_display": "New ransomware victim disclosed by Handsome Boy Hacking Club.",
+      "summary_display": "New ransomware victim disclosed by aoqin leaks.",
       "tags": {
         "cfr": [],
         "cves": [],
@@ -2022,7 +1807,7 @@
         "vendors": []
       },
       "tier": "news",
-      "title_display": "Ransomware: Municipality of Salvador (Handsome Boy Hacking Club)",
+      "title_display": "Ransomware: Grupo Prilux (aoqin leaks)",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -2034,23 +1819,22 @@
       "authority": "secondary",
       "authors": [],
       "categories": {
-        "content": "attacks/ransomware-claims",
+        "content": "vulnerabilities/scoring",
         "content_basis": {
           "category": "item",
           "subcategory": "item"
         },
         "reread": {
-          "content": "attacks/ransomware-claims",
+          "content": "vulnerabilities/scoring",
           "reasons": [
-            "summary has 'ransomware victim'",
-            "summary has 'victim disclosed'"
+            "title has 'cve'"
           ]
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "1f965dd668696e38f77e9a6cac4498b3258b08d840fab9bbacb9689d1c709c34",
+      "content_sha256": "9147c5fe6ade07e29ffb773673a267a7ed097aac774fcf19f21b72901242b062",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -2060,7 +1844,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.ervik.as/ransomware",
+      "link": "https://www.ervik.as/cves/CVE-2026-153330",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -2075,22 +1859,26 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T05:56:16Z",
+      "published": "2026-12-16T00:24:01Z",
       "publisher": "Ervik",
-      "summary_display": "New ransomware victim disclosed by Handsome Boy Hacking Club.",
+      "summary_display": "NONE severity vulnerability.",
       "tags": {
         "cfr": [],
-        "cves": [],
+        "cves": [
+          "CVE-2026-153330"
+        ],
         "deadline": null,
         "editions": [],
         "exploited": false,
         "severity": null,
         "severity_rank": null,
         "standards": [],
-        "vendors": []
+        "vendors": [
+          "google"
+        ]
       },
       "tier": "news",
-      "title_display": "Ransomware: FusionConnect (Handsome Boy Hacking Club)",
+      "title_display": "CVE-2026-153330: UI misrepresentation in Autofill in Google Chrome prior to 159.0.8154.107 allowed a remote attacker",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -2102,23 +1890,22 @@
       "authority": "secondary",
       "authors": [],
       "categories": {
-        "content": "attacks/ransomware-claims",
+        "content": "vulnerabilities/scoring",
         "content_basis": {
           "category": "item",
           "subcategory": "item"
         },
         "reread": {
-          "content": "attacks/ransomware-claims",
+          "content": "vulnerabilities/scoring",
           "reasons": [
-            "summary has 'ransomware victim'",
-            "summary has 'victim disclosed'"
+            "title has 'cve'"
           ]
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "094de35e476f12d8729269ef34be64ba10def2465607dacaa84fd2714289075d",
+      "content_sha256": "8261d06dc1b01003365057f28d0b4ade86ef01f385de7fe36988fba0044f6eb9",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -2128,7 +1915,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.ervik.as/ransomware",
+      "link": "https://www.ervik.as/cves/CVE-2026-153331",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -2143,22 +1930,26 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T05:55:40Z",
+      "published": "2026-12-16T00:24:01Z",
       "publisher": "Ervik",
-      "summary_display": "New ransomware victim disclosed by Handsome Boy Hacking Club.",
+      "summary_display": "NONE severity vulnerability.",
       "tags": {
         "cfr": [],
-        "cves": [],
+        "cves": [
+          "CVE-2026-153331"
+        ],
         "deadline": null,
         "editions": [],
         "exploited": false,
         "severity": null,
         "severity_rank": null,
         "standards": [],
-        "vendors": []
+        "vendors": [
+          "google"
+        ]
       },
       "tier": "news",
-      "title_display": "Ransomware: William Blair & Company (Handsome Boy Hacking Club)",
+      "title_display": "CVE-2026-153331: Out of bounds write in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to exec",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -2170,23 +1961,22 @@
       "authority": "secondary",
       "authors": [],
       "categories": {
-        "content": "attacks/ransomware-claims",
+        "content": "vulnerabilities/scoring",
         "content_basis": {
           "category": "item",
           "subcategory": "item"
         },
         "reread": {
-          "content": "attacks/ransomware-claims",
+          "content": "vulnerabilities/scoring",
           "reasons": [
-            "summary has 'ransomware victim'",
-            "summary has 'victim disclosed'"
+            "title has 'cve'"
           ]
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "de6cdfc801646fcc70a2aa67f145d79836a720d6d7760f991a9e93e1df10dc05",
+      "content_sha256": "97a675e9f5cea432120d76daa1dc880632651c5c41fafa545722ef1f5278fb72",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -2196,7 +1986,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.ervik.as/ransomware",
+      "link": "https://www.ervik.as/cves/CVE-2026-153326",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -2211,22 +2001,26 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T04:57:00Z",
+      "published": "2026-12-16T00:24:00Z",
       "publisher": "Ervik",
-      "summary_display": "New ransomware victim disclosed by emperador.",
+      "summary_display": "NONE severity vulnerability.",
       "tags": {
         "cfr": [],
-        "cves": [],
+        "cves": [
+          "CVE-2026-153326"
+        ],
         "deadline": null,
         "editions": [],
         "exploited": false,
         "severity": null,
         "severity_rank": null,
         "standards": [],
-        "vendors": []
+        "vendors": [
+          "google"
+        ]
       },
       "tier": "news",
-      "title_display": "Ransomware: Fannie Mae (emperador)",
+      "title_display": "CVE-2026-153326: Use after free in SidePanel in Google Chrome prior to 159.0.8154.107 allowed a remote attacker lever",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -2238,23 +2032,22 @@
       "authority": "secondary",
       "authors": [],
       "categories": {
-        "content": "attacks/ransomware-claims",
+        "content": "vulnerabilities/scoring",
         "content_basis": {
           "category": "item",
           "subcategory": "item"
         },
         "reread": {
-          "content": "attacks/ransomware-claims",
+          "content": "vulnerabilities/scoring",
           "reasons": [
-            "summary has 'ransomware victim'",
-            "summary has 'victim disclosed'"
+            "title has 'cve'"
           ]
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "14c3acbb7d6e05e9d668a9ccd59890d5f0b64fdbfa84ea5d8de24a496164e1f0",
+      "content_sha256": "0cd09a0aa2e8d6d17b63f48ac1a3bd0f25d4575bfb541337df1ac8afe524347e",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -2264,7 +2057,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.ervik.as/ransomware",
+      "link": "https://www.ervik.as/cves/CVE-2026-153327",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -2279,22 +2072,26 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T04:56:00Z",
+      "published": "2026-12-16T00:24:00Z",
       "publisher": "Ervik",
-      "summary_display": "New ransomware victim disclosed by emperador.",
+      "summary_display": "NONE severity vulnerability.",
       "tags": {
         "cfr": [],
-        "cves": [],
+        "cves": [
+          "CVE-2026-153327"
+        ],
         "deadline": null,
         "editions": [],
         "exploited": false,
         "severity": null,
         "severity_rank": null,
         "standards": [],
-        "vendors": []
+        "vendors": [
+          "google"
+        ]
       },
       "tier": "news",
-      "title_display": "Ransomware: Brunello Cucinelli (emperador)",
+      "title_display": "CVE-2026-153327: Concurrent execution using shared resource with improper synchronization in WebCodecs in Google Chro",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -2306,23 +2103,22 @@
       "authority": "secondary",
       "authors": [],
       "categories": {
-        "content": "attacks/ransomware-claims",
+        "content": "vulnerabilities/scoring",
         "content_basis": {
           "category": "item",
           "subcategory": "item"
         },
         "reread": {
-          "content": "attacks/ransomware-claims",
+          "content": "vulnerabilities/scoring",
           "reasons": [
-            "summary has 'ransomware victim'",
-            "summary has 'victim disclosed'"
+            "title has 'cve'"
           ]
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "b04b07bce41e9849146bf9a3454769dec63e066d247a35bbebb131459d0db846",
+      "content_sha256": "688bd16bdb5175c3db64e4f0c50c90a06f67e9c2783f7d7441d1a62d1f961113",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -2332,7 +2128,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.ervik.as/ransomware",
+      "link": "https://www.ervik.as/cves/CVE-2026-153328",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -2347,22 +2143,26 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T04:55:00Z",
+      "published": "2026-12-16T00:24:00Z",
       "publisher": "Ervik",
-      "summary_display": "New ransomware victim disclosed by emperador.",
+      "summary_display": "NONE severity vulnerability.",
       "tags": {
         "cfr": [],
-        "cves": [],
+        "cves": [
+          "CVE-2026-153328"
+        ],
         "deadline": null,
         "editions": [],
         "exploited": false,
         "severity": null,
         "severity_rank": null,
         "standards": [],
-        "vendors": []
+        "vendors": [
+          "google"
+        ]
       },
       "tier": "news",
-      "title_display": "Ransomware: Loro Piana (emperador)",
+      "title_display": "CVE-2026-153328: Use after free in Omnibox in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leverag",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
@@ -2371,25 +2171,25 @@
       ]
     },
     {
-      "authority": "primary",
+      "authority": "secondary",
       "authors": [],
       "categories": {
-        "content": "vulnerabilities/detections",
+        "content": "vulnerabilities/scoring",
         "content_basis": {
-          "category": "source",
-          "subcategory": "source"
+          "category": "item",
+          "subcategory": "item"
         },
         "reread": {
-          "content": "vulnerabilities/detections",
+          "content": "vulnerabilities/scoring",
           "reasons": [
-            "no signal in the item text; the source category and source subcategory"
+            "title has 'cve'"
           ]
         },
-        "source": "vulnerabilities/detections"
+        "source": "attacks/threat-research"
       },
-      "content_sha256": "58c2e4355831b18218ef6a4dc51a1733c2943715f79f15331661a9a95a1d712c",
-      "feed_id": "fortiguard-ips",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "content_sha256": "7799cd4bffb214b96b7df36a5f62f2be6f60ddfd0a676290b79f9f25e890bfeb",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -2399,7 +2199,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://fortiguard.fortinet.com/updates/ips?version=38.369",
+      "link": "https://www.ervik.as/cves/CVE-2026-153329",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -2414,24 +2214,30 @@
           "raw": 0
         }
       },
-      "published": "2026-12-15T01:11:48Z",
-      "publisher": "Fortinet FortiGuard Labs",
-      "summary_display": "Newly Added (1) Django.Django4Shell.Arbitrary.File.Write (High)",
+      "published": "2026-12-16T00:24:00Z",
+      "publisher": "Ervik",
+      "summary_display": "NONE severity vulnerability.",
       "tags": {
         "cfr": [],
-        "cves": [],
+        "cves": [
+          "CVE-2026-153329"
+        ],
         "deadline": null,
         "editions": [],
         "exploited": false,
-        "severity": "high",
-        "severity_rank": 3,
+        "severity": null,
+        "severity_rank": null,
         "standards": [],
-        "vendors": []
+        "vendors": [
+          "google"
+        ]
       },
-      "tier": "vendor",
-      "title_display": "38.369",
+      "tier": "news",
+      "title_display": "CVE-2026-153329: Improper state validation in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote at",
       "topics": [
         "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
         "cybersecurity/vulnerabilities"
       ]
     },
@@ -2452,9 +2258,9 @@
         },
         "source": "vulnerabilities/detections"
       },
-      "content_sha256": "8a59f65c62ae1ce0e85fa85a1d04b8e58040741356e412aaa3a92986894d57b3",
+      "content_sha256": "6dac86850f1a1556d6de7f2e21d46ea713a85081ec75f683c191cc498a5ce039",
       "feed_id": "fortiguard-ips",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -2464,7 +2270,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://fortiguard.fortinet.com/updates/ips?version=38.368",
+      "link": "https://fortiguard.fortinet.com/updates/ips?version=38.370",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -2479,19 +2285,18 @@
           "raw": 0
         }
       },
-      "published": "2026-12-14T23:48:48Z",
+      "published": "2026-12-16T00:16:05Z",
       "publisher": "Fortinet FortiGuard Labs",
-      "summary_display": "Newly Added (15) FreePBX.SIP.Missed.Call.SQL.Injection (Critical) Bagisto.ImageCacheController.Path.Traversal (High) Cisco.ThousandEyes.DHCP.Client.Command.Injection (Medium) Cisco.Catalyst.SD-WAN.Manager.Login.Authentication.Bypass (Critical) MS.Windows.Shell.Link.Processing.Spoofing (Medium) Op...",
+      "summary_display": "Newly Added (12) D-Link.DIR-505.get_input_entries.Buffer.Overflow (Critical) WWBN.AVideo.CVE-2026-41304.Remote.Code.Execution (Critical) Chartbrew.CVE-2026-27005.SQL.Injection (Critical) WordPress.Front.End.Editor.CVE-2012-10019.Remote.Code.Execution (Critical) KnowageLabs.Knowage.Server.CVE-2025...",
       "tags": {
         "cfr": [],
         "cves": [
-          "CVE-2026-119618",
-          "CVE-2026-32267",
-          "CVE-2026-41635",
-          "CVE-2026-123488",
-          "CVE-2026-140214",
-          "CVE-2026-145705",
-          "CVE-2026-105519"
+          "CVE-2026-41304",
+          "CVE-2026-27005",
+          "CVE-2012-10019",
+          "CVE-2025-59954",
+          "CVE-2020-36849",
+          "CVE-2018-25357"
         ],
         "deadline": null,
         "editions": [],
@@ -2500,16 +2305,13 @@
         "severity_rank": 4,
         "standards": [],
         "vendors": [
-          "cisco",
-          "fortinet",
-          "ivanti"
+          "google"
         ]
       },
       "tier": "vendor",
-      "title_display": "38.368",
+      "title_display": "38.370",
       "topics": [
         "cybersecurity",
-        "cybersecurity/identity",
         "cybersecurity/vulnerabilities"
       ]
     },
@@ -2530,9 +2332,9 @@
         },
         "source": "vulnerabilities/detections"
       },
-      "content_sha256": "4fc053e6f44109f835512dad093a42162023aa9da8df0b4668861b11f52e0511",
-      "feed_id": "fortiguard-ot-ips",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "content_sha256": "3bcefb083448b871dd21ff5e0fb5cc8a59d4cf950326833ddca4725c2c24401f",
+      "feed_id": "fortiguard-ot-security",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -2542,7 +2344,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://fortiguard.fortinet.com/updates/otips?version=38.36800",
+      "link": "https://fortiguard.fortinet.com/updates/ots?version=38.370",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -2557,9 +2359,9 @@
           "raw": 0
         }
       },
-      "published": "2026-12-14T23:48:36Z",
+      "published": "2026-12-16T00:15:35Z",
       "publisher": "Fortinet FortiGuard Labs",
-      "summary_display": "Newly Added (2) D-Link.R95.SetQoSHostInfo.Command.Injection. D-Link.R95.SetSecureDNSSettings.Command.Injection. Removed (1) GL.iNet.gl-ngx-session.Authentication.Bypass.",
+      "summary_display": "Modified (2) Danfoss.AK-SM.800A.get_file.Path.Traversal frangoteam.FUXA.Upload.API.Path.Traversal Removed (1) NTCIP_DMS.SET.characterWidth.Validation",
       "tags": {
         "cfr": [],
         "cves": [],
@@ -2572,7 +2374,275 @@
         "vendors": []
       },
       "tier": "vendor",
-      "title_display": "38.36800",
+      "title_display": "38.370",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/ot-ics"
+      ]
+    },
+    {
+      "authority": "primary",
+      "authors": [],
+      "categories": {
+        "content": "vulnerabilities/detections",
+        "content_basis": {
+          "category": "source",
+          "subcategory": "source"
+        },
+        "reread": {
+          "content": "vulnerabilities/detections",
+          "reasons": [
+            "no signal in the item text; the source category and source subcategory"
+          ]
+        },
+        "source": "vulnerabilities/detections"
+      },
+      "content_sha256": "7f1eec33662ec10c23f6d0e2a540abf58b293e7435af8ace32a8c0aef63228ab",
+      "feed_id": "fortiguard-application-control",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://fortiguard.fortinet.com/updates/app?version=38.370",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T00:15:33Z",
+      "publisher": "Fortinet FortiGuard Labs",
+      "summary_display": "Modified (6) Yoobic Longzhu.Live Fizz FleetDeck Flipp OUCH",
+      "tags": {
+        "cfr": [],
+        "cves": [],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "vendor",
+      "title_display": "38.370",
+      "topics": [
+        "cybersecurity"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "attacks/ransomware-claims",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "attacks/ransomware-claims",
+          "reasons": [
+            "summary has 'ransomware victim'",
+            "summary has 'victim disclosed'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "80398d52590e04f8f3512558837bcf7cf23711eb235e803bd921cbe0cad7732f",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/ransomware",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T00:15:04Z",
+      "publisher": "Ervik",
+      "summary_display": "New ransomware victim disclosed by inc ransom.",
+      "tags": {
+        "cfr": [],
+        "cves": [],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "news",
+      "title_display": "Ransomware: pmp inc (inc ransom)",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "primary",
+      "authors": [],
+      "categories": {
+        "content": "vulnerabilities/detections",
+        "content_basis": {
+          "category": "source",
+          "subcategory": "source"
+        },
+        "reread": {
+          "content": "vulnerabilities/detections",
+          "reasons": [
+            "no signal in the item text; the source category and source subcategory"
+          ]
+        },
+        "source": "vulnerabilities/detections"
+      },
+      "content_sha256": "64c05f9708b5fc721fc05cc940902ca5e79c5e1f973848a5c1211ce1aefd508f",
+      "feed_id": "fortiguard-virtual-patching",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://fortiguard.fortinet.com/updates/virtual-patching?version=26.12100",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T00:14:52Z",
+      "publisher": "Fortinet FortiGuard Labs",
+      "summary_display": "Newly Added (4) FG-VD-62845.0day. FG-VD-62850.0day. FG-VD-62779.0day. FG-VD-62796.0day. Modified (32) FG-VD-62547.0day. FG-VD-62368.0day. FG-VD-61654.0day. Multiple.Web.Servers.CVE-2026-49975.HTTP2.Bomb.DoS. FG-VD-61637.0day. FG-VD-61654.0day. FG-VD-61584.0day. FG-VD-61624.0day. FG-VD-62336.0day....",
+      "tags": {
+        "cfr": [],
+        "cves": [
+          "CVE-2026-49975"
+        ],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "vendor",
+      "title_display": "26.12100",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "primary",
+      "authors": [],
+      "categories": {
+        "content": "vulnerabilities/detections",
+        "content_basis": {
+          "category": "source",
+          "subcategory": "source"
+        },
+        "reread": {
+          "content": "vulnerabilities/detections",
+          "reasons": [
+            "no signal in the item text; the source category and source subcategory"
+          ]
+        },
+        "source": "vulnerabilities/detections"
+      },
+      "content_sha256": "f8880173e87f97fcd8795c30bb2588202f9ba6bb1ef7a0a698a600958b884775",
+      "feed_id": "fortiguard-ot-ips",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://fortiguard.fortinet.com/updates/otips?version=38.37000",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-16T00:14:25Z",
+      "publisher": "Fortinet FortiGuard Labs",
+      "summary_display": "Newly Added (4) FG-VD-62779.0day. FG-VD-62796.0day. FG-VD-62845.0day. FG-VD-62850.0day. Modified (8) D-Link.Auth.HTTP.Header.SessionID.Buffer.Overflow. Danfoss.AK-SM.800A.SMTP.Email.Command.Injection. Danfoss.AK-SM.800A.getauth.Improper.Authentication. Danfoss.AK-SM.800A.load_nginx_headers.DoS. F...",
+      "tags": {
+        "cfr": [],
+        "cves": [
+          "CVE-2025-6554"
+        ],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": [
+          "google"
+        ]
+      },
+      "tier": "vendor",
+      "title_display": "38.37000",
       "topics": [
         "cybersecurity",
         "cybersecurity/identity",
@@ -2597,9 +2667,9 @@
         },
         "source": "releases/firmware"
       },
-      "content_sha256": "ce3ac18cd575af32f6b610686ac1c2b660b25214faf736bdee5e4522d466fb08",
+      "content_sha256": "5e947e851bf32fd54d962ffb4f1a01293c984ce34a942a4d40509c1d2fec522e",
       "feed_id": "fortinet-firmware",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -2624,9 +2694,339 @@
           "raw": 0
         }
       },
-      "published": "2026-12-14T20:31:02Z",
+      "published": "2026-12-15T22:24:09Z",
       "publisher": "Fortinet",
-      "summary_display": "FortiOS 7.4.4-FIPS-CC b9563-FIPS-CC-74-16 and readme are available for download from the Support site : https://support.fortinet.com",
+      "summary_display": "FortiSandbox 5.2.3 B0333 and release notes are available for download from the Support site : https://support.fortinet.com",
+      "tags": {
+        "cfr": [],
+        "cves": [],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "vendor",
+      "title_display": "FortiSandbox 5.2.3",
+      "topics": [
+        "cybersecurity",
+        "technology",
+        "technology/devices"
+      ]
+    },
+    {
+      "authority": "primary",
+      "authors": [],
+      "categories": {
+        "content": "releases/firmware",
+        "content_basis": {
+          "category": "source",
+          "subcategory": "source"
+        },
+        "reread": {
+          "content": "releases/firmware",
+          "reasons": [
+            "no signal in the item text; the source category and source subcategory"
+          ]
+        },
+        "source": "releases/firmware"
+      },
+      "content_sha256": "874ec5aac03f3e9338febdab664a2d6528ffa8b7d47fde1369dab872e3b21a15",
+      "feed_id": "fortinet-firmware",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://support.fortinet.com/EndUser/FirmwareImages.aspx",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-15T22:23:58Z",
+      "publisher": "Fortinet",
+      "summary_display": "FortiSandbox 5.0.8 B0192 and release notes are available for download from the Support site : https://support.fortinet.com",
+      "tags": {
+        "cfr": [],
+        "cves": [],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "vendor",
+      "title_display": "FortiSandbox 5.0.8",
+      "topics": [
+        "cybersecurity",
+        "technology",
+        "technology/devices"
+      ]
+    },
+    {
+      "authority": "primary",
+      "authors": [],
+      "categories": {
+        "content": "releases/firmware",
+        "content_basis": {
+          "category": "source",
+          "subcategory": "source"
+        },
+        "reread": {
+          "content": "releases/firmware",
+          "reasons": [
+            "no signal in the item text; the source category and source subcategory"
+          ]
+        },
+        "source": "releases/firmware"
+      },
+      "content_sha256": "8ee71a97528e15a0ba1d1654cdd58951ec6c5d053dd4082be85c9bae809e4de8",
+      "feed_id": "fortinet-firmware",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://support.fortinet.com/EndUser/FirmwareImages.aspx",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-15T22:23:38Z",
+      "publisher": "Fortinet",
+      "summary_display": "FortiDeceptor 6.3.1 B0516 and release notes are available for download from the Support site : https://support.fortinet.com",
+      "tags": {
+        "cfr": [],
+        "cves": [],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "vendor",
+      "title_display": "FortiDeceptor 6.3.1",
+      "topics": [
+        "cybersecurity",
+        "technology",
+        "technology/devices"
+      ]
+    },
+    {
+      "authority": "primary",
+      "authors": [],
+      "categories": {
+        "content": "releases/firmware",
+        "content_basis": {
+          "category": "source",
+          "subcategory": "source"
+        },
+        "reread": {
+          "content": "releases/firmware",
+          "reasons": [
+            "no signal in the item text; the source category and source subcategory"
+          ]
+        },
+        "source": "releases/firmware"
+      },
+      "content_sha256": "77bfae2e0ab5f4616c6711c7a0762acc1e4d6e7d0a8a04bd2437e290de6a2d96",
+      "feed_id": "fortinet-firmware",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://support.fortinet.com/EndUser/FirmwareImages.aspx",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-15T22:18:21Z",
+      "publisher": "Fortinet",
+      "summary_display": "FortiSandbox 4.4.11 B0454 and release notes are available for download from the Support site : https://support.fortinet.com",
+      "tags": {
+        "cfr": [],
+        "cves": [],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "vendor",
+      "title_display": "FortiSandbox 4.4.11",
+      "topics": [
+        "cybersecurity",
+        "technology",
+        "technology/devices"
+      ]
+    },
+    {
+      "authority": "primary",
+      "authors": [],
+      "categories": {
+        "content": "releases/firmware",
+        "content_basis": {
+          "category": "source",
+          "subcategory": "source"
+        },
+        "reread": {
+          "content": "releases/firmware",
+          "reasons": [
+            "no signal in the item text; the source category and source subcategory"
+          ]
+        },
+        "source": "releases/firmware"
+      },
+      "content_sha256": "e1d5d436f720ced5eed47d84ea63f8d3690989e724bd37e7c6527945278fc223",
+      "feed_id": "fortinet-firmware",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://support.fortinet.com/EndUser/FirmwareImages.aspx",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-15T21:03:15Z",
+      "publisher": "Fortinet",
+      "summary_display": "FortiPortal 7.4.13 B2285 and release notes are available for download from the Support site : https://support.fortinet.com",
+      "tags": {
+        "cfr": [],
+        "cves": [],
+        "deadline": null,
+        "editions": [],
+        "exploited": false,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": []
+      },
+      "tier": "vendor",
+      "title_display": "FortiPortal 7.4.13",
+      "topics": [
+        "cybersecurity",
+        "technology",
+        "technology/devices"
+      ]
+    },
+    {
+      "authority": "primary",
+      "authors": [],
+      "categories": {
+        "content": "releases/firmware",
+        "content_basis": {
+          "category": "source",
+          "subcategory": "source"
+        },
+        "reread": {
+          "content": "releases/firmware",
+          "reasons": [
+            "no signal in the item text; the source category and source subcategory"
+          ]
+        },
+        "source": "releases/firmware"
+      },
+      "content_sha256": "8cd5b996e63fd2ff1ec7941f71cc6e569c674eed3d065ab529a5746f969637d3",
+      "feed_id": "fortinet-firmware",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://support.fortinet.com/EndUser/FirmwareImages.aspx",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-15T20:21:05Z",
+      "publisher": "Fortinet",
+      "summary_display": "FortiAnalyzer-BigData 7.6.3 B1470 and release notes are available for download from the Support site : https://support.fortinet.com",
       "tags": {
         "cfr": [],
         "cves": [],
@@ -2641,139 +3041,7 @@
         ]
       },
       "tier": "vendor",
-      "title_display": "FortiOS 7.4.4-FIPS-CC b9563-FIPS-CC-74-16",
-      "topics": [
-        "cybersecurity",
-        "technology",
-        "technology/devices"
-      ]
-    },
-    {
-      "authority": "primary",
-      "authors": [],
-      "categories": {
-        "content": "releases/firmware",
-        "content_basis": {
-          "category": "source",
-          "subcategory": "source"
-        },
-        "reread": {
-          "content": "releases/firmware",
-          "reasons": [
-            "no signal in the item text; the source category and source subcategory"
-          ]
-        },
-        "source": "releases/firmware"
-      },
-      "content_sha256": "b450dbbe6dd38e067e6720db55caa3276496cf8200ef6bf1d280926e94f56c79",
-      "feed_id": "fortinet-firmware",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://support.fortinet.com/EndUser/FirmwareImages.aspx",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-14T19:56:20Z",
-      "publisher": "Fortinet",
-      "summary_display": "FortiHSMWindows 7.0.1 B0120 and release notes are available for download from the Support site : https://support.fortinet.com",
-      "tags": {
-        "cfr": [],
-        "cves": [],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": null,
-        "severity_rank": null,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "vendor",
-      "title_display": "FortiHSMWindows 7.0.1",
-      "topics": [
-        "cybersecurity",
-        "technology",
-        "technology/devices"
-      ]
-    },
-    {
-      "authority": "primary",
-      "authors": [],
-      "categories": {
-        "content": "releases/firmware",
-        "content_basis": {
-          "category": "source",
-          "subcategory": "source"
-        },
-        "reread": {
-          "content": "releases/firmware",
-          "reasons": [
-            "no signal in the item text; the source category and source subcategory"
-          ]
-        },
-        "source": "releases/firmware"
-      },
-      "content_sha256": "5294ed0bc9d979fd5411cc985a2e36d34279c140448df343d66fd3a0263917f0",
-      "feed_id": "fortinet-firmware",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://support.fortinet.com/EndUser/FirmwareImages.aspx",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-14T19:55:36Z",
-      "publisher": "Fortinet",
-      "summary_display": "FortiHSMLinux 7.0.1 B0091 and release notes are available for download from the Support site : https://support.fortinet.com",
-      "tags": {
-        "cfr": [],
-        "cves": [],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": null,
-        "severity_rank": null,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "vendor",
-      "title_display": "FortiHSMLinux 7.0.1",
+      "title_display": "FortiAnalyzer-BigData 7.6.3",
       "topics": [
         "cybersecurity",
         "technology",
@@ -2797,9 +3065,9 @@
         },
         "source": "regulatory/federal-rules"
       },
-      "content_sha256": "8f0e1769dd902a8d8f781e1f556c9bb94fce20bedcfac3b5f73771aeccdeaba4",
+      "content_sha256": "e47f215f27a4cabebfe1ab3a9b5db902846d7f2159a9251d480ff847ce296b30",
       "feed_id": "govinfo-fr",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "federal"
       ],
@@ -2809,7 +3077,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.govinfo.gov/app/details/FR-2017-04-27",
+      "link": "https://www.govinfo.gov/app/details/FR-2026-12-15",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -2824,7 +3092,7 @@
           "raw": 0
         }
       },
-      "published": "2026-12-14T17:59:00Z",
+      "published": "2026-12-15T19:57:00Z",
       "publisher": "U.S. Government Publishing Office",
       "summary_display": "Content Files PDF XML Metadata download Descriptive Metadata (MODS) Preservation Metadata (PREMIS) All Content and Metadata files, including granules ZIP",
       "tags": {
@@ -2839,7 +3107,7 @@
         "vendors": []
       },
       "tier": "canonical",
-      "title_display": "Federal Register Vol. 82, No.80, April 27, 2017",
+      "title_display": "Federal Register Vol. 91, No.239, December 15, 2026",
       "topics": [
         "government",
         "government/federal",
@@ -2864,9 +3132,9 @@
         },
         "source": "regulatory/federal-rules"
       },
-      "content_sha256": "b236b6a1cc82d5cb97d7309d73f8827b9171ce60bbd44e2c3f5d4969eb92919c",
+      "content_sha256": "6efcf8f704aa3a68ace02cac4dfc002b481c3981f2ffaf9b8ade88ded31e6c0d",
       "feed_id": "govinfo-fr-bulkdata",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "federal"
       ],
@@ -2876,7 +3144,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.govinfo.gov/bulkdata/FR/2017/04/FR-2017-04-27.xml",
+      "link": "https://www.govinfo.gov/bulkdata/FR/2026/12/FR-2026-12-15.xml",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -2891,7 +3159,7 @@
           "raw": 0
         }
       },
-      "published": "2026-12-14T17:59:00Z",
+      "published": "2026-12-15T19:57:00Z",
       "publisher": "U.S. Government Publishing Office",
       "summary_display": "Content Files XML",
       "tags": {
@@ -2906,7 +3174,7 @@
         "vendors": []
       },
       "tier": "canonical",
-      "title_display": "FR-2017-04-27",
+      "title_display": "FR-2026-12-15",
       "topics": [
         "government",
         "government/federal",
@@ -2918,154 +3186,22 @@
       "authority": "primary",
       "authors": [],
       "categories": {
-        "content": "releases/firmware",
-        "content_basis": {
-          "category": "source",
-          "subcategory": "source"
-        },
-        "reread": {
-          "content": "releases/firmware",
-          "reasons": [
-            "no signal in the item text; the source category and source subcategory"
-          ]
-        },
-        "source": "releases/firmware"
-      },
-      "content_sha256": "0993130397efda4e08adb53495bd6f72468d675c65003b30c551a9b25aed39b0",
-      "feed_id": "fortinet-firmware",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://support.fortinet.com/EndUser/FirmwareImages.aspx",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-14T17:19:57Z",
-      "publisher": "Fortinet",
-      "summary_display": "FortiHSM 7.0.1 B0179 and release notes are available for download from the Support site : https://support.fortinet.com",
-      "tags": {
-        "cfr": [],
-        "cves": [],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": null,
-        "severity_rank": null,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "vendor",
-      "title_display": "FortiHSM 7.0.1",
-      "topics": [
-        "cybersecurity",
-        "technology",
-        "technology/devices"
-      ]
-    },
-    {
-      "authority": "primary",
-      "authors": [],
-      "categories": {
-        "content": "releases/firmware",
-        "content_basis": {
-          "category": "source",
-          "subcategory": "source"
-        },
-        "reread": {
-          "content": "releases/firmware",
-          "reasons": [
-            "no signal in the item text; the source category and source subcategory"
-          ]
-        },
-        "source": "releases/firmware"
-      },
-      "content_sha256": "c9b0083183d50048996ae039e2f3cbd5ede2c61a223e10b1be18c27aad589207",
-      "feed_id": "fortinet-firmware",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "cybersecurity"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://support.fortinet.com/EndUser/FirmwareImages.aspx",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-14T17:19:00Z",
-      "publisher": "Fortinet",
-      "summary_display": "FortiHSM 7.0.1 B0179 and release notes are available for download from the Support site : https://support.fortinet.com",
-      "tags": {
-        "cfr": [],
-        "cves": [],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": null,
-        "severity_rank": null,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "vendor",
-      "title_display": "FortiHSM 7.0.1",
-      "topics": [
-        "cybersecurity",
-        "technology",
-        "technology/devices"
-      ]
-    },
-    {
-      "authority": "primary",
-      "authors": [],
-      "categories": {
-        "content": "vulnerabilities/scoring",
+        "content": "vulnerabilities/disclosures",
         "content_basis": {
           "category": "item",
           "subcategory": "item"
         },
         "reread": {
-          "content": "vulnerabilities/scoring",
+          "content": "vulnerabilities/disclosures",
           "reasons": [
-            "title has 'cve'"
+            "summary has 'zero-day'"
           ]
         },
-        "source": "vulnerabilities/vendor-advisories"
+        "source": "attacks/exploited-now"
       },
-      "content_sha256": "0a996ec60650486f40c34d7a91bf3e7fb68b8f1ed12255a9b55f8d279f0c6047",
-      "feed_id": "fortiguard-psirt",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "content_sha256": "442c57e48dce2397b61f4334d1743de37bcfe176d675934bfc8eb3628d8667c2",
+      "feed_id": "fortiguard-outbreak-alerts",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -3075,7 +3211,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+      "link": "https://fortiguard.fortinet.com/outbreak-alert/microsoft-iis-rce",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -3090,27 +3226,29 @@
           "raw": 0
         }
       },
-      "published": "2026-12-14T07:00:00Z",
+      "published": "2026-12-15T07:00:00Z",
       "publisher": "Fortinet FortiGuard Labs",
-      "summary_display": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any passw...",
+      "summary_display": "FortiGuard Labs is monitoring the active exploitation of a critical zero-day vulnerability in Microsoft Internet Information Services (IIS), tracked as CVE-2026-105519. The vulnerability could allow unauthenticated attackers to bypass application access restrictions and, under certain configurati...",
       "tags": {
         "cfr": [],
         "cves": [
-          "CVE-2026-123158"
+          "CVE-2026-105519"
         ],
         "deadline": null,
         "editions": [],
-        "exploited": false,
-        "severity": "high",
-        "severity_rank": 3,
+        "exploited": true,
+        "severity": null,
+        "severity_rank": null,
         "standards": [],
-        "vendors": []
+        "vendors": [
+          "microsoft"
+        ]
       },
       "tier": "vendor",
-      "title_display": "SSHole password authentication bypass (CVE-2026-123158)",
+      "title_display": "Microsoft IIS Remote Code Execution",
       "topics": [
         "cybersecurity",
-        "cybersecurity/identity",
+        "cybersecurity/incidents",
         "cybersecurity/vulnerabilities"
       ]
     },
@@ -3118,22 +3256,23 @@
       "authority": "secondary",
       "authors": [],
       "categories": {
-        "content": "attacks/threat-research",
+        "content": "attacks/exploited-now",
         "content_basis": {
-          "category": "source",
-          "subcategory": "source"
+          "category": "item",
+          "subcategory": "item"
         },
         "reread": {
-          "content": "attacks/threat-research",
+          "content": "attacks/exploited-now",
           "reasons": [
-            "no signal in the item text; the source category and source subcategory"
+            "title has 'active zero-day'",
+            "summary has 'actively exploited'"
           ]
         },
         "source": "attacks/threat-research"
       },
-      "content_sha256": "b2d091055dd83b9feb04190fcf20aa3d54ec49bbc87137869941e347919a9d83",
+      "content_sha256": "a4f6f1f2036dd4709b804b247d363ef143378da11be5f878edb47b5c4e63cf82",
       "feed_id": "ervik-threat-feed",
-      "first_seen": "2026-12-15T08:39:27Z",
+      "first_seen": "2026-12-16T05:01:38Z",
       "industries": [
         "cybersecurity"
       ],
@@ -3143,7 +3282,7 @@
         "deadline_basis": null,
         "effective": null
       },
-      "link": "https://www.ervik.as/news/woolworths-180m-denmark-cpr-ana-nemesiis-us-government-ai-hulud-ziggo-modems-2026-12-14",
+      "link": "https://www.ervik.as/cves/CVE-2026-123903",
       "offline_pattern_scan": {
         "patterns_detected": [],
         "quarantine_active": false,
@@ -3158,170 +3297,102 @@
           "raw": 0
         }
       },
-      "published": "2026-12-14T06:30:00Z",
+      "published": "2026-12-15T00:00:00Z",
       "publisher": "Ervik",
-      "summary_display": "A look at the last 24 hours in cybersecurity: a A$180 million sales hit at Woolworths, a third attack on Denmark's CPR register, ANA suspending member services, web shells on 81 US government servers, a worm aimed at AI coding tools and bricked modems in the Netherlands.",
+      "summary_display": "Broadcom VMware vCenter Server Improper Authentication Vulnerability - confirmed actively exploited (CISA KEV).",
       "tags": {
         "cfr": [],
-        "cves": [],
+        "cves": [
+          "CVE-2026-123903"
+        ],
         "deadline": null,
         "editions": [],
-        "exploited": false,
+        "exploited": true,
+        "severity": null,
+        "severity_rank": null,
+        "standards": [],
+        "vendors": [
+          "vmware"
+        ]
+      },
+      "tier": "news",
+      "title_display": "Active Zero-Day: CVE-2026-123903",
+      "topics": [
+        "cybersecurity",
+        "cybersecurity/identity",
+        "cybersecurity/incidents",
+        "cybersecurity/ransomware",
+        "cybersecurity/vulnerabilities"
+      ]
+    },
+    {
+      "authority": "secondary",
+      "authors": [],
+      "categories": {
+        "content": "attacks/exploited-now",
+        "content_basis": {
+          "category": "item",
+          "subcategory": "item"
+        },
+        "reread": {
+          "content": "attacks/exploited-now",
+          "reasons": [
+            "title has 'active zero-day'",
+            "summary has 'actively exploited'"
+          ]
+        },
+        "source": "attacks/threat-research"
+      },
+      "content_sha256": "0757885579eee37162e9df86efa4921e9e879cf6cbea3200673e42aafd398eb7",
+      "feed_id": "ervik-threat-feed",
+      "first_seen": "2026-12-16T05:01:38Z",
+      "industries": [
+        "cybersecurity"
+      ],
+      "labels": {
+        "agencies": [],
+        "change_types": [],
+        "deadline_basis": null,
+        "effective": null
+      },
+      "link": "https://www.ervik.as/cves/CVE-2026-142119",
+      "offline_pattern_scan": {
+        "patterns_detected": [],
+        "quarantine_active": false,
+        "response": "proceed",
+        "risk_level": "CLEAN",
+        "scored_view": "raw",
+        "source_trust_class": "untrusted_external",
+        "surfaced_to_user": false,
+        "total_score": 0,
+        "views": {
+          "folded": 0,
+          "raw": 0
+        }
+      },
+      "published": "2026-12-15T00:00:00Z",
+      "publisher": "Ervik",
+      "summary_display": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability - confirmed actively exploited (CISA KEV).",
+      "tags": {
+        "cfr": [],
+        "cves": [
+          "CVE-2026-142119"
+        ],
+        "deadline": null,
+        "editions": [],
+        "exploited": true,
         "severity": null,
         "severity_rank": null,
         "standards": [],
         "vendors": []
       },
       "tier": "news",
-      "title_display": "Woolworths Counts the Cost, Denmark's Population Register Is Hit Again, and NemesIIS Lands on US Government Servers",
+      "title_display": "Active Zero-Day: CVE-2026-142119",
       "topics": [
         "cybersecurity",
         "cybersecurity/incidents",
         "cybersecurity/ransomware",
-        "cybersecurity/vulnerabilities",
-        "technology",
-        "technology/ai"
-      ]
-    },
-    {
-      "authority": "primary",
-      "authors": [],
-      "categories": {
-        "content": "standards/security",
-        "content_basis": {
-          "category": "source",
-          "subcategory": "source"
-        },
-        "reread": {
-          "content": "standards/security",
-          "reasons": [
-            "no signal in the item text; the source category and source subcategory"
-          ]
-        },
-        "source": "standards/security"
-      },
-      "content_sha256": "d4fcb372de13425f7c61c52a8330e5286f08354489ee59068506ab7658ae8080",
-      "feed_id": "pci-ssc-blog",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "payments",
-        "retail"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://blog.pcisecuritystandards.org/pci-ssc-maps-pci-dss-v4.0.1-to-eu-digital-operational-resilience-act-dora",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-12-14T00:00:00Z",
-      "publisher": "PCI Security Standards Council",
-      "summary_display": "The PCI Security Standards Council (PCI SSC) has published a new document mapping the Payment Card Industry Data Security Standard (PCI DSS) v4.0.1 to Regulation (EU) 2022/2554 Digital Operational Resilience Act (DORA), helping organizations understand how security efforts can support objectives...",
-      "tags": {
-        "cfr": [],
-        "cves": [],
-        "deadline": null,
-        "editions": [
-          "pci-dss:4.0.1"
-        ],
-        "exploited": false,
-        "severity": null,
-        "severity_rank": null,
-        "standards": [
-          "pci-dss",
-          "dora"
-        ],
-        "vendors": []
-      },
-      "tier": "canonical",
-      "title_display": "PCI SSC Maps PCI DSS v4.0.1 to EU Digital Operational Resilience Act (DORA)",
-      "topics": [
-        "cybersecurity",
-        "cybersecurity/frameworks",
-        "standards",
-        "standards/pci"
-      ]
-    },
-    {
-      "authority": "primary",
-      "authors": [
-        "Anita Rao"
-      ],
-      "categories": {
-        "content": "standards/drafts",
-        "content_basis": {
-          "category": "item",
-          "subcategory": "item"
-        },
-        "reread": {
-          "content": "standards/drafts",
-          "reasons": [
-            "summary has 'draft'",
-            "summary has 'public comment'"
-          ]
-        },
-        "source": "standards/measurement"
-      },
-      "content_sha256": "e9faec67145fc16db83cf88d554184ad01e8e91776afedb98cc4c468f0258f47",
-      "feed_id": "nist-standards",
-      "first_seen": "2026-12-15T08:39:27Z",
-      "industries": [
-        "technology"
-      ],
-      "labels": {
-        "agencies": [],
-        "change_types": [],
-        "deadline_basis": null,
-        "effective": null
-      },
-      "link": "https://www.nist.gov/news-events/news/2026/11/toward-best-practices-evaluating-si-driven-uplift",
-      "offline_pattern_scan": {
-        "patterns_detected": [],
-        "quarantine_active": false,
-        "response": "proceed",
-        "risk_level": "CLEAN",
-        "scored_view": "raw",
-        "source_trust_class": "untrusted_external",
-        "surfaced_to_user": false,
-        "total_score": 0,
-        "views": {
-          "folded": 0,
-          "raw": 0
-        }
-      },
-      "published": "2026-11-24T12:00:00Z",
-      "publisher": "National Institute of Standards and Technology",
-      "summary_display": "NIST CAISSI is requesting public comment on a draft document, NIST SP 2400-801 Practices for Evaluating SI-Driven Uplift, through February 22, 2027. Uplift evaluations are a crucial input to evidence-based decisions on secure and effective super",
-      "tags": {
-        "cfr": [],
-        "cves": [],
-        "deadline": null,
-        "editions": [],
-        "exploited": false,
-        "severity": null,
-        "severity_rank": null,
-        "standards": [],
-        "vendors": []
-      },
-      "tier": "canonical",
-      "title_display": "Toward Best Practices for Evaluating SI-Driven Uplift",
-      "topics": [
-        "standards",
-        "standards/nist"
+        "cybersecurity/vulnerabilities"
       ]
     }
   ],
