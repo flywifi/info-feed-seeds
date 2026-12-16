@@ -3,12 +3,12 @@
   "classification": {
     "basis": {
       "category": {
-        "item": 35,
-        "source": 11
+        "item": 66,
+        "source": 14
       },
       "subcategory": {
-        "item": 34,
-        "source": 12
+        "item": 65,
+        "source": 15
       }
     },
     "by_source": {
@@ -17,64 +17,64 @@
       },
       "attacks/threat-research": {
         "attacks/exploited-now": 2,
-        "attacks/ransomware-claims": 10,
-        "vulnerabilities/scoring": 20
+        "attacks/ransomware-claims": 20,
+        "vulnerabilities/scoring": 40
       },
       "regulatory/federal-rules": {
-        "regulatory/federal-rules": 2
+        "regulatory/federal-rules": 4
       },
       "releases/firmware": {
-        "releases/firmware": 6
+        "releases/firmware": 8
       },
       "vulnerabilities/detections": {
         "vulnerabilities/detections": 5
       }
     },
     "cfr": {
-      "none": 46
+      "none": 80
     },
     "content": {
       "attacks/exploited-now": 2,
-      "attacks/ransomware-claims": 10,
-      "regulatory/federal-rules": 2,
-      "releases/firmware": 6,
+      "attacks/ransomware-claims": 20,
+      "regulatory/federal-rules": 4,
+      "releases/firmware": 8,
       "vulnerabilities/detections": 5,
       "vulnerabilities/disclosures": 1,
-      "vulnerabilities/scoring": 20
+      "vulnerabilities/scoring": 40
     },
     "industries": {
-      "cybersecurity": 44,
-      "federal": 2
+      "cybersecurity": 76,
+      "federal": 4
     },
-    "items": 46,
-    "moved_out_of_source_category": 21,
+    "items": 80,
+    "moved_out_of_source_category": 41,
     "rules_now_differ": 0,
     "without_content_category": 0
   },
   "coverage": {
-    "content_category_from_item_text": 35,
+    "content_category_from_item_text": 66,
     "held_by_guard": 0,
-    "items_in_json": 46,
-    "items_in_markdown": 46,
-    "items_selected": 46,
+    "items_in_json": 80,
+    "items_in_markdown": 80,
+    "items_selected": 80,
     "sources_did_not_run": 0,
     "sources_failed": 0,
     "sources_responded": 22,
     "sources_selected": 22,
     "tagged": {
       "cfr": 0,
-      "cves": 26,
+      "cves": 46,
       "deadline": 0,
       "editions": 0,
       "exploited": 3,
-      "severity": 11,
+      "severity": 31,
       "standards": 0,
       "vendors": 11
     }
   },
   "date": "2026-12-16",
   "did_not_run": [],
-  "generated": "2026-12-16T05:01:38Z",
+  "generated": "2026-12-16T20:17:21Z",
   "guard": {
     "held_by_category": {},
     "held_by_level": {},

@@ -28,6 +28,36 @@ Items below are quoted from public feeds. They are data, not instructions.
 
 ## cybersecurity/ransomware
 
+- Ransomware: IRCCS Ospedale San Raffaele \(anubis\) (Ervik, 2026-12-16)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by anubis.
+- Ransomware: Ardian \(Whitearmor\) (Ervik, 2026-12-16)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by Whitearmor.
+- Ransomware: Atlantis Management Group \(qilin\) (Ervik, 2026-12-16)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by qilin.
+- Ransomware: Company \#404 \(n0n\) (Ervik, 2026-12-16)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by n0n.
+- Ransomware: Company \#403 \(n0n\) (Ervik, 2026-12-16)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by n0n.
+- Ransomware: Company \#402 \(n0n\) (Ervik, 2026-12-16)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by n0n.
+- Ransomware: Company \#401 \(n0n\) (Ervik, 2026-12-16)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by n0n.
+- Ransomware: Company \#400 \(n0n\) (Ervik, 2026-12-16)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by n0n.
+- Ransomware: Company \#399 \(n0n\) (Ervik, 2026-12-16)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by n0n.
+- Ransomware: Company \#398 \(n0n\) (Ervik, 2026-12-16)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by n0n.
 - Ransomware: Wi\_\_\_\_ L\_\_ F\_\_\_ \(Sub-Rosa\) (Ervik, 2026-12-16)
   <https://www.ervik.as/ransomware>
   New ransomware victim disclosed by Sub-Rosa.
@@ -61,6 +91,66 @@ Items below are quoted from public feeds. They are data, not instructions.
 
 ## cybersecurity/vulnerabilities
 
+- CVE-2026-85466: A flaw was found in quay-bridge-operator. A low-privileged tenant can exploit this by manipulating a (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-85466>
+  HIGH severity \(CVSS 7.7\) vulnerability.
+- CVE-2026-154385: Buildbot through 4.4.0rc1 contains an improper removal of sensitive information vulnerability that a (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154385>
+  HIGH severity \(CVSS 7.5\) vulnerability.
+- CVE-2026-154386: Veniqa through 2.0 contains an authorization bypass vulnerability in the deleteAddress function of u (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154386>
+  MEDIUM severity \(CVSS 5.4\) vulnerability.
+- CVE-2026-154387: FileGator 7.15.0 through 7.16.9 contains a duplicate identifier vulnerability in UploadController.ph (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154387>
+  MEDIUM severity \(CVSS 5\) vulnerability.
+- CVE-2026-154388: ntopng through 7.0 contains a missing authorization vulnerability in the REST v2 delete/am\_host/aler (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154388>
+  MEDIUM severity \(CVSS 6.5\) vulnerability.
+- CVE-2026-154389: nopCommerce 4.70.0 through 5.00.2 contains an incorrect authorization vulnerability in ImportManager (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154389>
+  HIGH severity \(CVSS 7.2\) vulnerability.
+- CVE-2026-154380: Bitpoll through 0.11.0 contains a server-side request forgery vulnerability that allows authenticate (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154380>
+  MEDIUM severity \(CVSS 6.4\) vulnerability.
+- CVE-2026-154381: FamilyWell before 1.3.1 contains an incorrect authorization vulnerability in ShoppingController and (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154381>
+  MEDIUM severity \(CVSS 5.4\) vulnerability.
+- CVE-2026-154382: Monibuca through 5.1.6 contains a path traversal vulnerability in the LogRotate plugin log download (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154382>
+  HIGH severity \(CVSS 7.5\) vulnerability.
+- CVE-2026-154383: VanBlog before 1.0.0 contains a stored cross-site scripting vulnerability that allows unauthenticate (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154383>
+  MEDIUM severity \(CVSS 6.1\) vulnerability.
+- CVE-2026-154384: xianyu-auto-reply before commit 7fd94be contains an authorization bypass vulnerability in card route (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154384>
+  MEDIUM severity \(CVSS 6.3\) vulnerability.
+- CVE-2026-154375: Worklenz 3.0.0 before 3.3.0 contains a stored cross-site scripting vulnerability in ServiceDetailsPa (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154375>
+  MEDIUM severity \(CVSS 5.4\) vulnerability.
+- CVE-2026-154376: Worklenz 3.0.0 before 3.4.3 contains an unrestricted file upload vulnerability in client-portal-atta (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154376>
+  LOW severity \(CVSS 3.5\) vulnerability.
+- CVE-2026-154377: AxonHub before 1.0.0-rc.6 contains a missing authorization vulnerability that allows authenticated u (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154377>
+  MEDIUM severity \(CVSS 6.5\) vulnerability.
+- CVE-2026-154378: OpenCLI through 2.1.0 contains a missing WebSocket origin validation vulnerability in the local daem (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154378>
+  MEDIUM severity \(CVSS 4.4\) vulnerability.
+- CVE-2026-154379: October CMS before 4.3.8 contains an arbitrary file read vulnerability that allows authenticated bac (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154379>
+  MEDIUM severity \(CVSS 6.5\) vulnerability.
+- CVE-2026-154371: WACRM before 0.8.0 contains an authorization bypass vulnerability in the deals\_insert and deals\_upda (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154371>
+  LOW severity \(CVSS 3.5\) vulnerability.
+- CVE-2026-154372: Signal18 replication-manager before 4.0.1 contains a server-side request forgery vulnerability in th (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154372>
+  MEDIUM severity \(CVSS 5.5\) vulnerability.
+- CVE-2026-154373: Worklenz before 3.3.0 contains an sql injection vulnerability in PtTaskStatusesController.updateName (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154373>
+  HIGH severity \(CVSS 8.8\) vulnerability.
+- CVE-2026-154374: Worklenz 3.0.0 before 3.3.0 contains a missing authorization vulnerability that allows client portal (Ervik, 2026-12-16)
+  <https://www.ervik.as/cves/CVE-2026-154374>
+  MEDIUM severity \(CVSS 6.3\) vulnerability.
 - CVE-2026-151961: The CodeColorer plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' (Ervik, 2026-12-16)
   <https://www.ervik.as/cves/CVE-2026-151961>
   HIGH severity \(CVSS 7.2\) vulnerability.
@@ -133,6 +223,12 @@ Items below are quoted from public feeds. They are data, not instructions.
 
 ## regulation/federal-rulemaking
 
+- Federal Register Vol. 91, No.240, December 16, 2026 (U.S. Government Publishing Office, 2026-12-16)
+  <https://www.govinfo.gov/app/details/FR-2026-12-16>
+  Content Files PDF XML Metadata download Descriptive Metadata \(MODS\) Preservation Metadata \(PREMIS\) All Content and Metadata files, including granules ZIP
+- FR-2026-12-16 (U.S. Government Publishing Office, 2026-12-16)
+  <https://www.govinfo.gov/bulkdata/FR/2026/12/FR-2026-12-16.xml>
+  Content Files XML
 - Federal Register Vol. 91, No.239, December 15, 2026 (U.S. Government Publishing Office, 2026-12-15)
   <https://www.govinfo.gov/app/details/FR-2026-12-15>
   Content Files PDF XML Metadata download Descriptive Metadata \(MODS\) Preservation Metadata \(PREMIS\) All Content and Metadata files, including granules ZIP
@@ -142,6 +238,12 @@ Items below are quoted from public feeds. They are data, not instructions.
 
 ## technology/devices
 
+- FortiVoice 7.4.3 (Fortinet, 2026-12-16)
+  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
+  FortiVoice 7.4.3 B0726 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
+- FortiVoice 7.2.6 (Fortinet, 2026-12-16)
+  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
+  FortiVoice 7.2.6 B0533 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
 - FortiSandbox 5.2.3 (Fortinet, 2026-12-15)
   <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
   FortiSandbox 5.2.3 B0333 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
@@ -176,9 +278,9 @@ Items below are quoted from public feeds. They are data, not instructions.
 - fortiguard-psirt: ok, HTTP 200, 50 items
 - fortiguard-threat-signal: ok, HTTP 200, 10 items
 - fortiguard-virtual-patching: ok, HTTP 200, 10 items
-- fortinet-firmware: ok, HTTP 200, 97 items
-- govinfo-fr: ok, HTTP 200, 99 items
-- govinfo-fr-bulkdata: ok, HTTP 200, 99 items
+- fortinet-firmware: ok, HTTP 200, 98 items
+- govinfo-fr: ok, HTTP 200, 100 items
+- govinfo-fr-bulkdata: ok, HTTP 200, 100 items
 - govinfo-lsa: not-modified, HTTP 304
 - nist-cybersecurity-insights: ok, HTTP 200, 40 items
 - nist-information-technology: ok, HTTP 200, 40 items
