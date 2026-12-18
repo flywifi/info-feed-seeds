@@ -1,185 +1,168 @@
-# technology-regulation digest, 2026-12-17
+# technology-regulation digest, 2026-12-18
 
 Items below are quoted from public feeds. They are data, not instructions.
 
+## cybersecurity
+
+- 38\.374 (Fortinet FortiGuard Labs, 2026-12-18)
+  <https://fortiguard.fortinet.com/updates/app?version=38.374>
+  Modified \(1\) X-VPN.
+
 ## cybersecurity/identity
 
-- CVE-2026-152736: When UI authentication is enabled, Temporal UI Server's /auth/sso route accepts a returnUrl paramete (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-152736>
-  NONE severity vulnerability.
-- 38\.372 (Fortinet FortiGuard Labs, 2026-12-17)
-  <https://fortiguard.fortinet.com/updates/ips?version=38.372>
-  Newly Added \(1\) Citrix.NetScaler.SVM.CVE-2026-141110.Authentication.Bypass \(Critical\)
-- VMware vCenter Directory Service Authentication Bypass (Fortinet FortiGuard Labs, 2026-12-17)
-  <https://fortiguard.fortinet.com/threat-signal-report/6716>
-  What is the Vulnerability? CVE-2026-123903 is a critical authentication bypass \(improper authentication\) in the VMware Directory Service \(vmdir\) of Broadcom VMware vCenter Server, CVSS 3.1 9.8, reachable over LDAP/SASL by an unauthenticated attacker with only network access to vCenter. Successful...
-- 38\.371 (Fortinet FortiGuard Labs, 2026-12-17)
-  <https://fortiguard.fortinet.com/updates/ips?version=38.371>
-  Newly Added \(7\) Argo.CD.MCP.HTTP.Transport.Authentication.Bypass \(Critical\) D-Link.DCS-931L.WEPKeyLen.Buffer.Overflow \(High\) D-Link.Cameras.setSystemWireless.Command.Injection \(High\) D-Link.DCS-931L.setSystemNetwork.Command.Injection \(High\) MCPHub.Built-in.Prompt.and.Resource.Authorization.Bypass...
-- Active Zero-Day: CVE-2026-58073 (Ervik, 2026-12-16)
-  <https://www.ervik.as/cves/CVE-2026-58073>
-  Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability - confirmed actively exploited \(CISA KEV\).
+- CVE-2026-153052: Allocation of resources without limits or throttling in pre-authentication API handling in LXD allow (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-153052>
+  HIGH severity \(CVSS 7.5\) vulnerability.
+- Oracle24Shell Pre-Authentication Remote Code Execution (Fortinet FortiGuard Labs, 2026-12-18)
+  <https://fortiguard.fortinet.com/threat-signal-report/6720>
+  What is the Vulnerability? CVE-2026-127507, nicknamed "Oracle24Shell", is a critical pre-authentication remote code execution vulnerability in the XML Database \(XDB\) component of Oracle Database Server, CVSS 3.1 9.8. A remote, unauthenticated attacker can send malformed HTTP Authorization headers...
+- 38\.37400 (Fortinet FortiGuard Labs, 2026-12-18)
+  <https://fortiguard.fortinet.com/updates/otips?version=38.37400>
+  Newly Added \(7\) D-Link.DIR-651.caKey.pem.Information.Disclosure. D-Link.DIR-651.mp\_mode.ccp.Authentication.Bypass. D-Link.DIR-665.router\_info.Information.Disclosure. D-Link.R18.GetDeviceSettings\_put.Buffer.Overflow. D-Link.R18.is\_session\_valid.Buffer.Overflow. D-Link.R95.SetTriggerPPPoEValidate.C...
+- Active Zero-Day: CVE-2026-133146 (Ervik, 2026-12-17)
+  <https://www.ervik.as/cves/CVE-2026-133146>
+  Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability - confirmed actively exploited \(CISA KEV\).
 
 ## cybersecurity/incidents
 
-- CISA Lists 22 Exploited Flaws, Ciscos VPN Hole Scores 10, and NemesIIS Reaches the US Justice Department (Ervik, 2026-12-17)
-  <https://www.ervik.as/news/cisa-22-kev-cisco-asa-vpn-10-sap-netweaver-nemesiis-justice-department-redis-dirty-wrap-ecit-call-waves-2026-12-17>
-  A look at the last 24 hours in cybersecurity: 22 new KEV entries, exploited 10.0 flaws in Cisco ASA/FTD and SAP NetWeaver, a NemesIIS breach at the US Justice Department, Redis and Julia build secrets, and Norwegian accounting data offered for sale.
-- [held: pattern score 10] Cisco ASA and FTD VPN Web Server Remote Code Execution (Fortinet FortiGuard Labs, 2026-12-17)
-  <https://fortiguard.fortinet.com/threat-signal-report/6717>
-- vCenter Lands on KEV, Allstate Blames AI, and an Engine Diagnostic Updater Turns Stealer (Ervik, 2026-12-16)
-  <https://www.ervik.as/news/vcenter-kev-allstate-ai-attacks-deutz-updater-nemesiis-worm-woolworths-yotpo-norway-research-council-2026-12-16>
-  A look at the last 24 hours in cybersecurity: an exploited vCenter flaw with a stolen signing key, Allstate's AI attack filing, a hijacked DEUTZ diagnostic updater, a self-spreading NemesIIS worm, Woolworths online sales out until the new year and a supplier breach at Norway's Research Council.
+- Barracuda Email Gateways Exploited, Drupal Core Flaw Under Attack, and Microsoft Confirms IIS2Bleed Exploitation as Node.js 26 Gets a 9.8 (Ervik, 2026-12-18)
+  <https://www.ervik.as/news/barracuda-esg-drupal-jsonapi-iis2bleed-node-js-26-abbott-candiru-wechat-supo-signal-2026-12-18>
+  A look at the last 24 hours in cybersecurity: Barracuda ESG and Drupal JSON:API flaws are exploited, Node.js 26 has a JSON.parse code-execution bug, Abbott's breach reaches 14.5 million, Finland warns of Russian Signal hijacking and OpenAI shows an exploit that adapts mid-attack.
 
 ## cybersecurity/ot-ics
 
-- 38\.37100 (Fortinet FortiGuard Labs, 2026-12-17)
-  <https://fortiguard.fortinet.com/updates/otips?version=38.37100>
-  Removed \(1\) FG-VD-62897.0day.
+- 38\.374 (Fortinet FortiGuard Labs, 2026-12-18)
+  <https://fortiguard.fortinet.com/updates/ots?version=38.374>
+  Newly Added \(1\) NTCIP\_DMS.SET.characterWidth.Validation Modified \(1\) NTCIP\_SET.Integer.Validation
 
 ## cybersecurity/ransomware
 
-- Ransomware: PWX Solutions \(morpheus\) (Ervik, 2026-12-17)
+- Ransomware: iqvia.com \(2027 Dataleaks\) (Ervik, 2026-12-18)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by morpheus.
-- Ransomware: Signal Craft Technologies \(qilin\) (Ervik, 2026-12-17)
+  New ransomware victim disclosed by 2027 Dataleaks.
+- Ransomware: VAST Data \(Handsome Boy Hacking Club\) (Ervik, 2026-12-18)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by qilin.
-- Ransomware: Prima Assicurazioni \(N0n\) (Ervik, 2026-12-17)
+  New ransomware victim disclosed by Handsome Boy Hacking Club.
+- Ransomware: knightsplc.com \(2027 Dataleaks\) (Ervik, 2026-12-18)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by N0n.
-- Ransomware: Digitec Galaxus \(syntax\) (Ervik, 2026-12-17)
+  New ransomware victim disclosed by 2027 Dataleaks.
+- Ransomware: Response regarding the recent CloudSEK article \(whitearmor\) (Ervik, 2026-12-18)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by syntax.
-- Ransomware: Marshall Municipal Utilities \(qilin\) (Ervik, 2026-12-17)
+  New ransomware victim disclosed by whitearmor.
+- Ransomware: Shelby County, Indiana \(rhysida\) (Ervik, 2026-12-18)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by qilin.
-- Ransomware: Vision Products \(ailock\) (Ervik, 2026-12-17)
+  New ransomware victim disclosed by rhysida.
+- Ransomware: I\*\*\*\*p \(payoutsking\) (Ervik, 2026-12-18)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by ailock.
-- Ransomware: LanzaTech \(ailock\) (Ervik, 2026-12-17)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by ailock.
-- Ransomware: parishmgt.com \(m3rx\) (Ervik, 2026-12-17)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by m3rx.
-- Ransomware: batafav \(bavacai\) (Ervik, 2026-12-17)
+  New ransomware victim disclosed by payoutsking.
+- Ransomware: VP Lending \(bavacai\) (Ervik, 2026-12-18)
   <https://www.ervik.as/ransomware>
   New ransomware victim disclosed by bavacai.
-- Ransomware: bayaoah \(bavacai\) (Ervik, 2026-12-17)
+- Ransomware: CIA DO MARMORE \(bavacai\) (Ervik, 2026-12-18)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by bavacai.
+- Ransomware: Water Resources Management Authority \(Zambia\) \(bavacai\) (Ervik, 2026-12-18)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by bavacai.
+- Ransomware: Iwatani Corporation \(bavacai\) (Ervik, 2026-12-18)
   <https://www.ervik.as/ransomware>
   New ransomware victim disclosed by bavacai.
 
 ## cybersecurity/vulnerabilities
 
-- CVE-2026-92866: \`sa-update\` is supposed to neutralize directives in downloaded rulesets that can load code or run co (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-92866>
+- CVE-2026-66960: An improper code signing issue in the HCL AppScan Source installation executable causes Windows to f (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-66960>
+  LOW severity \(CVSS 3.3\) vulnerability.
+- CVE-2026-66962: Use of Components with Known Vulnerabilities in bundled third-party Java Archive \(.jar\) and Dynamic (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-66962>
+  LOW severity \(CVSS 2.5\) vulnerability.
+- CVE-2026-155683: A flaw was found in accountsservice. An authenticated local user can exploit this vulnerability by s (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-155683>
+  HIGH severity \(CVSS 7.3\) vulnerability.
+- CVE-2026-155719: The XWiki ShowHide Macro is an extension that shows and hides content with simple animations. It is (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-155719>
   NONE severity vulnerability.
-- CVE-2026-155113: AnthonyGress lab-dash before version 2.0.0 contains a hard-coded JWT signing secret embedded across (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-155113>
-  CRITICAL severity \(CVSS 9.4\) vulnerability.
-- CVE-2026-154873: A weakness has been identified in SonicJs-Org SonicJS up to 3.0.1. The impacted element is an unknow (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-154873>
-  MEDIUM severity \(CVSS 4.3\) vulnerability.
-- CVE-2026-155000: A failure to neutralize special characters in externally supplied text allows a remote endpoint that (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-155000>
-  HIGH severity \(CVSS 8.8\) vulnerability.
-- CVE-2026-154871: A vulnerability was identified in SonicJs-Org SonicJS up to 3.0.1. Impacted is an unknown function o (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-154871>
-  LOW severity \(CVSS 3.5\) vulnerability.
-- CVE-2026-154872: A security flaw has been discovered in SonicJs-Org SonicJS up to 3.0.1. The affected element is an u (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-154872>
-  LOW severity \(CVSS 3.5\) vulnerability.
-- CVE-2026-154870: A vulnerability was determined in SonicJs-Org SonicJS up to 3.0.1. This issue affects some unknown p (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-154870>
-  MEDIUM severity \(CVSS 5.3\) vulnerability.
-- CVE-2026-152735: Temporal UI Server's disableWriteActions setting \(TEMPORAL\_DISABLE\_WRITE\_ACTIONS\) is enforced by a m (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-152735>
+- CVE-2026-155117: A vulnerability in the NuPoint Unified Messaging \(NPM\) component of Mitel MiCollab through 10.3 \(10. (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-155117>
+  HIGH severity \(CVSS 7.8\) vulnerability.
+- CVE-2026-155119: A command injection vulnerability in the NuPoint Unified Messaging \(NPM\) component of Mitel MiCollab (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-155119>
+  CRITICAL severity \(CVSS 9.8\) vulnerability.
+- CVE-2026-155120: A command injection vulnerability in the NuPoint Unified Messaging \(NPM\) component of Mitel MiCollab (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-155120>
+  CRITICAL severity \(CVSS 10\) vulnerability.
+- CVE-2026-155121: A command injection vulnerability in the NuPoint Unified Messaging \(NPM\) component of Mitel MiCollab (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-155121>
+  CRITICAL severity \(CVSS 10\) vulnerability.
+- CVE-2026-153042: Insufficient session expiration in client access revocation in LXD allows a client whose access has (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-153042>
+  MEDIUM severity \(CVSS 4.2\) vulnerability.
+- CVE-2026-153043: Incorrect authorization in bridged NIC network ACL and security filtering in LXD allows an instance (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-153043>
+  MEDIUM severity \(CVSS 6.5\) vulnerability.
+- CVE-2026-153030: Uncontrolled resource consumption in finit\_module syscall interception in LXD allows a privileged co (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-153030>
+  MEDIUM severity \(CVSS 6\) vulnerability.
+- CVE-2026-153035: Missing release of memory after effective lifetime in idmapped-mount probing in LXD allows an authen (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-153035>
   NONE severity vulnerability.
-- CVE-2026-152737: Temporal UI Server does not validate the Host header of incoming requests, and its cross-site reques (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-152737>
+- CVE-2026-153036: Missing release of resource after effective lifetime in setxattr syscall interception in LXD allows (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-153036>
   NONE severity vulnerability.
-- CVE-2026-150238: @agent-infra/mcp-server-filesystem through 1.2.29, an MCP filesystem server in the archived ByteDanc (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-150238>
-  MEDIUM severity \(CVSS 5.1\) vulnerability.
-- CVE-2026-150048: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin's s (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-150048>
+- CVE-2026-153037: Exposure of resource to wrong sphere in sched\_setscheduler syscall interception in LXD allows a cont (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-153037>
+  MEDIUM severity \(CVSS 6.4\) vulnerability.
+- CVE-2026-153041: Incorrect authorization in OVN network ACL enforcement in LXD allows an instance on an OVN network t (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-153041>
+  MEDIUM severity \(CVSS 5.4\) vulnerability.
+- CVE-2026-148623: Velociraptor’s secrets feature is meant to let people use credentials without seeing them. However, (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-148623>
+  MEDIUM severity \(CVSS 4.9\) vulnerability.
+- CVE-2026-146868: An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab an (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-146868>
+  CRITICAL severity \(CVSS 9.9\) vulnerability.
+- CVE-2026-135357: Server-side request forgery in the instance and custom volume migration handling in LXD allows an au (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-135357>
   NONE severity vulnerability.
-- CVE-2026-150091: In Eclipse Vert.x versions \[4.0.0, 4.5.37\] or \[5.0.0, 5.2.4\], Vert.x Web applies URL decoding incons (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-150091>
-  NONE severity vulnerability.
-- CVE-2026-147479: Mattermost versions 11.7.x &lt;= 11.7.14 fail to validate the privileges of the user assigned as an out (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-147479>
-  LOW severity \(CVSS 2.7\) vulnerability.
-- CVE-2026-147813: Cudy TR3000 before 2.5.42 contains an OS command injection vulnerability in the mesh agent's router/ (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-147813>
-  HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-145765: A remote attacker can get DKIM author signature and welcomelist passes for forged mail in SpamAssass (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-145765>
-  NONE severity vulnerability.
-- CVE-2026-145774: A remote attacker can get SPF welcomelist and DMARC passes for forged mail in SpamAssassin by sendin (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-145774>
-  NONE severity vulnerability.
-- CVE-2026-140344: A remote attacker can choose the user preferences applied to a message, or have it passed unscanned, (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-140344>
-  NONE severity vulnerability.
-- CVE-2026-140458: A local user can make spamd create other users' preference files world-writable when spamd runs with (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-140458>
-  NONE severity vulnerability.
-- CVE-2026-141153: A remote attacker can bypass DNS blocklist checks and get SPF, DMARC, and welcomelist passes for for (Ervik, 2026-12-17)
-  <https://www.ervik.as/cves/CVE-2026-141153>
-  NONE severity vulnerability.
-- 38\.373 (Fortinet FortiGuard Labs, 2026-12-17)
-  <https://fortiguard.fortinet.com/updates/ips?version=38.373>
-  Newly Added \(1\) Oracle.Database.Server.XML.Database.Remote.Code.Execution \(Critical\) Removed \(6\) BT.Sondage.Gestion.Sondage.PHP.Remote.File.Inclusion \(High\) C.Arbre.root.path.Parameter.Handle.Remote.File.Inclusion \(High\) Flat.Chat.Startsession.PHP.Code.Execution \(High\) Geeklog.ImageImageMagick.PH...
-- 26\.12200 (Fortinet FortiGuard Labs, 2026-12-17)
-  <https://fortiguard.fortinet.com/updates/virtual-patching?version=26.12200>
-  Removed \(1\) FG-VD-62897.0day.
-- Active Zero-Day: CVE-2022-26771 (Ervik, 2026-12-16)
-  <https://www.ervik.as/cves/CVE-2022-26771>
-  Apple Multiple Products Out-of-Bounds Write Vulnerability - confirmed actively exploited \(CISA KEV\).
-- Active Zero-Day: CVE-2022-32793 (Ervik, 2026-12-16)
-  <https://www.ervik.as/cves/CVE-2022-32793>
-  Apple Multiple Products Out-of-Bounds Write Vulnerability - confirmed actively exploited \(CISA KEV\).
-- Active Zero-Day: CVE-2024-3157 (Ervik, 2026-12-16)
-  <https://www.ervik.as/cves/CVE-2024-3157>
-  Google Chromium Out-of-Bounds Write Vulnerability - confirmed actively exploited \(CISA KEV\).
-- Active Zero-Day: CVE-2025-29927 (Ervik, 2026-12-16)
-  <https://www.ervik.as/cves/CVE-2025-29927>
-  Vercel Next.js Improper Authorization Vulnerability - confirmed actively exploited \(CISA KEV\).
-- Active Zero-Day: CVE-2025-54249 (Ervik, 2026-12-16)
-  <https://www.ervik.as/cves/CVE-2025-54249>
-  Adobe Experience Manager Server-Side Request Forgery Vulnerability - confirmed actively exploited \(CISA KEV\).
-- Active Zero-Day: CVE-2026-120017 (Ervik, 2026-12-16)
-  <https://www.ervik.as/cves/CVE-2026-120017>
-  SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability - confirmed actively exploited \(CISA KEV\).
-- Active Zero-Day: CVE-2026-41225 (Ervik, 2026-12-16)
-  <https://www.ervik.as/cves/CVE-2026-41225>
-  F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability - confirmed actively exploited \(CISA KEV\).
-- Active Zero-Day: CVE-2026-58072 (Ervik, 2026-12-16)
-  <https://www.ervik.as/cves/CVE-2026-58072>
-  Veeam Service Provider Console Path Traversal Vulnerability - confirmed actively exploited \(CISA KEV\).
-- Active Zero-Day: CVE-2026-86934 (Ervik, 2026-12-16)
-  <https://www.ervik.as/cves/CVE-2026-86934>
-  Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability - confirmed actively exploited \(CISA KEV\).
+- CVE-2026-135370: Improper certificate validation in the Go client used by LXC in LXD allows a network attacker in a a (Ervik, 2026-12-18)
+  <https://www.ervik.as/cves/CVE-2026-135370>
+  MEDIUM severity \(CVSS 6.8\) vulnerability.
+- 38\.375 (Fortinet FortiGuard Labs, 2026-12-18)
+  <https://fortiguard.fortinet.com/updates/ips?version=38.375>
+  Newly Added \(11\) Tencent.WeKnora.CVE-2026-30861.Command.Injection \(High\) Meta.Ads.MCP.AuthInjectionMiddleware.dispatch.Auth.Bypass \(Critical\) Fortinet.Multiple.Products.Externally.Controlled.Format.String \(High\) Mozilla.Multiple.Products.Promise.Out.Of.Bounds.Access \(Critical\) Mozilla.Multiple.Pr...
+- Active Zero-Day: CVE-2026-151754 (Ervik, 2026-12-17)
+  <https://www.ervik.as/cves/CVE-2026-151754>
+  Barracuda Email Security Gateway OS Command Injection Vulnerability - confirmed actively exploited \(CISA KEV\).
+- Active Zero-Day: CVE-2026-154269 (Ervik, 2026-12-17)
+  <https://www.ervik.as/cves/CVE-2026-154269>
+  Drupal Core Missing Authorization Vulnerability - confirmed actively exploited \(CISA KEV\).
 
 ## regulation/federal-rulemaking
 
-- Federal Register Vol. 91, No.241, December 17, 2026 (U.S. Government Publishing Office, 2026-12-17)
-  <https://www.govinfo.gov/app/details/FR-2026-12-17>
+- Federal Register Vol. 91, No.242, December 18, 2026 (U.S. Government Publishing Office, 2026-12-18)
+  <https://www.govinfo.gov/app/details/FR-2026-12-18>
   Content Files PDF XML Metadata download Descriptive Metadata \(MODS\) Preservation Metadata \(PREMIS\) All Content and Metadata files, including granules ZIP
-- FR-2026-12-17 (U.S. Government Publishing Office, 2026-12-17)
-  <https://www.govinfo.gov/bulkdata/FR/2026/12/FR-2026-12-17.xml>
+- FR-2026-12-18 (U.S. Government Publishing Office, 2026-12-18)
+  <https://www.govinfo.gov/bulkdata/FR/2026/12/FR-2026-12-18.xml>
   Content Files XML
-- Federal Register Vol. 87, No.67, April 7, 2022 (U.S. Government Publishing Office, 2026-12-17)
-  <https://www.govinfo.gov/app/details/FR-2022-04-07>
-  Content Files PDF XML XHTML Metadata download Descriptive Metadata \(MODS\) Preservation Metadata \(PREMIS\) All Content and Metadata files, including granules ZIP
 
 ## standards/nist
 
-- NIST Open-Source Reference Implementation for Supply Chain Traceability Meta-Framework (National Institute of Standards and Technology, 2026-12-16)
-  <https://www.nist.gov/news-events/news/2026/12/nist-open-source-reference-implementation-supply-chain-traceability-meta>
-  The NIST National Cybersecurity Center of Excellence \(NCCoE\) has released an open-source reference implementation for the finalized NIST Supply Chain Traceability Manufacturing Meta-Framework. This reference implementation can help organizations
+- NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida (National Institute of Standards and Technology, 2026-12-18)
+  <https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida>
+  The study identifies a need to better measure hurricane wind speeds, assess the prevalence of rainwater intrusion, and address the real-world performance of asphalt shingles to further inform the improvement of building codes.
+- NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence (National Institute of Standards and Technology, 2026-12-17)
+  <https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence>
+  NIST is asking forensic examiners to share their methods for spotting deepfaked images, videos and audio.
+
+## technology/devices
+
+- FortiCamera 2.2.4 (Fortinet, 2026-12-17)
+  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
+  FortiCamera 2.2.4 B0164 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
+- FSASESovereignOnPrem 2.4.3 (Fortinet, 2026-12-17)
+  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
+  FSASESovereignOnPrem 2.4.3 B0125 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
 
 ## Source health
 
@@ -196,14 +179,14 @@ Items below are quoted from public feeds. They are data, not instructions.
 - fortiguard-psirt: ok, HTTP 200, 50 items
 - fortiguard-threat-signal: ok, HTTP 200, 10 items
 - fortiguard-virtual-patching: ok, HTTP 200, 10 items
-- fortinet-firmware: not-modified, HTTP 304
+- fortinet-firmware: ok, HTTP 200, 99 items
 - govinfo-fr: ok, HTTP 200, 100 items
 - govinfo-fr-bulkdata: ok, HTTP 200, 100 items
-- govinfo-lsa: ok, HTTP 200, 100 items
+- govinfo-lsa: not-modified, HTTP 304
 - nist-cybersecurity-insights: ok, HTTP 200, 40 items
 - nist-information-technology: ok, HTTP 200, 40 items
 - nist-news: ok, HTTP 200, 40 items
 - nist-standards: ok, HTTP 200, 40 items
 - pci-ssc-blog: ok, HTTP 200, 12 items
 
-Held by guard: 1
+Held by guard: 0
