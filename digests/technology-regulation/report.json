@@ -3,77 +3,82 @@
   "classification": {
     "basis": {
       "category": {
-        "item": 43,
-        "source": 4
+        "item": 12
       },
       "subcategory": {
-        "item": 43,
-        "source": 4
+        "item": 12
       }
     },
     "by_source": {
       "attacks/threat-research": {
-        "attacks/exploited-now": 11,
+        "attacks/exploited-now": 1,
         "attacks/ransomware-claims": 10,
-        "vulnerabilities/scoring": 20
-      },
-      "regulatory/federal-rules": {
-        "regulatory/federal-rules": 4
-      },
-      "releases/firmware": {
-        "releases/firmware": 2
+        "vulnerabilities/scoring": 1
       }
     },
     "cfr": {
-      "none": 47
+      "none": 12
     },
     "content": {
-      "attacks/exploited-now": 11,
+      "attacks/exploited-now": 1,
       "attacks/ransomware-claims": 10,
-      "regulatory/federal-rules": 4,
-      "releases/firmware": 2,
-      "vulnerabilities/scoring": 20
+      "vulnerabilities/scoring": 1
     },
     "industries": {
-      "cybersecurity": 43,
-      "federal": 4
+      "cybersecurity": 12
     },
-    "items": 47,
-    "moved_out_of_source_category": 20,
+    "items": 12,
+    "moved_out_of_source_category": 1,
     "rules_now_differ": 0,
     "without_content_category": 0
   },
   "coverage": {
-    "content_category_from_item_text": 43,
+    "content_category_from_item_text": 12,
     "held_by_guard": 0,
-    "items_in_json": 47,
-    "items_in_markdown": 47,
-    "items_selected": 47,
+    "items_in_json": 12,
+    "items_in_markdown": 12,
+    "items_selected": 12,
     "sources_did_not_run": 0,
     "sources_failed": 0,
     "sources_responded": 22,
     "sources_selected": 22,
     "tagged": {
       "cfr": 0,
-      "cves": 31,
+      "cves": 2,
       "deadline": 0,
       "editions": 0,
-      "exploited": 10,
-      "severity": 19,
+      "exploited": 0,
+      "severity": 1,
       "standards": 0,
-      "vendors": 2
+      "vendors": 0
     }
   },
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "did_not_run": [],
-  "generated": "2026-12-19T15:54:03Z",
+  "generated": "2026-12-20T16:08:45Z",
   "guard": {
     "held_by_category": {},
     "held_by_level": {},
     "released_shown": 0,
     "review_marked": 0
   },
-  "health_transitions": [],
+  "health_transitions": [
+    {
+      "feed_id": "fortinet-firmware",
+      "from": "ok",
+      "to": "not-modified"
+    },
+    {
+      "feed_id": "govinfo-fr",
+      "from": "ok",
+      "to": "not-modified"
+    },
+    {
+      "feed_id": "govinfo-fr-bulkdata",
+      "from": "ok",
+      "to": "not-modified"
+    }
+  ],
   "held_by_source_cap": {},
   "profile": "technology-regulation",
   "version": "1"
