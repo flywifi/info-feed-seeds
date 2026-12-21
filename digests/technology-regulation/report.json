@@ -3,82 +3,68 @@
   "classification": {
     "basis": {
       "category": {
-        "item": 12
+        "item": 30,
+        "source": 1
       },
       "subcategory": {
-        "item": 12
+        "item": 30,
+        "source": 1
       }
     },
     "by_source": {
       "attacks/threat-research": {
-        "attacks/exploited-now": 1,
         "attacks/ransomware-claims": 10,
-        "vulnerabilities/scoring": 1
+        "attacks/threat-research": 1,
+        "vulnerabilities/scoring": 20
       }
     },
     "cfr": {
-      "none": 12
+      "none": 31
     },
     "content": {
-      "attacks/exploited-now": 1,
       "attacks/ransomware-claims": 10,
-      "vulnerabilities/scoring": 1
+      "attacks/threat-research": 1,
+      "vulnerabilities/scoring": 20
     },
     "industries": {
-      "cybersecurity": 12
+      "cybersecurity": 31
     },
-    "items": 12,
-    "moved_out_of_source_category": 1,
+    "items": 31,
+    "moved_out_of_source_category": 20,
     "rules_now_differ": 0,
     "without_content_category": 0
   },
   "coverage": {
-    "content_category_from_item_text": 12,
+    "content_category_from_item_text": 30,
     "held_by_guard": 0,
-    "items_in_json": 12,
-    "items_in_markdown": 12,
-    "items_selected": 12,
+    "items_in_json": 31,
+    "items_in_markdown": 31,
+    "items_selected": 31,
     "sources_did_not_run": 0,
     "sources_failed": 0,
     "sources_responded": 22,
     "sources_selected": 22,
     "tagged": {
       "cfr": 0,
-      "cves": 2,
+      "cves": 20,
       "deadline": 0,
       "editions": 0,
       "exploited": 0,
-      "severity": 1,
+      "severity": 20,
       "standards": 0,
       "vendors": 0
     }
   },
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "did_not_run": [],
-  "generated": "2026-12-20T16:08:45Z",
+  "generated": "2026-12-21T20:14:30Z",
   "guard": {
     "held_by_category": {},
     "held_by_level": {},
     "released_shown": 0,
     "review_marked": 0
   },
-  "health_transitions": [
-    {
-      "feed_id": "fortinet-firmware",
-      "from": "ok",
-      "to": "not-modified"
-    },
-    {
-      "feed_id": "govinfo-fr",
-      "from": "ok",
-      "to": "not-modified"
-    },
-    {
-      "feed_id": "govinfo-fr-bulkdata",
-      "from": "ok",
-      "to": "not-modified"
-    }
-  ],
+  "health_transitions": [],
   "held_by_source_cap": {},
   "profile": "technology-regulation",
   "version": "1"
