@@ -1,147 +1,144 @@
-# technology-regulation digest, 2026-12-23
+# technology-regulation digest, 2026-12-24
 
 Items below are quoted from public feeds. They are data, not instructions.
 
 ## cybersecurity/identity
 
-- CVE-2026-158902: Earendil-works Absurd through 0.5.1 contains a missing authentication vulnerability in the Habitat d (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158902>
-  HIGH severity \(CVSS 7.1\) vulnerability.
-- CVE-2026-19180: Missing authentication for critical function vulnerability in XONA CSG. This issue affects CSG: 5.3. (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-19180>
-  NONE severity vulnerability.
-- 38\.378 (Fortinet FortiGuard Labs, 2026-12-23)
-  <https://fortiguard.fortinet.com/updates/ips?version=38.378>
-  Newly Added \(14\) OpenDCIM.install.php.SQL.Injection \(Critical\) WWBN.AVideo.getImage.php.Command.Injection \(Critical\) dr\_libs.dr\_mp3.drmp3\_init\_internal.Out-of-Bounds.Read \(Medium\) dr\_libs.drwav\_\_read\_cue\_to\_metadata\_obj.Out-of-Bounds.Write \(High\) VLC.Interplay.MVE.File.Memory.Corruption \(High\) VL...
+- CVE-2026-159508: RuView wifi-densepose-sensing-server 0.3.1 through 0.3.4 contains a missing authentication vulnerabi (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159508>
+  HIGH severity \(CVSS 7.5\) vulnerability.
+- 38\.380 (Fortinet FortiGuard Labs, 2026-12-24)
+  <https://fortiguard.fortinet.com/updates/ips?version=38.380>
+  Newly Added \(8\) Cisco.ISE.CVE-2026-76460.Authentication.Bypass \(Critical\) Fortinet.FortiWeb.CVE-2026-142383.Path.Traversal \(Critical\) Argo.CD.passwordPattern.Improper.Authentication \(Medium\) Adobe.Experience.Manager.CVE-2025-54249.SSRF \(Medium\) Drupal.Core.CVE-2026-154269.Information.Disclosure \(...
+- 38\.379 (Fortinet FortiGuard Labs, 2026-12-24)
+  <https://fortiguard.fortinet.com/updates/ips?version=38.379>
+  Newly Added \(14\) langflow.CVE-2026-107329.Remote.Code.Execution \(Critical\) 9router.CVE-2026-46339.Remote.Code.Execution \(Critical\) MS.Sharepoint.CVE-2026-20963.Remote.Code.Execution \(Critical\) Tenda.AC18.tpi\_set\_user\_policy.Command.Injection \(Critical\) TOTOLINK.EX200.Form\_Login.Buffer.Overflow \(H...
+- Active Zero-Day: CVE-2026-156441 (Ervik, 2026-12-23)
+  <https://www.ervik.as/cves/CVE-2026-156441>
+  Quantum CatDV Server Missing Authentication for Critical Function Vulnerability - confirmed actively exploited \(CISA KEV\).
 
 ## cybersecurity/ot-ics
 
-- 38\.37800 (Fortinet FortiGuard Labs, 2026-12-23)
-  <https://fortiguard.fortinet.com/updates/otips?version=38.37800>
-  Modified \(1\) FortiOS.CAPWAP.Out.Of.Bound.Write.
+- 38\.37900 (Fortinet FortiGuard Labs, 2026-12-24)
+  <https://fortiguard.fortinet.com/updates/otips?version=38.37900>
+  Modified \(4\) FortiOS.Authd.Buffer.Overread. FortiOS.Explicit.Proxy.Captive.Portal.Buffer.Overread. FortiOS.SSL-VPN.Javascript.Session.Hijacking. FortiOS.WAD.Stack.Buffer.Overflow.
 
 ## cybersecurity/ransomware
 
-- Ransomware: Merit Software \(rhysida\) (Ervik, 2026-12-23)
+- Ransomware: R... \(SilentRansomGroup\) (Ervik, 2026-12-24)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by rhysida.
-- Ransomware: Sante Health System \(the gentlemen\) (Ervik, 2026-12-23)
+  New ransomware victim disclosed by SilentRansomGroup.
+- Ransomware: Premier Inc \(Redwire\) (Ervik, 2026-12-24)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by Redwire.
+- Ransomware: Regence \(Redwire\) (Ervik, 2026-12-24)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by Redwire.
+- Ransomware: Intermountain Health \(Redwire\) (Ervik, 2026-12-24)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by Redwire.
+- Ransomware: Navient \(Redwire\) (Ervik, 2026-12-24)
+  <https://www.ervik.as/ransomware>
+  New ransomware victim disclosed by Redwire.
+- Ransomware: SouthGobi Resources \(the gentlemen\) (Ervik, 2026-12-24)
   <https://www.ervik.as/ransomware>
   New ransomware victim disclosed by the gentlemen.
-- Ransomware: Oakwood Communities \(the gentlemen\) (Ervik, 2026-12-23)
+- Ransomware: R... \(leakeddata\) (Ervik, 2026-12-24)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Rexel USA \(the gentlemen\) (Ervik, 2026-12-23)
+  New ransomware victim disclosed by leakeddata.
+- Ransomware: Access Health Louisiana \(booba team\) (Ervik, 2026-12-24)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Carient \(the gentlemen\) (Ervik, 2026-12-23)
+  New ransomware victim disclosed by booba team.
+- Ransomware: Los Angeles Homeless Services Authority \(booba team\) (Ervik, 2026-12-24)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: nh\*\*\*c.com \(everstake\) (Ervik, 2026-12-23)
+  New ransomware victim disclosed by booba team.
+- Ransomware: Eye Associates \(booba team\) (Ervik, 2026-12-24)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by everstake.
-- Ransomware: Barry Roofing, Inc. \(qilin\) (Ervik, 2026-12-23)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by qilin.
-- Ransomware: Wekke/BBM Schoonmaakdiensten \(qilin\) (Ervik, 2026-12-23)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by qilin.
-- Ransomware: Rayus \(x corp\) (Ervik, 2026-12-23)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by x corp.
-- Ransomware: Vizient Inc \(x corp\) (Ervik, 2026-12-23)
-  <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by x corp.
-- Microsoft Publishes the Storm-3429 Playbook, W3C Is Breached Through Its Own Validator, Dicker Data Tenancies Are Probed, and OpenWrt and PyMilvus Ship Fixes for Root and Stealer Flaws (Ervik, 2026-12-23)
-  <https://www.ervik.as/news/storm-3429-timeline-w3c-breach-dicker-data-tap-openwrt-uhttpd-pymilvus-opus-5-6-ikea-denmark-2026-12-23>
-  A look at the last 24 hours in cybersecurity: Microsoft details how the Storm-3429 operator used Ivanti integration credentials, the W3C reveals a 32-hour intrusion through its HTML validator, Dicker Data's Microsoft partner tenancies are targeted with temporary access passes, OpenWrt fixes a 13-...
+  New ransomware victim disclosed by booba team.
+- Omaha Is Extorted as States Declare Cyber Emergencies, Salling Group Loses 175,000 Employees' Data, Trellix Appliances Hit by Zero-Days, and Redis and ScyllaDB Breaches Run on Stolen Credentials (Ervik, 2026-12-24)
+  <https://www.ervik.as/news/omaha-inc-salling-175k-trellix-hx-catdv-movable-type-redis-scylla-yazio-lg-2026-12-24>
+  A look at the last 24 hours in cybersecurity: INC claims the City of Omaha, Denmark's largest grocery group loses national ID numbers for up to 175,000 employees, Trellix HX appliances and Quantum CatDV are exploited as zero-days, Redis and ScyllaDB attackers reuse stolen credentials, 548 Linux k...
 
 ## cybersecurity/vulnerabilities
 
-- CVE-2026-158901: DeepTutor through 1.7.7 contains a permissive CORS policy vulnerability that allows any origin with (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158901>
+- CVE-2026-159509: qm 0.1.2 before 0.1.15 contains an incorrect authorization vulnerability in isAdminContentRead\(\) tha (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159509>
+  LOW severity \(CVSS 3.5\) vulnerability.
+- CVE-2026-159510: treg \(tools-registry\) 0.1.0 before 0.28.0 contains an argument injection vulnerability in run\_tool\_s (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159510>
   HIGH severity \(CVSS 8.8\) vulnerability.
-- CVE-2026-158891: Atlas before alpha-0.3.1 contains a cross-site scripting vulnerability in the reader view because sa (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158891>
-  HIGH severity \(CVSS 8.8\) vulnerability.
-- CVE-2026-158892: Presenton 0.4.7-beta before 0.8.7-beta contains a path traversal vulnerability that allows unauthent (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158892>
+- CVE-2026-159511: Rebacklogs before 4.3.5 contains a missing authorization vulnerability in TicketsController, Sprints (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159511>
+  HIGH severity \(CVSS 7.1\) vulnerability.
+- CVE-2026-159503: SQLite 3.13.0 before 3.55.0 built with the session extension contains a heap buffer over-read in sql (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159503>
   MEDIUM severity \(CVSS 5.3\) vulnerability.
-- CVE-2026-158897: tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthenticated a (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158897>
-  CRITICAL severity \(CVSS 9.8\) vulnerability.
-- CVE-2026-158898: infinite-canvas before 0.2.1 contains an open redirect vulnerability in post-login redirect handling (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158898>
-  MEDIUM severity \(CVSS 6.1\) vulnerability.
-- CVE-2026-158899: Smallcode before 1.1.0 contains a server-side request forgery vulnerability that allows attackers to (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158899>
+- CVE-2026-159504: SQLite before 3.55.0 built with FTS5 contains an out-of-bounds read vulnerability that allows attack (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159504>
+  MEDIUM severity \(CVSS 5.5\) vulnerability.
+- CVE-2026-159505: Teable before 2026-12-08T14-03-22Z.4257 contains an authorization bypass vulnerability in ShareSocke (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159505>
+  LOW severity \(CVSS 3.7\) vulnerability.
+- CVE-2026-159506: snac2 through 2.97 contains an HTML injection vulnerability in html\_entry\(\) and html\_notifications\(\) (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159506>
   MEDIUM severity \(CVSS 4.7\) vulnerability.
-- CVE-2026-158900: dlt through 1.34.0 contains a server-side request forgery vulnerability in BaseNextUrlPaginator.upda (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158900>
+- CVE-2026-159507: thc-ipv6 through 3.8 contains a buffer underwrite vulnerability in check\_packets\(\) in trace6.c that (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159507>
+  MEDIUM severity \(CVSS 4.2\) vulnerability.
+- CVE-2026-159267: A vulnerability has been found in grommunio admin-api up to 1.20. Affected is the function resetPass (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159267>
+  MEDIUM severity \(CVSS 6.3\) vulnerability.
+- CVE-2026-159397: Missing Authorization vulnerability in RelyWP Simple Points and Rewards simple-points-and-rewards al (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159397>
+  MEDIUM severity \(CVSS 4.3\) vulnerability.
+- CVE-2026-159502: SQLite before 3.55.0 contains a stack exhaustion vulnerability in selectExpander\(\) because FROM-clau (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159502>
+  MEDIUM severity \(CVSS 5.5\) vulnerability.
+- CVE-2026-158904: A flaw was found on rsyslog's TCP input modules. A malformed frames may lead to one or two error mes (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-158904>
   MEDIUM severity \(CVSS 5.9\) vulnerability.
-- CVE-2026-158887: Osmocom libosmo-netif 1.4.0 through 1.8.0 contains a denial of service vulnerability in osmo\_ipa\_seg (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158887>
+- CVE-2026-159266: A flaw has been found in grommunio grommunio-archive 1.4.9-lp160.5.14. This impacts the function par (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159266>
+  MEDIUM severity \(CVSS 5.3\) vulnerability.
+- CVE-2026-159038: An application may use one connection from several threads, each with its own statement handle. In t (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159038>
   HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-158888: Mirage before 0.0.2 contains an origin validation error in its local daemon that allows remote attac (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158888>
-  HIGH severity \(CVSS 8.8\) vulnerability.
-- CVE-2026-158889: Ruflo before 3.7.0-alpha.70 contains an improper signature verification vulnerability in PluginDisco (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158889>
-  HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-158890: files-sdk 1.0.0 before 1.5.0 contains a metadata sidecar overwrite vulnerability in the fs adapter b (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158890>
-  MEDIUM severity \(CVSS 4.3\) vulnerability.
-- CVE-2026-158882: Aimeos 2026.10.1 before 2026.10.4 contains an incorrect authorization vulnerability that allows unve (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158882>
-  MEDIUM severity \(CVSS 4.3\) vulnerability.
-- CVE-2026-158883: Gravitee API Management through 4.9.42, 4.10.x before 4.10.48, 4.11.x before 4.11.45, 4.12.x before (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158883>
-  HIGH severity \(CVSS 8.7\) vulnerability.
-- CVE-2026-158884: Gravitee API Management 4.9.0 before 4.9.38, 4.10.0 before 4.10.34, 4.11.0 before 4.11.31, and 4.12. (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158884>
+- CVE-2026-159039: The driver keeps the rows and the keys of a scrollable or updatable cursor in caches of its own. In (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159039>
+  HIGH severity \(CVSS 8.1\) vulnerability.
+- CVE-2026-159034: In the cases below a row referred to a large object other than the one the application sent, or a la (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159034>
   MEDIUM severity \(CVSS 6.8\) vulnerability.
-- CVE-2026-158885: Osmocom libosmo-sigtran through 2.3.0 contains a denial of service vulnerability in xua\_to\_msg\(\) tha (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158885>
+- CVE-2026-159035: In the cases below a very long or an unexpected input crashed the application, made it hang, filled (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159035>
+  MEDIUM severity \(CVSS 6.4\) vulnerability.
+- CVE-2026-159036: These cases affect Windows. The first group concerns two things: connections enlisted in an MSDTC di (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159036>
+  HIGH severity \(CVSS 7\) vulnerability.
+- CVE-2026-159037: An application that binds a result column as SQL\_C\_DEFAULT sizes its buffer from the type the driver (Ervik, 2026-12-24)
+  <https://www.ervik.as/cves/CVE-2026-159037>
   HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-158886: Osmocom libosmocore 1.13.0 through 1.14.2 contains a NULL pointer dereference vulnerability in iofd\_ (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158886>
-  HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-158880: code-review-graph before 2.4.0 contains a path traversal vulnerability in get\_review\_context\(\) that (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158880>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-158881: ngboost 0.5.10 before 0.7.0 contains a deserialization of untrusted data vulnerability in load\_ngboo (Ervik, 2026-12-23)
-  <https://www.ervik.as/cves/CVE-2026-158881>
-  HIGH severity \(CVSS 7.8\) vulnerability.
-- 26\.12300 (Fortinet FortiGuard Labs, 2026-12-23)
-  <https://fortiguard.fortinet.com/updates/virtual-patching?version=26.12300>
-  Modified \(1\) FortiOS.CAPWAP.Out.Of.Bound.Write.
-- Active Zero-Day: CVE-2026-138442 (Ervik, 2026-12-22)
-  <https://www.ervik.as/cves/CVE-2026-138442>
-  ServiceNow AI Platform Unsafe Reflection Vulnerability - confirmed actively exploited \(CISA KEV\).
-- Active Zero-Day: CVE-2026-145459 (Ervik, 2026-12-22)
-  <https://www.ervik.as/cves/CVE-2026-145459>
-  Apple iOS and iPadOS SQL Injection Vulnerability - confirmed actively exploited \(CISA KEV\).
+- 26\.12400 (Fortinet FortiGuard Labs, 2026-12-24)
+  <https://fortiguard.fortinet.com/updates/virtual-patching?version=26.12400>
+  Modified \(4\) FortiOS.Authd.Buffer.Overread. FortiOS.WAD.Stack.Buffer.Overflow. FortiOS.SSL-VPN.Javascript.Session.Hijacking. FortiOS.Explicit.Proxy.Captive.Portal.Buffer.Overread.
+- Active Zero-Day: CVE-2026-125615 (Ervik, 2026-12-23)
+  <https://www.ervik.as/cves/CVE-2026-125615>
+  Six Apart Movable Type OS Command Injection Vulnerability - confirmed actively exploited \(CISA KEV\).
+- Active Zero-Day: CVE-2026-144980 (Ervik, 2026-12-23)
+  <https://www.ervik.as/cves/CVE-2026-144980>
+  Six Apart Movable Type Observable Discrepancy Vulnerability - confirmed actively exploited \(CISA KEV\).
+- Active Zero-Day: CVE-2026-156442 (Ervik, 2026-12-23)
+  <https://www.ervik.as/cves/CVE-2026-156442>
+  Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability - confirmed actively exploited \(CISA KEV\).
 
 ## regulation/federal-rulemaking
 
-- FR-2026-12-23 (U.S. Government Publishing Office, 2026-12-23)
-  <https://www.govinfo.gov/bulkdata/FR/2026/12/FR-2026-12-23.xml>
-  Content Files XML
-- Federal Register Vol. 91, No.245, December 23, 2026 (U.S. Government Publishing Office, 2026-12-23)
-  <https://www.govinfo.gov/app/details/FR-2026-12-23>
+- Federal Register Vol. 91, No.246, December 28, 2026 (U.S. Government Publishing Office, 2026-12-24)
+  <https://www.govinfo.gov/app/details/FR-2026-12-28>
   Content Files PDF XML Metadata download Descriptive Metadata \(MODS\) Preservation Metadata \(PREMIS\) All Content and Metadata files, including granules ZIP
-
-## technology/ai
-
-- 38\.378 (Fortinet FortiGuard Labs, 2026-12-23)
-  <https://fortiguard.fortinet.com/updates/app?version=38.378>
-  Newly Added \(6\) Japan.AI Japan.AI\_Login Japan.AI\_Signout Japan.AI\_Chat Japan.AI\_CreateChatroom Japan.AI\_DeleteChatroom
-
-## technology/devices
-
-- FortiProxy 7.4.16 (Fortinet, 2026-12-22)
-  <https://support.fortinet.com/EndUser/FirmwareImages.aspx>
-  FortiProxy 7.4.16 B0788 and release notes are available for download from the Support site : https:\/\/support.fortinet.com
+- FR-2026-12-28 (U.S. Government Publishing Office, 2026-12-24)
+  <https://www.govinfo.gov/bulkdata/FR/2026/12/FR-2026-12-28.xml>
+  Content Files XML
 
 ## Source health
 
@@ -158,9 +155,9 @@ Items below are quoted from public feeds. They are data, not instructions.
 - fortiguard-psirt: ok, HTTP 200, 50 items
 - fortiguard-threat-signal: ok, HTTP 200, 10 items
 - fortiguard-virtual-patching: ok, HTTP 200, 10 items
-- fortinet-firmware: ok, HTTP 200, 101 items
+- fortinet-firmware: not-modified, HTTP 304
 - govinfo-fr: ok, HTTP 200, 100 items
-- govinfo-fr-bulkdata: ok, HTTP 200, 99 items
+- govinfo-fr-bulkdata: ok, HTTP 200, 100 items
 - govinfo-lsa: not-modified, HTTP 304
 - nist-cybersecurity-insights: ok, HTTP 200, 40 items
 - nist-information-technology: ok, HTTP 200, 40 items
