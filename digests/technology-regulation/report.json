@@ -3,41 +3,49 @@
   "classification": {
     "basis": {
       "category": {
-        "item": 31
+        "item": 30,
+        "source": 2
       },
       "subcategory": {
-        "item": 31
+        "item": 30,
+        "source": 2
       }
     },
     "by_source": {
       "attacks/threat-research": {
-        "attacks/exploited-now": 1,
         "attacks/ransomware-claims": 10,
+        "attacks/threat-research": 1,
         "vulnerabilities/scoring": 20
+      },
+      "standards/compliance": {
+        "standards/compliance": 1
       }
     },
     "cfr": {
-      "none": 31
+      "none": 32
     },
     "content": {
-      "attacks/exploited-now": 1,
       "attacks/ransomware-claims": 10,
+      "attacks/threat-research": 1,
+      "standards/compliance": 1,
       "vulnerabilities/scoring": 20
     },
     "industries": {
-      "cybersecurity": 31
+      "cloud": 1,
+      "cybersecurity": 31,
+      "federal": 1
     },
-    "items": 31,
+    "items": 32,
     "moved_out_of_source_category": 20,
     "rules_now_differ": 0,
     "without_content_category": 0
   },
   "coverage": {
-    "content_category_from_item_text": 31,
+    "content_category_from_item_text": 30,
     "held_by_guard": 0,
-    "items_in_json": 31,
-    "items_in_markdown": 31,
-    "items_selected": 31,
+    "items_in_json": 32,
+    "items_in_markdown": 32,
+    "items_selected": 32,
     "sources_did_not_run": 0,
     "sources_failed": 0,
     "sources_responded": 22,
@@ -53,27 +61,16 @@
       "vendors": 1
     }
   },
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "did_not_run": [],
-  "generated": "2026-12-25T17:44:58Z",
+  "generated": "2026-12-26T16:51:18Z",
   "guard": {
     "held_by_category": {},
     "held_by_level": {},
     "released_shown": 0,
     "review_marked": 0
   },
-  "health_transitions": [
-    {
-      "feed_id": "govinfo-fr",
-      "from": "ok",
-      "to": "not-modified"
-    },
-    {
-      "feed_id": "govinfo-fr-bulkdata",
-      "from": "ok",
-      "to": "not-modified"
-    }
-  ],
+  "health_transitions": [],
   "held_by_source_cap": {},
   "profile": "technology-regulation",
   "version": "1"

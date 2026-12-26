@@ -1,115 +1,120 @@
-# technology-regulation digest, 2026-12-25
+# technology-regulation digest, 2026-12-26
 
 Items below are quoted from public feeds. They are data, not instructions.
 
-## cybersecurity/incidents
+## cybersecurity/cloud
 
-- PaperCut Servers Exploited Ahead of a Monday Fix, Microsoft Opens Attackers' Agent Logs, Coop Warns a Million Customers, and Sompo Counts Up to 27.57 Million Records (Ervik, 2026-12-25)
-  <https://www.ervik.as/news/papercut-zero-days-microsoft-agent-logs-coop-yotpo-sompo-servicenow-smb-partyline-2026-12-25>
-  A look at the last 24 hours in cybersecurity: PaperCut NG/MF servers are being exploited with fixes due Monday night, Microsoft publishes what attackers' own AI agents say, Coop notifies about one million customers after the Yotpo breach, Sompo counts up to 27.57 million records, a ServiceNow zer...
+- 2026-12-25 Updates today focus on improving search quality, supplying additional information for SI agents, archiving outdated content, ensuring old templates and policies are no longer indexed by search engines, and enhancing overall site usability for SI agents. \(See SI agent / LLM entry point via llms.txt \) (US General Services Administration FedRAMP, 2026-12-25)
+  <https://www.fedramp.gov/llms.txt>
+
+## cybersecurity/identity
+
+- CVE-2026-160235: Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth\(\) in prox (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160235>
+  CRITICAL severity \(CVSS 9.8\) vulnerability.
+- CVE-2026-160227: PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication a (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160227>
+  CRITICAL severity \(CVSS 9.8\) vulnerability.
 
 ## cybersecurity/ransomware
 
-- Ransomware: RD Logic \(the gentlemen\) (Ervik, 2026-12-25)
+- Ransomware: Jennings County School \(interlock\) (Ervik, 2026-12-26)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Medizinisches Versorgungszentrum Laim \(the gentlemen\) (Ervik, 2026-12-25)
+  New ransomware victim disclosed by interlock.
+- Ransomware: ATICO-Fakhreldin Group \(interlock\) (Ervik, 2026-12-26)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Lueder Larkin Hunter \(the gentlemen\) (Ervik, 2026-12-25)
+  New ransomware victim disclosed by interlock.
+- Ransomware: GKSS Limited \(interlock\) (Ervik, 2026-12-26)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Citrus Grande Hotel Pattaya \(the gentlemen\) (Ervik, 2026-12-25)
+  New ransomware victim disclosed by interlock.
+- Ransomware: DeQueen Public School \(interlock\) (Ervik, 2026-12-26)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Calbee America \(the gentlemen\) (Ervik, 2026-12-25)
+  New ransomware victim disclosed by interlock.
+- Ransomware: apple.com \(safepay\) (Ervik, 2026-12-26)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Licking Heights Local School District \(the gentlemen\) (Ervik, 2026-12-25)
+  New ransomware victim disclosed by safepay.
+- Ransomware: alfagroup.it \(safepay\) (Ervik, 2026-12-26)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Secure America \(the gentlemen\) (Ervik, 2026-12-25)
+  New ransomware victim disclosed by safepay.
+- Ransomware: comarcadelaranda.com \(safepay\) (Ervik, 2026-12-26)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Lumos Nigeria \(the gentlemen\) (Ervik, 2026-12-25)
+  New ransomware victim disclosed by safepay.
+- Ransomware: grobotics.eu \(safepay\) (Ervik, 2026-12-26)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Melimu \(the gentlemen\) (Ervik, 2026-12-25)
+  New ransomware victim disclosed by safepay.
+- Ransomware: habitat.org \(safepay\) (Ervik, 2026-12-26)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Greenfield Industries, Inc. \(inc ransom\) (Ervik, 2026-12-25)
+  New ransomware victim disclosed by safepay.
+- Ransomware: mfrc.org \(safepay\) (Ervik, 2026-12-26)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by inc ransom.
+  New ransomware victim disclosed by safepay.
 
 ## cybersecurity/vulnerabilities
 
-- CVE-2026-158662: Server-Side Request Forgery \(SSRF\) vulnerability in bPlugins MailChimp Block block-for-mailchimp all (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-158662>
+- CVE-2026-160240: rustguac 1.14.0 before 1.15.5 contains an incorrect authorization vulnerability in the admin\_create\_ (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160240>
   HIGH severity \(CVSS 7.2\) vulnerability.
-- CVE-2026-158754: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-158754>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-159712: A vulnerability was identified in Starling Home Hub SHH-01 up to 2025.9.13. This vulnerability affec (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-159712>
-  MEDIUM severity \(CVSS 4.7\) vulnerability.
-- CVE-2026-159721: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-159721>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-158503: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-158503>
-  HIGH severity \(CVSS 7.1\) vulnerability.
-- CVE-2026-158508: Missing Authorization vulnerability in BAKKBONE Australia FloristPress bakkbone-florist-companion al (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-158508>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-158523: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-158523>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-158654: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-158654>
-  HIGH severity \(CVSS 7.1\) vulnerability.
-- CVE-2026-158660: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-158660>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-157142: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-157142>
-  HIGH severity \(CVSS 7.1\) vulnerability.
-- CVE-2026-157153: Cross-Site Request Forgery \(CSRF\) vulnerability in LeadConnector LeadConnector leadconnector allows (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-157153>
+- CVE-2026-160236: Folio 0.1.0 before 0.4.9 contains an incorrect authorization vulnerability in the form submission ha (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160236>
+  MEDIUM severity \(CVSS 4.3\) vulnerability.
+- CVE-2026-160237: PwnDrop through 1.0.1 contains a missing authorization vulnerability in Server.ServeHTTP\(\) that rout (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160237>
+  HIGH severity \(CVSS 8.2\) vulnerability.
+- CVE-2026-160238: fused-render before 0.9.62 contains an origin validation error in its local server that allows remot (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160238>
+  HIGH severity \(CVSS 7.5\) vulnerability.
+- CVE-2026-160239: rustguac 0.2.0 before 1.15.5 contains a privilege escalation vulnerability in the create\_my\_token ha (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160239>
   HIGH severity \(CVSS 8.8\) vulnerability.
-- CVE-2026-157189: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-157189>
-  HIGH severity \(CVSS 7.1\) vulnerability.
-- CVE-2026-157194: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-157194>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-158153: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-158153>
-  HIGH severity \(CVSS 7.1\) vulnerability.
-- CVE-2026-152561: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-152561>
-  HIGH severity \(CVSS 7.1\) vulnerability.
-- CVE-2026-152573: Missing Authorization vulnerability in WP Desk Flexible PDF Coupons flexible-coupons allows Exploiti (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-152573>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-152578: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-152578>
-  HIGH severity \(CVSS 7.1\) vulnerability.
-- CVE-2026-152580: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-152580>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-156995: Improper Neutralization of Input During Web Page Generation \('Cross-site Scripting'\) vulnerability i (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-156995>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-157138: Missing Authorization vulnerability in Rometheme RomethemeForm For Elementor romethemeform allows Ex (Ervik, 2026-12-25)
-  <https://www.ervik.as/cves/CVE-2026-157138>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
+- CVE-2026-160231: Ryot 7.4.0 before 10.7.1 contains an incorrect authorization vulnerability that treats public profil (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160231>
+  HIGH severity \(CVSS 8.2\) vulnerability.
+- CVE-2026-160232: LinkAce before 2.6.1 contains an information disclosure vulnerability in ExportController: : doHtmlE (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160232>
+  LOW severity \(CVSS 3.1\) vulnerability.
+- CVE-2026-160233: Pebble Templates 3.1.4 before 4.2.0 contains an incorrect authorization vulnerability in DefaultAttr (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160233>
+  MEDIUM severity \(CVSS 5.4\) vulnerability.
+- CVE-2026-160234: Dulwich 0.24.0 before 1.2.13 contains an improper link resolution vulnerability in porcelain.format\_ (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160234>
+  MEDIUM severity \(CVSS 5.5\) vulnerability.
+- CVE-2026-160226: pyOpenRiverCam through 0.9.10 contains an eval injection vulnerability in the ORCBase xarray accesso (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160226>
+  HIGH severity \(CVSS 7.8\) vulnerability.
+- CVE-2026-160228: extract-msg 0.34.0 before 0.60.0 contains a server-side request forgery vulnerability in isExternalU (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160228>
+  MEDIUM severity \(CVSS 5.3\) vulnerability.
+- CVE-2026-160229: Wallos 5.13.1 before 6.2.1 contains an insufficient session expiration vulnerability in endpoints/cr (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160229>
+  LOW severity \(CVSS 3.8\) vulnerability.
+- CVE-2026-160230: Schmitech ORBIT 2.3.1 before 2.3.7 contains an SQL injection vulnerability in QASSQLRetriever that a (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160230>
+  HIGH severity \(CVSS 7.2\) vulnerability.
+- CVE-2026-160221: mdfreader through 4.8.1 contains a code injection vulnerability that allows attackers to execute Pyt (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160221>
+  HIGH severity \(CVSS 7.8\) vulnerability.
+- CVE-2026-160222: Kotori through 0.29.1 contains an eval injection vulnerability in get\_timedelta\(\) that allows unauth (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160222>
+  CRITICAL severity \(CVSS 9.8\) vulnerability.
+- CVE-2026-160223: Yalqen 0.5.21 before 0.5.34 contains an origin validation error in local-documents.ts that leaves.sh (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160223>
+  MEDIUM severity \(CVSS 5.5\) vulnerability.
+- CVE-2026-160224: AeroSandbox before 4.3.0 contains a deserialization of untrusted data vulnerability in load\(\) in aer (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160224>
+  HIGH severity \(CVSS 7.8\) vulnerability.
+- CVE-2026-160225: NDlib 6.0.0 through 6.0.1 contains a code injection vulnerability in \_safe\_eval\(\) that allows attack (Ervik, 2026-12-26)
+  <https://www.ervik.as/cves/CVE-2026-160225>
+  HIGH severity \(CVSS 7.8\) vulnerability.
+- Coinbase Loses Corporate Cash to a Deposit Bug on Christmas Day, Adminer Logins Hand Out Code Execution, and a Backdoor Sat in Debian's Anacron for a Year (Ervik, 2026-12-26)
+  <https://www.ervik.as/news/coinbase-deposit-bug-adminer-9-8-anacron-backdoor-adoptium-key-airdrop-blindingcan-2026-12-26>
+  A look at the last 24 hours in cybersecurity: Coinbase says a deposit bug cost it corporate cash while analysts count about $80 million moving on-chain, Adminer has a critical pre-auth flaw with no CVE, Google finds a root backdoor in anacron, Adoptium's signing key leaked into public logs, Apple...
 
 ## Source health
 
 - ecfr-changes: ok, HTTP 200, 1000 items
 - ervik-threat-feed: ok, HTTP 200, 60 items
 - federal-register-rules: ok, HTTP 200, 100 items
-- fedramp-changelog: ok, HTTP 200, 108 items
+- fedramp-changelog: ok, HTTP 200, 109 items
 - fortiguard-application-control: ok, HTTP 200, 10 items
 - fortiguard-endpoint-vulnerability: ok, HTTP 200, 10 items
 - fortiguard-ips: ok, HTTP 200, 10 items
