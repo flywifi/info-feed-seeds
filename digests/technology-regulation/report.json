@@ -3,49 +3,41 @@
   "classification": {
     "basis": {
       "category": {
-        "item": 30,
-        "source": 2
+        "item": 31
       },
       "subcategory": {
-        "item": 30,
-        "source": 2
+        "item": 31
       }
     },
     "by_source": {
       "attacks/threat-research": {
         "attacks/ransomware-claims": 10,
-        "attacks/threat-research": 1,
+        "releases/operating-systems": 1,
         "vulnerabilities/scoring": 20
-      },
-      "standards/compliance": {
-        "standards/compliance": 1
       }
     },
     "cfr": {
-      "none": 32
+      "none": 31
     },
     "content": {
       "attacks/ransomware-claims": 10,
-      "attacks/threat-research": 1,
-      "standards/compliance": 1,
+      "releases/operating-systems": 1,
       "vulnerabilities/scoring": 20
     },
     "industries": {
-      "cloud": 1,
-      "cybersecurity": 31,
-      "federal": 1
+      "cybersecurity": 31
     },
-    "items": 32,
-    "moved_out_of_source_category": 20,
+    "items": 31,
+    "moved_out_of_source_category": 21,
     "rules_now_differ": 0,
     "without_content_category": 0
   },
   "coverage": {
-    "content_category_from_item_text": 30,
+    "content_category_from_item_text": 31,
     "held_by_guard": 0,
-    "items_in_json": 32,
-    "items_in_markdown": 32,
-    "items_selected": 32,
+    "items_in_json": 31,
+    "items_in_markdown": 31,
+    "items_selected": 31,
     "sources_did_not_run": 0,
     "sources_failed": 0,
     "sources_responded": 22,
@@ -58,12 +50,12 @@
       "exploited": 0,
       "severity": 20,
       "standards": 0,
-      "vendors": 1
+      "vendors": 0
     }
   },
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "did_not_run": [],
-  "generated": "2026-12-26T16:51:18Z",
+  "generated": "2026-12-27T17:22:40Z",
   "guard": {
     "held_by_category": {},
     "held_by_level": {},
