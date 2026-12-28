@@ -1,108 +1,123 @@
-# technology-regulation digest, 2026-12-27
+# technology-regulation digest, 2026-12-28
 
 Items below are quoted from public feeds. They are data, not instructions.
 
 ## cybersecurity/identity
 
-- CVE-2026-160570: GoDoxy 0.30.1 before 0.36.1 contains an authentication bypass vulnerability in parseOnAtom\(\) that al (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160570>
-  HIGH severity \(CVSS 7.5\) vulnerability.
+- Active Zero-Day: CVE-2026-152654 (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-152654>
+  SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability - confirmed actively exploited \(CISA KEV\).
+- Active Zero-Day: CVE-2026-155261 (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-155261>
+  Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability - confirmed actively exploited \(CISA KEV\).
+
+## cybersecurity/incidents
+
+- PaperCut Fixes Land Today for Servers Already Under Attack, Vodafone Says Bank Details May Be Exposed, and Japan Pulls Its Citizen Portal Services (Ervik, 2026-12-28)
+  <https://www.ervik.as/news/papercut-fixes-due-today-vodafone-bank-details-japan-mynaportal-300k-toto-krakow-rocky-view-2026-12-28>
+  A look at the last 24 hours in cybersecurity: PaperCut's fixes for exploited NG and MF servers ship at 23:00 UTC today, Vodafone customers may have had bank details exposed, Japan says up to 300,000 people are in scope of a Mynaportal breach, and Vim ships a fix for a command-execution flaw, UK a...
 
 ## cybersecurity/ransomware
 
-- Ransomware: Bedford Swan Hotel and Thermal Spa \(rhysida\) (Ervik, 2026-12-27)
+- Ransomware: Amkor Technology \(the gentlemen\) (Ervik, 2026-12-28)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by rhysida.
-- Ransomware: aeonsemi.com \(m3rx\) (Ervik, 2026-12-27)
+  New ransomware victim disclosed by the gentlemen.
+- Ransomware: ASE Technology Holding \(the gentlemen\) (Ervik, 2026-12-28)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by m3rx.
-- Ransomware: DBESL \(emperador\) (Ervik, 2026-12-27)
+  New ransomware victim disclosed by the gentlemen.
+- Ransomware: IBM \(the gentlemen\) (Ervik, 2026-12-28)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by emperador.
-- Ransomware: St Cecelia Interparochial Catholic School \(rhysida\) (Ervik, 2026-12-27)
+  New ransomware victim disclosed by the gentlemen.
+- Ransomware: ams OSRAM \(the gentlemen\) (Ervik, 2026-12-28)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by rhysida.
-- Ransomware: Carlisle High School \(rhysida\) (Ervik, 2026-12-27)
+  New ransomware victim disclosed by the gentlemen.
+- Ransomware: Siliconware Precision Industries \(the gentlemen\) (Ervik, 2026-12-28)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by rhysida.
-- Ransomware: Onefield \(qilin\) (Ervik, 2026-12-27)
+  New ransomware victim disclosed by the gentlemen.
+- Ransomware: Advanced Micro Devices \(the gentlemen\) (Ervik, 2026-12-28)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by qilin.
-- Ransomware: Premier Stoneworks \(qilin\) (Ervik, 2026-12-27)
+  New ransomware victim disclosed by the gentlemen.
+- Ransomware: Viewit \(play\) (Ervik, 2026-12-28)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by qilin.
-- Ransomware: aliribio.com \(everstake\) (Ervik, 2026-12-27)
+  New ransomware victim disclosed by play.
+- Ransomware: Televere Systems \(play\) (Ervik, 2026-12-28)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by everstake.
-- Ransomware: Tiger Analytics \(mimori\) (Ervik, 2026-12-27)
+  New ransomware victim disclosed by play.
+- Ransomware: Law Offices EJS \(play\) (Ervik, 2026-12-28)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by mimori.
-- Ransomware: Focus Partners \(mimori\) (Ervik, 2026-12-27)
+  New ransomware victim disclosed by play.
+- Ransomware: Backer Landscaping \(play\) (Ervik, 2026-12-28)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by mimori.
+  New ransomware victim disclosed by play.
 
 ## cybersecurity/vulnerabilities
 
-- CVE-2026-160185: A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some unknown func (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160185>
-  CRITICAL severity \(CVSS 9.9\) vulnerability.
-- CVE-2026-160588: OverblogGraphQLBundle 1.0.0 before 1.11.0 contains an access control vulnerability that allows Graph (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160588>
-  MEDIUM severity \(CVSS 5.3\) vulnerability.
-- CVE-2026-160183: A vulnerability has been found in StacklokLabs model-context-shell up to 0.0.8. Affected is the func (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160183>
-  HIGH severity \(CVSS 7.3\) vulnerability.
-- CVE-2026-160184: A vulnerability was found in HestiaCP up to 1.10.5. Affected by this vulnerability is an unknown fun (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160184>
-  HIGH severity \(CVSS 8.8\) vulnerability.
-- CVE-2026-160583: CyberPanel through 3.0.22 contains an authorization bypass vulnerability in IncBackups/views.py hand (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160583>
-  HIGH severity \(CVSS 7.6\) vulnerability.
-- CVE-2026-160584: ECC \(ecc-universal\) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in scripts/ho (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160584>
-  HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-160578: NASA CryptoLib through 1.5.2 contains an out-of-bounds read vulnerability in Crypto\_TC\_ProcessSecuri (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160578>
-  HIGH severity \(CVSS 8.2\) vulnerability.
-- CVE-2026-160579: NASA CryptoLib through 1.5.2 contains a key/nonce reuse vulnerability in Crypto\_increment\(\) that sil (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160579>
-  HIGH severity \(CVSS 7.4\) vulnerability.
-- CVE-2026-160580: Tududi before 2.1.8 contains an incorrect authorization vulnerability in project, area and goal shar (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160580>
+- CVE-2026-161255: ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options. (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161255>
+  LOW severity \(CVSS 3.6\) vulnerability.
+- CVE-2026-161256: ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options. (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161256>
+  LOW severity \(CVSS 3.6\) vulnerability.
+- CVE-2026-161257: ssh-keygen in OpenSSH before 10.7 proceeds to use a FIDO resident key \(i.e., one stored in a hardwar (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161257>
+  LOW severity \(CVSS 2.2\) vulnerability.
+- CVE-2026-161258: ssh-keysign in OpenSSH before 10.7 does not ensure that the local address of a socket \(supplied by a (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161258>
+  LOW severity \(CVSS 2.5\) vulnerability.
+- CVE-2026-161260: ssh-keysign in OpenSSH before 10.7 incorrectly proceeds with use of a FIDO host key. (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161260>
+  LOW severity \(CVSS 2.5\) vulnerability.
+- CVE-2026-161248: In OpenSSH before 10.7, scp and sftp, when -p is used, can produce world-writable files \(mode 0666\) (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161248>
+  MEDIUM severity \(CVSS 6.5\) vulnerability.
+- CVE-2026-161249: ssh-agent in OpenSSH before 10.7 can lose destination constraints when a second PKCS\#11 provider wit (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161249>
+  LOW severity \(CVSS 2.2\) vulnerability.
+- CVE-2026-161250: ssh-agent in OpenSSH before 10.7 incorrectly allows destination constraints to remain intact after a (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161250>
   MEDIUM severity \(CVSS 4.2\) vulnerability.
-- CVE-2026-160581: LimeSurvey 4.4.0 before 7.16.0 contains an incorrect authorization vulnerability that allows authent (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160581>
-  HIGH severity \(CVSS 8.8\) vulnerability.
-- CVE-2026-160582: Movary 0.70.0 before 0.84.2 contains a server-side request forgery vulnerability in MastodonApi: : c (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160582>
-  MEDIUM severity \(CVSS 5.4\) vulnerability.
-- CVE-2026-160574: Seroval before 1.5.6 contains an uncontrolled recursion vulnerability in parseAsync\(\) that lacks the (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160574>
+- CVE-2026-161251: ssh-agent in OpenSSH before 10.7 does not have a check, before each request, for whether a key has e (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161251>
+  LOW severity \(CVSS 3.6\) vulnerability.
+- CVE-2026-161252: ssh-add in OpenSSH before 10.7 fails to consider revocation during loading of known\_hosts entries fo (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161252>
+  LOW severity \(CVSS 3.7\) vulnerability.
+- CVE-2026-161253: ssh-keygen in OpenSSH before 10.7 mishandles principal data in certain situations involving a comma, (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161253>
+  LOW severity \(CVSS 2.2\) vulnerability.
+- CVE-2026-161245: In OpenSSH before 10.7, scp and sftp allow the server to specify whether a directory-only path shall (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161245>
+  LOW severity \(CVSS 3.1\) vulnerability.
+- CVE-2026-161246: In OpenSSH before 10.7, scp and sftp can use weak directory permissions for a recursive download, up (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161246>
+  LOW severity \(CVSS 2.2\) vulnerability.
+- CVE-2026-161247: In OpenSSH before 10.7, a recursive upload \(with scp or sftp\) can experience a race condition in whi (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161247>
+  MEDIUM severity \(CVSS 4.2\) vulnerability.
+- CVE-2026-161203: ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, t (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-161203>
   HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-160575: istanbul-middleware-ts before 1.1.5 contains a path traversal vulnerability that allows unauthentica (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160575>
-  HIGH severity \(CVSS 8.2\) vulnerability.
-- CVE-2026-160576: Posta before v0.24.0 contains an insufficiently protected credentials vulnerability in SMTPHandler.U (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160576>
+- CVE-2026-160786: Typebot versions 2.26.0 prior to 3.21.0 contain a filter injection vulnerability in the NocoDB block (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-160786>
   MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-160577: Lektor through 3.3.14 and 3.4.0b15 contains a path traversal vulnerability that allows unauthenticat (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160577>
-  HIGH severity \(CVSS 8.8\) vulnerability.
-- CVE-2026-160573: Solon before 3.10.4 contains a deserialization of untrusted data vulnerability in the javabin serial (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160573>
-  HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-160571: Alerta 8.0.0 before 9.3.1 contains an incorrect authorization vulnerability in TelegramWebhook.incom (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160571>
-  MEDIUM severity \(CVSS 5.4\) vulnerability.
-- CVE-2026-160572: Flask-CORS through 6.0.5 contains an incorrect regular expression vulnerability in try\_match\_pattern (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160572>
-  MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-160569: ESPnet before 202609.post2 contains an unsafe deserialization vulnerability in ParallelWaveGANPretra (Ervik, 2026-12-27)
-  <https://www.ervik.as/cves/CVE-2026-160569>
-  HIGH severity \(CVSS 8.8\) vulnerability.
-- Rogers and Korea Customs Report Breaches, AI Is Blamed in Four Incidents Without Evidence, and a Public Linux TCP Exploit Chain Targets Root (Ervik, 2026-12-27)
-  <https://www.ervik.as/news/ai-blamed-rogers-korea-customs-860k-hellofresh-nhg-health-china-payment-firms-linux-tcp-cleverreach-2026-12-27>
-  A look at the last 24 hours in cybersecurity: Rogers says a third party reached its customer-service system, Korea Customs says 860,000 travellers' data was exposed, HelloFresh, Singapore's NHG Health and Chinese payment firms all point to AI, a researcher publishes a Linux TCP root chain, and Ge...
+- CVE-2026-160284: Mojo: : DOM versions before 9.53 for Perl allow CPU exhaustion via HTML with many unterminated comme (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-160284>
+  NONE severity vulnerability.
+- CVE-2026-160285: Mojo: : DOM versions from 4.90 before 9.50 for Perl do not escape the content of title and textarea (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-160285>
+  NONE severity vulnerability.
+- CVE-2026-146563: Mojo: : DOM versions before 9.55 for Perl allow CPU exhaustion via large documents matched against: (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-146563>
+  NONE severity vulnerability.
+- CVE-2026-146564: Mojo: : DOM versions before 9.55 for Perl allow CPU exhaustion via list items and table cells in dee (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-146564>
+  NONE severity vulnerability.
+- Active Zero-Day: CVE-2026-139968 (Ervik, 2026-12-28)
+  <https://www.ervik.as/cves/CVE-2026-139968>
+  Six Apart Movable Type Code Injection Vulnerability - confirmed actively exploited \(CISA KEV\).
+- ARTEX- Autonomous AI Attack Framework (Fortinet FortiGuard Labs, 2026-12-27)
+  <https://fortiguard.fortinet.com/outbreak-alert/artex>
+  ARTEX does not introduce new attack techniques and is not itself malware, an exploit, or a threat actor. Its significance is operational: it chains existing tools and tradecraft with continuous AI planning, parallel execution and on-the-fly code generation, compressing intrusions that once took d...
 
 ## Source health
 
