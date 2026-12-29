@@ -1,123 +1,117 @@
-# technology-regulation digest, 2026-12-28
+# technology-regulation digest, 2026-12-29
 
 Items below are quoted from public feeds. They are data, not instructions.
 
 ## cybersecurity/identity
 
-- Active Zero-Day: CVE-2026-152654 (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-152654>
-  SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability - confirmed actively exploited \(CISA KEV\).
-- Active Zero-Day: CVE-2026-155261 (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-155261>
-  Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability - confirmed actively exploited \(CISA KEV\).
+- CVE-2026-161950: Twenty before 2.36.0 contains an improper authentication vulnerability in AuthService.checkAccessFor (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161950>
+  HIGH severity \(CVSS 7.4\) vulnerability.
+- 38\.383 (Fortinet FortiGuard Labs, 2026-12-29)
+  <https://fortiguard.fortinet.com/updates/ips?version=38.383>
+  Newly Added \(2\) webmin.CVE-2026-156569.Authentication.Bypass \(Critical\) HaloPSA.Halo2Shell.Remote.Code.Execution \(Critical\) Modified \(20\) Apache.Kylin.CVE-2026-68573.Improper.Authentication \(Critical\) Apache.MINA.CVE-2026-94301.Insecure.Deserialization \(Critical\) D-Link.R32.flupl.Command.Injectio...
 
 ## cybersecurity/incidents
 
-- PaperCut Fixes Land Today for Servers Already Under Attack, Vodafone Says Bank Details May Be Exposed, and Japan Pulls Its Citizen Portal Services (Ervik, 2026-12-28)
-  <https://www.ervik.as/news/papercut-fixes-due-today-vodafone-bank-details-japan-mynaportal-300k-toto-krakow-rocky-view-2026-12-28>
-  A look at the last 24 hours in cybersecurity: PaperCut's fixes for exploited NG and MF servers ship at 23:00 UTC today, Vodafone customers may have had bank details exposed, Japan says up to 300,000 people are in scope of a Mynaportal breach, and Vim ships a fix for a command-execution flaw, UK a...
+- Citrix Cloud Breach Forces Credential Rotation, Ansible Galaxy Was Broken Into, and CISA Flags SonicWall SMA1000 (Ervik, 2026-12-29)
+  <https://www.ervik.as/news/citrix-cloud-breach-ansible-galaxy-compromise-sonicwall-sma1000-kev-papercut-patches-avinor-2026-12-29>
+  A look at the last 24 hours in cybersecurity: Citrix tells endpoint management customers to rotate every stored credential, Ansible Galaxy was used to run credential-stealing collections, CISA adds SonicWall, Movable Type and Rocket flaws to its exploited list, PaperCut and Halo ship fixes for at...
 
 ## cybersecurity/ransomware
 
-- Ransomware: Amkor Technology \(the gentlemen\) (Ervik, 2026-12-28)
+- Ransomware: KENSTONE \(qilin\) (Ervik, 2026-12-29)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: ASE Technology Holding \(the gentlemen\) (Ervik, 2026-12-28)
+  New ransomware victim disclosed by qilin.
+- Ransomware: Quinault Indian Nation \(rhysida\) (Ervik, 2026-12-29)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: IBM \(the gentlemen\) (Ervik, 2026-12-28)
+  New ransomware victim disclosed by rhysida.
+- Ransomware: Pinewood Inc \(booba team\) (Ervik, 2026-12-29)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: ams OSRAM \(the gentlemen\) (Ervik, 2026-12-28)
+  New ransomware victim disclosed by booba team.
+- Ransomware: PLOMBIER.IN \(alduin\) (Ervik, 2026-12-29)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Siliconware Precision Industries \(the gentlemen\) (Ervik, 2026-12-28)
+  New ransomware victim disclosed by alduin.
+- Ransomware: Dalian BJB Infotech Co \(shiba\) (Ervik, 2026-12-29)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Advanced Micro Devices \(the gentlemen\) (Ervik, 2026-12-28)
+  New ransomware victim disclosed by shiba.
+- Ransomware: Montview Boulevard Presbyterian Church \(booba team\) (Ervik, 2026-12-29)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by the gentlemen.
-- Ransomware: Viewit \(play\) (Ervik, 2026-12-28)
+  New ransomware victim disclosed by booba team.
+- Ransomware: Greenwich House \(booba team\) (Ervik, 2026-12-29)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by play.
-- Ransomware: Televere Systems \(play\) (Ervik, 2026-12-28)
+  New ransomware victim disclosed by booba team.
+- Ransomware: Southwest Water Authority \(booba team\) (Ervik, 2026-12-29)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by play.
-- Ransomware: Law Offices EJS \(play\) (Ervik, 2026-12-28)
+  New ransomware victim disclosed by booba team.
+- Ransomware: Galax Police Dept \(booba team\) (Ervik, 2026-12-29)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by play.
-- Ransomware: Backer Landscaping \(play\) (Ervik, 2026-12-28)
+  New ransomware victim disclosed by booba team.
+- Ransomware: ELECTRONIC PROCESSING SERVICES LLC \(booba team\) (Ervik, 2026-12-29)
   <https://www.ervik.as/ransomware>
-  New ransomware victim disclosed by play.
+  New ransomware victim disclosed by booba team.
 
 ## cybersecurity/vulnerabilities
 
-- CVE-2026-161255: ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options. (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161255>
-  LOW severity \(CVSS 3.6\) vulnerability.
-- CVE-2026-161256: ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options. (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161256>
-  LOW severity \(CVSS 3.6\) vulnerability.
-- CVE-2026-161257: ssh-keygen in OpenSSH before 10.7 proceeds to use a FIDO resident key \(i.e., one stored in a hardwar (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161257>
-  LOW severity \(CVSS 2.2\) vulnerability.
-- CVE-2026-161258: ssh-keysign in OpenSSH before 10.7 does not ensure that the local address of a socket \(supplied by a (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161258>
-  LOW severity \(CVSS 2.5\) vulnerability.
-- CVE-2026-161260: ssh-keysign in OpenSSH before 10.7 incorrectly proceeds with use of a FIDO host key. (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161260>
-  LOW severity \(CVSS 2.5\) vulnerability.
-- CVE-2026-161248: In OpenSSH before 10.7, scp and sftp, when -p is used, can produce world-writable files \(mode 0666\) (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161248>
+- CVE-2026-81746: Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-81746>
+  NONE severity vulnerability.
+- CVE-2026-81748: Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-81748>
+  NONE severity vulnerability.
+- CVE-2026-81749: Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-81749>
+  NONE severity vulnerability.
+- CVE-2026-81750: Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-81750>
+  NONE severity vulnerability.
+- CVE-2026-81751: Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-81751>
+  NONE severity vulnerability.
+- CVE-2026-81745: Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-81745>
+  NONE severity vulnerability.
+- CVE-2026-161956: safehttpx before 0.1.8 and 0.2.0 before 0.2.1 contains a server-side request forgery vulnerability i (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161956>
+  MEDIUM severity \(CVSS 6.8\) vulnerability.
+- CVE-2026-161960: The Feedback Form Application is an XWiki extension that allows users to give feedback on the wiki. (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161960>
+  NONE severity vulnerability.
+- CVE-2026-161962: eProsima Fast DDS is a C++ implementation of the DDS \(Data Distribution Service\) standard of the OMG (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161962>
+  HIGH severity \(CVSS 7.2\) vulnerability.
+- CVE-2026-161964: LibreNMS is a network monitoring system. Prior to 26.11.0, includes/html/pages/device/slas.inc.php r (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161964>
+  MEDIUM severity \(CVSS 4.4\) vulnerability.
+- CVE-2026-161951: sing-box before 1.14.12 and 1.15.0-alpha.1 before 1.15.0-beta.7 contains a routing rule bypass vulne (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161951>
+  MEDIUM severity \(CVSS 4.3\) vulnerability.
+- CVE-2026-161952: Nebulynk before 0.8.6 contains a privilege escalation vulnerability that allows authenticated users (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161952>
+  HIGH severity \(CVSS 7.2\) vulnerability.
+- CVE-2026-161953: Nebulynk before 0.8.6 contains a missing authorization vulnerability in the channels service join me (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161953>
+  HIGH severity \(CVSS 7.1\) vulnerability.
+- CVE-2026-161954: Cua before 0.36.8 contains an improper link resolution vulnerability in read\_result\(\) of cua-cluster (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161954>
   MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-161249: ssh-agent in OpenSSH before 10.7 can lose destination constraints when a second PKCS\#11 provider wit (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161249>
-  LOW severity \(CVSS 2.2\) vulnerability.
-- CVE-2026-161250: ssh-agent in OpenSSH before 10.7 incorrectly allows destination constraints to remain intact after a (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161250>
-  MEDIUM severity \(CVSS 4.2\) vulnerability.
-- CVE-2026-161251: ssh-agent in OpenSSH before 10.7 does not have a check, before each request, for whether a key has e (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161251>
-  LOW severity \(CVSS 3.6\) vulnerability.
-- CVE-2026-161252: ssh-add in OpenSSH before 10.7 fails to consider revocation during loading of known\_hosts entries fo (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161252>
-  LOW severity \(CVSS 3.7\) vulnerability.
-- CVE-2026-161253: ssh-keygen in OpenSSH before 10.7 mishandles principal data in certain situations involving a comma, (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161253>
-  LOW severity \(CVSS 2.2\) vulnerability.
-- CVE-2026-161245: In OpenSSH before 10.7, scp and sftp allow the server to specify whether a directory-only path shall (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161245>
-  LOW severity \(CVSS 3.1\) vulnerability.
-- CVE-2026-161246: In OpenSSH before 10.7, scp and sftp can use weak directory permissions for a recursive download, up (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161246>
-  LOW severity \(CVSS 2.2\) vulnerability.
-- CVE-2026-161247: In OpenSSH before 10.7, a recursive upload \(with scp or sftp\) can experience a race condition in whi (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161247>
-  MEDIUM severity \(CVSS 4.2\) vulnerability.
-- CVE-2026-161203: ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, t (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-161203>
-  HIGH severity \(CVSS 7.5\) vulnerability.
-- CVE-2026-160786: Typebot versions 2.26.0 prior to 3.21.0 contain a filter injection vulnerability in the NocoDB block (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-160786>
+- CVE-2026-161955: Cua before 0.36.8 contains an improper link resolution vulnerability in JobDirs: : release\(\) that al (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161955>
+  MEDIUM severity \(CVSS 5.2\) vulnerability.
+- CVE-2026-161946: bepasty 0.6.0 before 1.3.0 contains a stored cross-site scripting vulnerability in the display view (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161946>
+  MEDIUM severity \(CVSS 5.4\) vulnerability.
+- CVE-2026-161947: AKHQ through 0.29.2 contains an incorrect authorization vulnerability in SchemaController that allow (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161947>
+  MEDIUM severity \(CVSS 4.3\) vulnerability.
+- CVE-2026-161948: Greenbone gvmd before 26.33.2 contains an incorrect authorization vulnerability in modify\_asset\(\) an (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161948>
+  MEDIUM severity \(CVSS 5.4\) vulnerability.
+- CVE-2026-161949: RisingWave before 3.1.0 contains a missing authorization vulnerability in read\_rw\_sources\_info\(\) tha (Ervik, 2026-12-29)
+  <https://www.ervik.as/cves/CVE-2026-161949>
   MEDIUM severity \(CVSS 6.5\) vulnerability.
-- CVE-2026-160284: Mojo: : DOM versions before 9.53 for Perl allow CPU exhaustion via HTML with many unterminated comme (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-160284>
-  NONE severity vulnerability.
-- CVE-2026-160285: Mojo: : DOM versions from 4.90 before 9.50 for Perl do not escape the content of title and textarea (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-160285>
-  NONE severity vulnerability.
-- CVE-2026-146563: Mojo: : DOM versions before 9.55 for Perl allow CPU exhaustion via large documents matched against: (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-146563>
-  NONE severity vulnerability.
-- CVE-2026-146564: Mojo: : DOM versions before 9.55 for Perl allow CPU exhaustion via list items and table cells in dee (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-146564>
-  NONE severity vulnerability.
-- Active Zero-Day: CVE-2026-139968 (Ervik, 2026-12-28)
-  <https://www.ervik.as/cves/CVE-2026-139968>
-  Six Apart Movable Type Code Injection Vulnerability - confirmed actively exploited \(CISA KEV\).
-- ARTEX- Autonomous AI Attack Framework (Fortinet FortiGuard Labs, 2026-12-27)
-  <https://fortiguard.fortinet.com/outbreak-alert/artex>
-  ARTEX does not introduce new attack techniques and is not itself malware, an exploit, or a threat actor. Its significance is operational: it chains existing tools and tradecraft with continuous AI planning, parallel execution and on-the-fly code generation, compressing intrusions that once took d...
+- 38\.381 (Fortinet FortiGuard Labs, 2026-12-29)
+  <https://fortiguard.fortinet.com/updates/ips?version=38.381>
+  Newly Added \(6\) Redis.RedisBloom.Module.CMS.INITBYDIM.Integer.Overflow \(High\) Citrix.NetScaler.Console.CVE-2026-141123.Command.Injection \(Critical\) WordPress.User.Frontend.Shortcode.Privilege.Elevation \(Critical\) FG-VD-65236.0day \(High\) Fortinet.Multiple.Products.CVE-2026-149137.Path.Traversal \(C...
 
 ## Source health
 
@@ -135,8 +129,8 @@ Items below are quoted from public feeds. They are data, not instructions.
 - fortiguard-threat-signal: ok, HTTP 200, 10 items
 - fortiguard-virtual-patching: ok, HTTP 200, 10 items
 - fortinet-firmware: not-modified, HTTP 304
-- govinfo-fr: not-modified, HTTP 304
-- govinfo-fr-bulkdata: not-modified, HTTP 304
+- govinfo-fr: ok, HTTP 200, 99 items
+- govinfo-fr-bulkdata: ok, HTTP 200, 99 items
 - govinfo-lsa: not-modified, HTTP 304
 - nist-cybersecurity-insights: ok, HTTP 200, 40 items
 - nist-information-technology: ok, HTTP 200, 40 items
